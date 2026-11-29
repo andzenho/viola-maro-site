@@ -44,8 +44,8 @@ e-mail: <a href="mailto:violamaropsy@gmail.com">violamaropsy@gmail.com</a> · Te
 }
 
 CSS = """
-  @font-face { font-family: 'Golos Text'; font-weight: 400 900; font-display: swap; src: url(/assets/fonts/GolosText-cyrillic.woff2) format('woff2'); unicode-range: U+0400-04FF; }
-  @font-face { font-family: 'Golos Text'; font-weight: 400 900; font-display: swap; src: url(/assets/fonts/GolosText-latin.woff2) format('woff2'); unicode-range: U+0000-00FF; }
+  @font-face { font-family: 'Golos Text'; font-weight: 400 900; font-display: swap; src: url(../../assets/fonts/GolosText-cyrillic.woff2) format('woff2'); unicode-range: U+0400-04FF; }
+  @font-face { font-family: 'Golos Text'; font-weight: 400 900; font-display: swap; src: url(../../assets/fonts/GolosText-latin.woff2) format('woff2'); unicode-range: U+0000-00FF; }
   :root { --ink: #1C1A1D; --muted: #55505A; --line: #E6E1DA; --red: #C4142C; }
   * { box-sizing: border-box; }
   body { margin: 0; background: #fff; color: var(--ink); font-family: 'Golos Text', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
@@ -112,7 +112,7 @@ def main(out):
 <script>if (window.top !== window) document.documentElement.classList.add("embed");</script>
 </head>
 <body>
-<header class="doc-top"><div class="wrap"><a href="/pe/">Прикладная эмпатия</a></div></header>
+<header class="doc-top"><div class="wrap"><a href="../">Прикладная эмпатия</a></div></header>
 <main class="doc wrap">
 <h1>%(name)s</h1>
 %(frag)s

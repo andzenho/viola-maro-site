@@ -133,6 +133,8 @@ jobs:
           cp miniapps/pe/index.html site/pe/index.html
           cp -r miniapps/pe/img site/pe/img
           python3 miniapps/pe/dokumenty.py site/pe
+          # шрифты в общем site.css: относительные пути, чтобы страница работала и на домене, и на github.io/viola-maro-site/
+          sed -i 's#url(/assets/#url(#g' site/assets/site.css
 
       - uses: actions/configure-pages@v5
 
