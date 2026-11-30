@@ -957,7 +957,9 @@ form.addEventListener("submit", e => {
   const req = fetch(LEAD_ENDPOINT, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" },
     body: JSON.stringify(payload), redirect: "manual", keepalive: true }).catch(() => "err");
   Promise.race([req, new Promise(r => setTimeout(r, 1500))]).then(() => {
-    location.href = PAY[pick.k][pick.cur];
+    /* на violamaro.com/pe страница показана в рамке: оплату открываем во всём окне */
+    if (window.top !== window) { try { window.top.location.href = PAY[pick.k][pick.cur]; } catch (err) { window.open(PAY[pick.k][pick.cur], "_blank"); } }
+    else location.href = PAY[pick.k][pick.cur];
   });
 });
 </script>
