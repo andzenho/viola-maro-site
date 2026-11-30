@@ -38,7 +38,7 @@
    подряд): «Да, вы эмпат» и плашка «Ваш тип», затем карточки на тёплой
    подложке: «Ваш результат», «В чём проблема», «Решение» и блок
    «Прикладная эмпатия» (`RESULT.close`). Ниже кнопка «Изучить программу»
-   на `CONFIG.offerUrl` (violamaro.ru/pe/, событие `offer_click`) и под ней
+   на `CONFIG.offerUrl` (andzenho.github.io/viola-maro-site/pe/ с метками utm, событие `offer_click`; только ссылка GitHub, не Тильда) и под ней
    «Доступ ко всем материалам курса сразу после оплаты». Тексты по типам
    в `RESULT.types` (donor, filter, sleeping, awake: result, problem,
    solution, каждая строка - абзац), дословно по ТЗ от 23.11: править
