@@ -84,3 +84,21 @@ body{background:#02041a!important}
  .hz{overflow:visible!important}
  .hz-ph img{left:auto!important;right:-40px!important;transform:none!important;width:auto!important;height:100%!important;max-width:none!important;object-fit:contain}
 }
+/* карточки в блоках ниже первого экрана — светлые, контрастные */
+main>section:not(.hero) .card:not(.dark),main>section:not(.hero) .row,main>section:not(.hero) .q:not([open]),.fit-col.no,main>section:not(.hero) .slot{background:#fff!important;color:#0b1336!important;box-shadow:0 24px 50px -28px rgba(0,0,0,.8)!important}
+main>section:not(.hero) .card:not(.dark) p,main>section:not(.hero) .row p,main>section:not(.hero) .q:not([open]) summary,.fit-col.no .fit-h b{color:#0b1336!important}
+main>section:not(.hero) .card:not(.dark) b,main>section:not(.hero) .row p b,main>section:not(.hero) .chev li b{color:#b5790a!important}
+main>section:not(.hero) .card:not(.dark) .chev li{color:#3a4262!important}
+main>section:not(.hero) .card:not(.dark) h3{color:#0b1336}
+main>section:not(.hero) .card:not(.dark) .qq{color:#6b7290!important}
+main>section:not(.hero) .card:not(.dark) .bn{color:#b5790a}
+main>section:not(.hero) .card:not(.dark) .tile{background:#fff4d6!important}
+main>section:not(.hero) .card:not(.dark) .tile svg{stroke:#b5790a!important}
+main>section:not(.hero) .rn{color:#b5790a}
+main>section:not(.hero) .q:not([open]) summary::after{background:#f1f2f6;color:#0b1336}
+main>section:not(.hero) .q .qn{background:#0b1336;color:#fff}
+.no li{background:#f3f4f8!important;color:#3a4262!important}.no li b{color:#0b1336!important}
+.no .fit-i,.no li::before{background:#e6e8ef!important;color:#7a8099!important}
+.fit-col.no .fit-k{color:#7a8099}.fit-note{color:#3a4262;border-color:#e6e8ef}.fit-note b{color:#b5790a}
+main>section:not(.hero) .ph{background:#fff4d6;color:#7a5510;border-color:#c79a3c}
+main>section:not(.hero) .card:not(.dark) .ac{color:#b5790a}
