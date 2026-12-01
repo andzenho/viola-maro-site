@@ -184,27 +184,66 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 @media(min-width:760px){.hg .cut.has{margin-bottom:-44px}}
 @media(min-width:960px){.hg .cut.has{aspect-ratio:auto;height:calc(100% + 44px);overflow:visible}.hg .cut.has img{left:50%;right:auto;transform:translateX(-50%);width:auto;height:100%;max-height:none;max-width:none}}
 .m-cta{margin-top:26px}
+
+/* ===== первый экран как у Lika Levitan ===== */
+.hero{padding:16px 0 40px}
+.hx{position:relative;overflow:hidden;border-radius:36px;padding:22px 16px 18px;
+ background:radial-gradient(520px 420px at 58% 28%,rgba(255,255,255,.9),transparent 70%),radial-gradient(600px 400px at 100% 100%,rgba(200,148,42,.10),transparent 70%),radial-gradient(500px 420px at 0% 0%,rgba(29,44,90,.08),transparent 70%),linear-gradient(170deg,#eef0f4,#e4e8ee)}
+.hx-photo{position:relative;height:460px;margin:8px -16px 0;pointer-events:none}
+.hx-photo img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:100%;width:auto;max-width:none;
+ -webkit-mask-image:linear-gradient(to right,transparent 0,#000 18%,#000 82%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 8%,#000 46%,rgba(0,0,0,.25) 70%,transparent 86%);
+ -webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 18%,#000 82%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 8%,#000 46%,rgba(0,0,0,.25) 70%,transparent 86%);mask-composite:intersect}
+.hx .facts{max-width:none;margin:0 0 12px}
+.fact{background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 10px 30px -18px rgba(15,27,61,.25);min-height:72px;padding:14px 10px;font-size:14px;color:var(--mute)}
+.fact b{font-size:17px}
+.fact:first-child{border-radius:20px 8px 8px 20px}.fact:last-child{border-radius:8px 20px 20px 8px}
+.dot{width:14px;height:14px;margin:-7px 0 0 -7px}
+.hx-left{display:grid;gap:10px;position:relative;z-index:2;order:3}
+.gcard{position:relative;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-radius:22px;box-shadow:0 14px 34px -22px rgba(15,27,61,.3);padding:18px 64px 18px 20px}
+.gcard p{margin:0;font-size:15.5px;line-height:1.4;color:var(--ink)}
+.gcard b{color:var(--gold);font-weight:700}
+.gcard .tile{position:absolute;right:14px;top:14px;width:38px;height:38px;border-radius:12px}
+.gcard .tile svg{width:18px;height:18px}
+.hx-main{position:relative;z-index:2;display:flex;flex-direction:column}
+.hx h1{order:-1;font-size:clamp(54px,14vw,128px);line-height:.88;letter-spacing:-.055em;color:var(--ink);margin:-120px 0 18px;text-align:left}
+.hx-main{display:flex;flex-direction:column}
+.vcard{order:2;margin-top:12px;border-radius:24px;padding:22px 22px;background:rgba(15,27,61,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:#fff}
+.vnum{font-size:44px;line-height:.95;font-weight:700;letter-spacing:-.04em}
+.vnum span{color:var(--gold2)}
+.vcard p{margin:10px 0 0;font-size:15px;line-height:1.45;color:rgba(255,255,255,.78)}
+.vcard b{color:#fff}
+.btn.light{background:#fff;color:var(--navy);box-shadow:0 20px 40px -20px rgba(15,27,61,.35);min-height:76px;font-size:18px}
+.hx .btn.wide{order:1}
+.hx{display:flex;flex-direction:column}
+.hx-photo{order:1}.hx-main{order:2}
+@media(min-width:960px){
+ .hx{display:grid;grid-template-columns:330px 1fr;gap:24px;min-height:760px;padding:30px;border-radius:44px}
+ .hx-photo{position:absolute;inset:0 0 0 0;height:auto;margin:0;order:0}
+ .hx-photo img{left:52%;height:100%}
+ .hx-left{order:0;align-content:start}
+ .hx-main{order:0;display:grid;grid-template-columns:1fr 300px;grid-template-rows:auto 1fr auto;column-gap:24px}
+ .vcard{grid-column:2;grid-row:1;order:0;margin:0}
+ .hx h1{grid-column:1/3;grid-row:2;align-self:end;margin:0 0 22px;font-size:clamp(90px,10vw,140px)}
+ .hx .btn.wide{grid-column:1/3;grid-row:3}
+ .gcard{padding:20px 64px 20px 22px;min-height:118px;display:flex;align-items:flex-end}
+}
 </style>
 </head>
 <body>
 <main>
 
-<section class="hero"><div class="in"><div class="hero-box">
-  <div class="facts"><div class="fact">Старт:<b>17 января</b></div><i class="dot"></i><div class="fact">Длительность:<b>3 месяца</b></div></div>
-  <h1>Женщина-<span class="ac">лидер</span></h1>
-  <div class="m-cta">__CTA__</div>
-  <div class="hg">
-    <div class="hcards">
-      <div class="card hcard">__I_rings__<p><b>Перестать</b> сражаться, прятаться и бояться и просто стать собой</p></div>
-      <div class="card hcard">__I_shield__<p><b>Выстроить</b> внутренние опоры</p></div>
-      <div class="card hcard">__I_spark__<p><b>Вернуть</b> источник энергии, который у женщины свой, а не заёмный мужской</p></div>
-    </div>
-    <div class="cut has" id="foto-hero"><img src="img/viola-hero.webp" alt="Виола Маро" width="1122" height="1402" fetchpriority="high"></div>
-    <div class="card dark prog">
-      <div class="pbig">5 блоков <span>программы</span></div>
-      <ol class="plist">__PLIST__</ol>
-      __CTA__
-    </div>
+<section class="hero"><div class="in"><div class="hx">
+  <div class="hx-photo" aria-hidden="true"><img src="img/viola-hero.webp" alt="" width="1122" height="1402" fetchpriority="high"></div>
+  <div class="hx-left">
+    <div class="facts"><div class="fact">Старт<b>17 января</b></div><i class="dot"></i><div class="fact">Длительность<b>3 месяца</b></div></div>
+    <div class="gcard">__I_rings__<p><b>Перестать</b> сражаться, прятаться и бояться и просто стать собой</p></div>
+    <div class="gcard">__I_shield__<p><b>Выстроить</b> внутренние опоры</p></div>
+    <div class="gcard">__I_spark__<p><b>Вернуть</b> источник энергии, который у женщины свой, а не заёмный мужской</p></div>
+  </div>
+  <div class="hx-main">
+    <div class="vcard"><div class="vnum">25 <span>лет</span></div><p>практики у <b>Виолы Маро</b>: психолог (СПбГУ), автор концепции практической эмпатии</p></div>
+    <h1>Женщина-<br><span class="ac">лидер</span></h1>
+    <a class="btn wide light" href="../../zhl/"><span>Хочу в программу</span><i aria-hidden="true">↗</i></a>
   </div>
 </div></div></section>
 
