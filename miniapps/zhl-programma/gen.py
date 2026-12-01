@@ -58,7 +58,7 @@ for n,(t,q,items) in enumerate(blocks,1):
     bl += '<article class="card theme"><span class="tn">Блок %d</span><h3>%s</h3><p class="qq">%s</p>%s</article>' % (n,t,q,ul(items))
 
 how = [PH("Длительность три месяца, старт [ДАТА]") ]
-how_items = ['Длительность три месяца, старт 17 января.',
+how_items = ['Длительность три месяца, старт 22 января.',
  '%s встреч с Виолой, каждая %s.' % (PH('[ЧИСЛО]'), PH('[ДЛИТЕЛЬНОСТЬ]')),
  PH('[ПРАКТИКИ И ЗАДАНИЯ, ЧИСЛО И ФОРМАТ]')+'.',
  PH('[ЧАТ УЧАСТНИЦ, ЕСЛИ ЕСТЬ]')+'.',
@@ -175,7 +175,7 @@ footer a{color:inherit}
 
 <section class="hero" id="top"><div class="in hero-g">
   <div>
-    <div class="facts"><div class="fact">Старт:<b>17 января</b></div><i class="dot"></i><div class="fact">Длительность:<b>3 месяца</b></div></div>
+    <div class="facts"><div class="fact">Старт:<b>22 января</b></div><i class="dot"></i><div class="fact">Длительность:<b>3 месяца</b></div></div>
     <h1>Женщина<br><em>лидер</em></h1>
     <p class="sub">Поставьте себя на первое место в своей жизни и оставайтесь при этом женщиной</p>
     <p class="t">Вы можете перестать сражаться, прятаться и бояться и просто стать собой. Выстроить внутренние опоры и вернуть источник энергии, который у женщины свой, а не заёмный мужской.</p>
@@ -253,7 +253,7 @@ footer a{color:inherit}
 
 recog_h = ''.join('<div class="card"><p>%s</p></div>' % t for t in recog)
 change_h = ''.join('<div class="card"><span class="num">%d</span><p>%s</p></div>' % (i,t) for i,t in enumerate(change,1))
-out = (PAGE.replace('__CTA__',CTA).replace('__DATE__','17 января').replace('__SEATS__',PH('[ЧИСЛО]'))
+out = (PAGE.replace('__CTA__',CTA).replace('__DATE__','22 января').replace('__SEATS__',PH('[ЧИСЛО]'))
  .replace('__RECOG__',recog_h).replace('__CHANGE__',change_h).replace('__BLOCKS__',bl)
  .replace('__HOW__',how_html).replace('__FAQ__',faq_html))
 open('index.html','w',encoding='utf-8').write(out)

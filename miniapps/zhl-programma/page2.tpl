@@ -286,7 +286,7 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 
 <section class="hero"><div class="in"><div class="hz">
   <div class="hz-txt">
-    <div class="facts"><div class="fact">Старт:<b>17 января</b></div><i class="dot"></i><div class="fact">Длительность:<b>3 месяца</b></div></div>
+    <div class="facts"><div class="fact">Старт:<b>22 января</b></div><i class="dot"></i><div class="fact">Длительность:<b>3 месяца</b></div></div>
     <span class="kick">Программа Виолы Маро</span>
     <h1 class="ttl"><span class="t1">ЖЕНЩИНА</span><span class="t2">ЛИДЕР</span></h1>
     <p class="sub">Поставьте себя <b>на&nbsp;первое место</b> в&nbsp;своей жизни и&nbsp;оставайтесь при этом <b>женщиной</b></p>
@@ -378,7 +378,7 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 </div></section>
 
 <section class="sec" id="zapis"><div class="in fin-box">
-  <div class="head"><div><h2>Как попасть <span class="ac">в программу?</span></h2><p style="margin:14px auto 0">Старт <b>17 января</b>, мест __SEATS__.</p></div></div>
+  <div class="head"><div><h2>Как попасть <span class="ac">в программу?</span></h2><p style="margin:14px auto 0">Старт <b>22 января</b>, мест __SEATS__.</p></div></div>
   __CTA_WIDE__
 </div></section>
 
