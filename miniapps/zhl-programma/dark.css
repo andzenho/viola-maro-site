@@ -1,0 +1,36 @@
+/* ===== ТЁМНАЯ ТЕМА (v3) ===== */
+:root{--bg:#070c22;--card:#111a3d;--navy:#1b2f7a;--navy2:#2b47b0;--ink:#ffffff;--ink2:rgba(255,255,255,.78);--mute:rgba(255,255,255,.55);--gold:#ffc23d;--gold2:#ffd36a;--line:rgba(255,255,255,.1);
+--sh:0 30px 60px -30px rgba(0,0,0,.7)}
+body{background:radial-gradient(900px 700px at 90% 0%,rgba(43,71,176,.35),transparent 60%),radial-gradient(800px 700px at 0% 40%,rgba(255,194,61,.08),transparent 60%),var(--bg);background-attachment:fixed;color:#fff}
+.ac{color:var(--gold)}
+.card,.hc,.fact,.row,.q,.fit-col.no,.slot{background:var(--card)!important;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.07),var(--sh)}
+.card p,.hc p,.row p,.q summary,.fit-col.no .fit-h b{color:#fff}
+.card b,.hc b,.chev li b,.row p b{color:var(--gold)}
+.tile,.hc .tile{background:rgba(255,194,61,.14)!important;box-shadow:none!important}
+.tile svg{stroke:var(--gold)!important}
+.dark,.fit-col.yes,.q[open],.itog{background:linear-gradient(150deg,#2b47b0 0%,#1b2f7a 60%,#14235c 100%)!important}
+.dark p,.fit-col.yes li{color:rgba(255,255,255,.88)}
+.fact{color:var(--mute)}.fact b{color:#fff}
+.dot{background:var(--gold);box-shadow:0 0 22px rgba(255,194,61,.9)}
+.kick{color:var(--gold)}
+.ttl .t1{color:#fff}.ttl .t2{color:var(--gold);text-shadow:0 0 60px rgba(255,194,61,.35)}
+.hz{background:radial-gradient(600px 500px at 78% 40%,rgba(43,71,176,.55),transparent 70%),linear-gradient(160deg,#0f1a44,#0a1130)}
+.hz .sub{color:var(--ink2)}.hz .sub b{color:#fff}
+.btn{background:linear-gradient(135deg,#ffd36a 0%,#ffc23d 50%,#f0a81e 100%)!important;color:#0a1130!important;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6),0 18px 40px -14px rgba(255,194,61,.55)!important}
+.no li{background:rgba(255,255,255,.05)!important;color:var(--ink2)}.no li b{color:#fff}
+.no .fit-i,.no li::before{background:rgba(255,255,255,.1)!important;color:rgba(255,255,255,.6)!important}
+.fit-note{border-color:var(--line);color:var(--ink2)}
+.chev li{color:var(--ink2)}
+.qq{color:var(--mute)!important}
+.bn{color:var(--gold)}
+.q summary::after{background:rgba(255,255,255,.08);color:#fff}
+.q p{color:var(--ink2)}
+.ph{background:rgba(255,194,61,.12);color:var(--gold);border-color:var(--gold)}
+footer{color:var(--mute)}
+/* фото в светлой арке */
+.hz-ph{align-self:end}
+.hz-ph img{border-radius:999px 999px 0 0;background:#e6e9ef;-webkit-mask-image:none!important;mask-image:none!important}
+@media(min-width:960px){.hz-ph{align-self:stretch;padding-top:40px}.hz-ph img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:calc(100% - 40px);width:auto;aspect-ratio:auto;object-fit:cover;max-width:94%;box-shadow:0 0 0 3px rgba(255,194,61,.8),0 0 80px rgba(43,71,176,.6)}}
+@media(max-width:959px){.hz-ph{padding:0 20px}.hz-ph img{width:100%;max-width:420px;margin:0 auto;box-shadow:0 0 0 3px rgba(255,194,61,.8)}}
+.ring.va{background:transparent!important;padding:0!important}
+.ring.va .rphoto{border-radius:999px 999px 0 0;background:#eceff3;overflow:hidden;margin-top:20px;box-shadow:0 0 0 3px rgba(255,194,61,.8),0 0 80px rgba(43,71,176,.6)}

@@ -117,4 +117,6 @@ def typograf(html_):
     return ''.join(p if p.startswith('<') else nbsp_text(p) for p in parts)
 out = typograf(out)
 open('v2/index.html','w',encoding='utf-8').write(out)
+out3 = out.replace('</style>', open('dark.css',encoding='utf-8').read()+'</style>',1).replace('src="img/','src="../v2/img/').replace('content="#f3f4f7"','content="#070c22"')
+open('v3/index.html','w',encoding='utf-8').write(out3)
 print(len(out))
