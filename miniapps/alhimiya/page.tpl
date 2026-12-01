@@ -153,6 +153,35 @@ footer a{color:var(--ink2)}
 .d3.reveal{transform:translateY(24px) scale(.96)}
 @media(min-width:960px){.d3.reveal.on{transform:scale(1.03)}}
 @media(prefers-reduced-motion:reduce){.reveal,.d1.reveal,.d2.reveal,.d3.reveal{opacity:1;transform:none;filter:none;transition:none;animation:none}.btn::after,.tape span,.sp{animation:none}}
+
+/* три карточки вместо строки-фишки */
+.feats{display:grid;gap:10px;margin:20px 0 0}
+.feat{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:20px;background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1px rgba(255,217,122,.45)}
+.fi{flex:none;width:44px;height:44px;padding:10px;border-radius:14px;background:linear-gradient(180deg,#ffe49a,#e8b84a);fill:none;stroke:#7a0a18;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.feat b{display:block;font-size:16.5px;line-height:1.25;color:#fff}
+.feat span{display:block;font-size:14px;color:var(--gold2)}
+.feat:last-child{background:linear-gradient(180deg,rgba(255,228,154,.25),rgba(232,184,74,.18))}
+.feat:last-child b{font-size:20px}
+@media(min-width:960px){.feats{grid-template-columns:repeat(3,1fr);max-width:640px}.feat{flex-direction:column;align-items:flex-start;gap:10px}}
+.alt{margin:-12px 0 22px;font-size:20px;font-weight:700;color:var(--gold2);text-align:center}
+/* дата-ярлык вместо номеров */
+.bow{display:none}
+.tag{position:absolute;z-index:3;top:16px;left:16px;padding:7px 14px;border-radius:999px;font:800 12.5px/1 Manrope,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:rgba(255,255,255,.9);color:#4b5563;box-shadow:0 6px 16px -8px rgba(0,0,0,.4)}
+.d2 .tag{background:rgba(255,255,255,.92);color:#b3122a}
+.d3 .tag{left:50%;transform:translateX(-50%);background:#5a3a06;color:#ffe49a;top:26px}
+/* огонь чуть спокойнее */
+.d2{background:linear-gradient(170deg,#e8642a 0%,#c4142c 55%,#7a0614 100%)!important}
+/* золото: настоящее золото */
+.d3{color:#3a2504!important;background:linear-gradient(135deg,#fff0b8 0%,#f2c75a 22%,#d9a12a 45%,#ffe08a 62%,#c98d1e 82%,#f7d374 100%)!important;box-shadow:inset 0 0 0 2px rgba(255,248,214,.9),0 0 0 3px #b07a12,0 36px 70px -26px rgba(176,122,18,.85),0 0 60px rgba(255,200,90,.35)!important}
+.d3::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.45) 45%,transparent 60%);background-size:250% 100%;animation:gold 6s ease-in-out infinite}
+@keyframes gold{0%,100%{background-position:120% 0}50%{background-position:-20% 0}}
+.d3>*:not(.tag){position:relative;z-index:1}
+.d3>.tag{z-index:4}
+.d3 .dimg{background:radial-gradient(closest-side,rgba(255,250,220,.9),transparent),linear-gradient(180deg,#ffe9a8,#e5b546)!important;color:#6b4708!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.7)}
+.d3 .dt{color:#6b4708!important}.d3 h3{color:#3a2504}
+.d3 .dp{color:#4a3005}
+.d3 .mini{border-color:rgba(90,58,6,.25)!important}.d3 .mini li{color:#5a3a06!important}
+@media(prefers-reduced-motion:reduce){.d3::before{animation:none}}
 </style>
 </head>
 <body>
@@ -168,7 +197,7 @@ footer a{color:var(--ink2)}
       <p>Расчистить место, зажечь свои желания и взять с собой всё лучшее с трансформацией качества жизни и внутреннего состояния.</p>
     </div>
     <p class="hook">Такое бывает один раз в году</p>
-    <p class="chip">Авторские практики Виолы Маро · закрытый Telegram и Max · всего <b>990 ₽</b></p>
+    <div class="feats">__FEAT__</div>
     <figure class="photo">
       <div class="pframe" id="foto-viola"><span class="ph">место под фото Виолы на фоне новогодней ёлки</span></div>
       <figcaption>Виола Маро, психолог и психотерапевт. Ведёт программу сама</figcaption>
@@ -195,7 +224,7 @@ __WAVE__
 
 <section class="price" id="cena"><div class="in">
   <div class="gift reveal"><div class="gbow" aria-hidden="true"><i></i><i></i><b></b></div>
-    <h2>Всего <span>990 ₽</span></h2>
+    <h2>Всего <span>990 ₽</span></h2><p class="alt">12 $ · 11 €</p>
     <ul class="plist">__PRICE__</ul>
     <div class="band">
       <a class="btn" href="__PAY__">Участвовать за 990 ₽</a>

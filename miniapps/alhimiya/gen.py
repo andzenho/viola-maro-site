@@ -8,6 +8,8 @@ PRIVACY = '#privacy'     # политика — будет передана
 def svg(p, cls='ic'):
     return '<svg class="%s" viewBox="0 0 24 24" aria-hidden="true">%s</svg>' % (cls, p)
 I = {
+ 'msg': '<path d="M21 4L3 11l6 2 2 6 3-4 5 4z"/>',
+ 'coin': '<circle cx="12" cy="12" r="9"/><path d="M9 9h4.5a2 2 0 0 1 0 4H9V8v9M8 15h5"/>',
  'audio': '<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/>',
  'spark': '<path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/>',
  'chat':  '<path d="M4 5h16v11H9l-5 4z"/>',
@@ -37,10 +39,10 @@ DAYS = [
 ]
 days_h = ''
 for cls,n,title,sub,text,ph in DAYS:
-    days_h += ('<article class="day %s reveal"><span class="bow" aria-label="День %s">%s</span>'
+    days_h += ('<article class="day %s reveal"><span class="tag">%s</span>'
       '<div class="dimg" id="img-%s"><span>%s</span></div>'
       '<div class="dtxt"><p class="dt">%s</p><h3>%s</h3><p class="dp">%s</p>%s</div></article>'
-      % (cls, n, n, cls, ph, title, sub, text, chips()))
+      % (cls, title.split(' · ')[0], cls, ph, title.split(' · ')[1], sub, text, chips()))
 
 HOW = [
  ('cal','Даты','25, 26 и 27 декабря: три дня подряд, прямо перед Новым годом.',''),
@@ -57,8 +59,10 @@ price_h = ''.join('<li>%s<span>%s</span></li>' % (svg(I['check'],'ck'),t) for t 
 
 WAVE = '<div class="wave" aria-hidden="true"><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path d="M0 20 C 100 2, 200 38, 300 20 S 500 2, 600 20 S 800 38, 900 20 S 1100 2, 1200 20" /></svg></div>'
 
+FEAT = [('spark','Авторские практики','Виолы Маро'),('msg','Закрытый канал','в Telegram и Max'),('coin','Всего 990 ₽','12 $ · 11 €')]
+feat_h = ''.join('<div class="feat">%s<div><b>%s</b><span>%s</span></div></div>' % (svg(I[i],'fi'),a,b) for i,a,b in FEAT)
 PAGE = open('page.tpl', encoding='utf-8').read()
-out = (PAGE.replace('__DAYS__', days_h).replace('__HOW__', how_h).replace('__PRICE__', price_h)
+out = (PAGE.replace('__FEAT__', feat_h).replace('__DAYS__', days_h).replace('__HOW__', how_h).replace('__PRICE__', price_h)
        .replace('__WAVE__', WAVE).replace('__PAY__', PAY).replace('__OFFER__', OFFER).replace('__PRIVACY__', PRIVACY))
 
 # Без висячих предлогов, союзов и частиц
