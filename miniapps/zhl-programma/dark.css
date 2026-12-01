@@ -79,4 +79,8 @@ body{background:#02041a!important}
 @media(max-width:959px){.hz{border-radius:0;margin:0 -16px}.hz-txt{padding-left:16px;padding-right:16px}
  .hz-ph img{-webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent 100%),linear-gradient(to right,transparent 0,#000 12%,#000 88%,transparent 100%)!important;-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,#000 70%,transparent 100%),linear-gradient(to right,transparent 0,#000 12%,#000 88%,transparent 100%)!important;mask-composite:intersect}}
 @media(min-width:960px){.hz-ph img{-webkit-mask-image:linear-gradient(to bottom,#000 75%,transparent 100%),linear-gradient(to right,transparent 0,#000 18%,#000 92%,transparent 100%)!important;-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,#000 75%,transparent 100%),linear-gradient(to right,transparent 0,#000 18%,#000 92%,transparent 100%)!important;mask-composite:intersect}}
-@media(min-width:960px){.hz-ph img{left:0!important;right:0;transform:none!important;width:100%!important;height:100%!important;max-width:100%!important;object-fit:cover;object-position:50% 0}}
+@media(min-width:960px){
+ html{overflow-x:clip}
+ .hz{overflow:visible!important}
+ .hz-ph img{left:auto!important;right:-40px!important;transform:none!important;width:auto!important;height:100%!important;max-width:none!important;object-fit:contain}
+}
