@@ -118,6 +118,7 @@ def typograf(html_):
 out = typograf(out)
 open('v2/index.html','w',encoding='utf-8').write(out)
 out3 = out.replace('</style>', open('dark.css',encoding='utf-8').read()+'</style>',1).replace('src="img/','src="../v2/img/').replace('content="#f3f4f7"','content="#070c22"').replace('family=Yanone+Kaffeesatz:wght@700','family=Yanone+Kaffeesatz:wght@700&family=Oranienbaum')
+out3 = out3.replace('../v2/img/viola-hero.webp','../v2/img/viola-hero-dark.webp')
 STARS = '<div class="stars" aria-hidden="true">' + ''.join('<i class="st st%d"></i>' % i for i in range(1,8)) + '</div>'
 out3 = out3.replace('<div class="hz">','<div class="hz">'+STARS,1)
 out3 = out3.replace('<div class="ring va">','<div class="ring va">'+STARS.replace('stars','stars st-ring'),1)
