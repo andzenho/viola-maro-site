@@ -9,7 +9,7 @@
 <meta name="description" content="Программа Виолы Маро. Поставьте себя на первое место в своей жизни и оставайтесь при этом женщиной.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Yanone+Kaffeesatz:wght@700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f3f4f7;--card:#fff;--navy:#0f1b3d;--navy2:#1d2c5a;--ink:#15192a;--ink2:#4b5163;--mute:#8b90a0;--gold:#c8942a;--gold2:#e7b54a;--line:#eceef2;
 --sh:0 30px 60px -30px rgba(15,27,61,.18),0 6px 16px -10px rgba(15,27,61,.08)}
@@ -265,12 +265,12 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 .fit-note b{color:var(--gold);font-weight:700}
 /* название */
 .hz>*{min-width:0}
-.hz h1.ttl{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:700;letter-spacing:-.01em;line-height:.9;margin:14px 0 0;font-size:clamp(80px,9.4vw,136px)}
+.hz h1.ttl{font-family:"Yanone Kaffeesatz","Arial Narrow",sans-serif;font-weight:700;letter-spacing:0;line-height:.86;margin:14px 0 0;font-size:clamp(96px,13vw,184px)}
 .hz h1.ttl+p.sub{margin-top:22px}
 .ttl span{display:block}
 .ttl .t1{color:var(--ink)}
 .ttl .t2{color:var(--gold)}
-@media(max-width:959px){.hz h1.ttl{font-size:min(calc((100vw - 80px) / 4.55),150px)}}
+@media(max-width:959px){.hz h1.ttl{font-size:min(calc((100vw - 80px) / 3.3),150px)}}
 /* ===== обычная кнопка ===== */
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:86px;padding:26px 56px;border-radius:24px;background:linear-gradient(135deg,#2e4a92 0%,#1a2b5e 55%,#14234f 100%);color:#fff;text-decoration:none;font:800 17px/1.2 Manrope,sans-serif;letter-spacing:.06em;text-transform:uppercase;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.32),0 18px 36px -16px rgba(15,27,61,.6);transition:transform .15s,filter .15s}
 .btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
