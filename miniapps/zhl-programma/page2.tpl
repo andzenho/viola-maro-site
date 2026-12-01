@@ -219,9 +219,24 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 .itog-t p{margin-top:12px;font-size:18px}
 @media(min-width:900px){.itog{grid-template-columns:1fr auto!important;align-items:center!important;gap:48px!important}}
 .card.dark.itog .btn{align-self:center}
-.ph2{background:#eef0f4;border-radius:32px;overflow:hidden;min-height:520px;box-shadow:var(--sh)}
-.ph2 img{position:absolute;inset:0;left:0;transform:none;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 12%}
-@media(max-width:999px){.ph2{aspect-ratio:941/1300;min-height:0}}
+/* «Что изменится»: Виола без рамки */
+@media(max-width:999px){.rphoto{display:none}}
+@media(min-width:1000px){
+ .ring.va{position:relative;background:#eef0f4;border-radius:44px;padding:30px;overflow:hidden;grid-template-columns:1fr 1fr 1fr}
+ .ring.va .rphoto{position:relative;z-index:0}
+ .ring.va .rphoto img{position:absolute;left:50%;bottom:-30px;transform:translateX(-50%);height:calc(100% + 120px);width:auto;max-width:none}
+ .ring.va .side{position:relative;z-index:1}
+ .ring.va .ch{box-shadow:0 18px 40px -26px rgba(15,27,61,.35)}
+ .ring.vc{grid-template-columns:1fr 1.25fr;gap:20px}
+ .ring.vc .rphoto{grid-row:1/3;position:relative;background:#eef0f4;border-radius:40px;overflow:hidden;min-height:760px}
+ .ring.vc .rphoto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;transform:scale(1.25);transform-origin:50% 30%}
+ .ring.vc .side{grid-template-rows:none}
+ .ring.vc .rphoto{order:-1}
+ .ring.vc{grid-template-areas:"p a" "p b"}
+ .ring.vc .rphoto{grid-area:p}.ring.vc .side:first-child{grid-area:a}.ring.vc .side:last-child{grid-area:b}
+ .ring.vc .ch{min-height:150px}
+ .ring.vc .side{grid-template-columns:1fr 1fr}
+}
 /* ===== обычная кнопка ===== */
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:86px;padding:26px 56px;border-radius:24px;background:linear-gradient(135deg,#2e4a92 0%,#1a2b5e 55%,#14234f 100%);color:#fff;text-decoration:none;font:800 17px/1.2 Manrope,sans-serif;letter-spacing:.06em;text-transform:uppercase;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.32),0 18px 36px -16px rgba(15,27,61,.6);transition:transform .15s,filter .15s}
 .btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
@@ -257,9 +272,9 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 
 <section class="sec" id="izmenitsya"><div class="in">
   <div class="head"><h2>Что изменится <span class="ac">за три месяца?</span></h2></div>
-  <div class="ring">
+  <div class="ring va">
     <div class="side">__CH_L__</div>
-    <div class="cut has ph2" id="foto-rezultat"><img src="img/viola-ruki.webp" alt="Виола Маро" width="941" height="1672" loading="lazy"></div>
+    <div class="rphoto" id="foto-rezultat" aria-hidden="true"><img src="img/viola-ruki.webp" alt="" width="941" height="1672" loading="lazy"></div>
     <div class="side">__CH_R__</div>
   </div>
   <div class="card dark itog"><div class="itog-t"><div class="big">Итог: женщина, которая <span>ведёт свою жизнь сама</span></div><p>Опирается на себя и остаётся женщиной в работе, в семье и в отношениях.</p></div>__CTA__</div>
