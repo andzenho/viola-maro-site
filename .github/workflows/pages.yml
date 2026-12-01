@@ -122,6 +122,8 @@ jobs:
         run: |
           mkdir -p site/zhl-programma
           cp miniapps/zhl-programma/index.html site/zhl-programma/index.html
+          mkdir -p site/zhl-programma/v2
+          cp miniapps/zhl-programma/v2/index.html site/zhl-programma/v2/index.html
 
       # Чёрная пятница (/bf/): прайс тарифов с таймером, ссылки на оплату в PAY.
       - name: Добавить чёрную пятницу
