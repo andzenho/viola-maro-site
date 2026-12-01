@@ -352,6 +352,15 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opa
  -webkit-mask-image:radial-gradient(ellipse 50% 56% at 50% 44%,#000 70%,transparent 100%)!important;mask-image:radial-gradient(ellipse 50% 56% at 50% 44%,#000 70%,transparent 100%)!important}
 @media(min-width:960px){.hz-ph{padding-top:0}.hz-ph img{height:100%!important;max-width:none!important;left:52%!important}}
 @media(max-width:959px){.hz-ph{padding:0}.hz-ph img{max-width:520px}}
+/* единый фон в цвет краёв фото, без лишних переходов */
+:root{--bg:#02041a}
+body{background:#02041a!important}
+.hz{background:#02041a!important;box-shadow:none!important}
+.hz::before{display:none}
+@media(max-width:959px){.hz{border-radius:0;margin:0 -16px}.hz-txt{padding-left:16px;padding-right:16px}
+ .hz-ph img{-webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent 100%),linear-gradient(to right,transparent 0,#000 12%,#000 88%,transparent 100%)!important;-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,#000 70%,transparent 100%),linear-gradient(to right,transparent 0,#000 12%,#000 88%,transparent 100%)!important;mask-composite:intersect}}
+@media(min-width:960px){.hz-ph img{-webkit-mask-image:linear-gradient(to bottom,#000 75%,transparent 100%),linear-gradient(to right,transparent 0,#000 18%,#000 92%,transparent 100%)!important;-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,#000 75%,transparent 100%),linear-gradient(to right,transparent 0,#000 18%,#000 92%,transparent 100%)!important;mask-composite:intersect}}
+@media(min-width:960px){.hz-ph img{left:0!important;right:0;transform:none!important;width:100%!important;height:100%!important;max-width:100%!important;object-fit:cover;object-position:50% 0}}
 </style>
 </head>
 <body>
