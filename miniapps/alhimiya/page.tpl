@@ -249,7 +249,7 @@ footer a{color:var(--ink2)}
 .fire .coin{background:radial-gradient(circle at 35% 30%,#ffd27a,#ff6a2a 50%,#b3122a);box-shadow:0 0 40px rgba(255,106,42,.6)}
 .gold .coin{background:radial-gradient(circle at 35% 30%,#fff6cf,#f2c75a 50%,#a8700c);box-shadow:0 0 50px rgba(242,199,90,.8)}
 .coin.has{background:none!important;box-shadow:none!important}
-.mcd{margin:0;font:800 18px/1.2 Manrope,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--c)}
+.mcd{display:inline-block;margin:0 0 2px;padding:8px 16px;border-radius:999px;background:var(--c3);font:800 14px/1.2 Manrope,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
 .mcn{margin:4px 0 0;font-family:Oranienbaum,serif;font-weight:400;font-size:48px;line-height:1;color:var(--c)}
 .mcs{margin:8px 0 12px;font-size:21px;font-weight:800;line-height:1.3;color:#2a1a12}
 .mcl{margin:0 0 12px;font-weight:700;font-size:17px;color:#2a1a12}
