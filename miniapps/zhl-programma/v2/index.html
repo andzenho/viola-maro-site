@@ -210,11 +210,11 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 .g2>*,.grid4>*,.side>*,.hc3>*{min-width:0}
 @media(min-width:960px){.hz-ph{align-self:stretch;position:relative}.hz-ph img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:100%;width:auto}}
 /* ===== обычная кнопка ===== */
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:68px;padding:18px 46px;border-radius:22px;background:linear-gradient(135deg,#2e4a92 0%,#1a2b5e 55%,#14234f 100%);color:#fff;text-decoration:none;font:800 17px/1.2 Manrope,sans-serif;letter-spacing:.06em;text-transform:uppercase;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.32),0 18px 36px -16px rgba(15,27,61,.6);transition:transform .15s,filter .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:86px;padding:26px 56px;border-radius:24px;background:linear-gradient(135deg,#2e4a92 0%,#1a2b5e 55%,#14234f 100%);color:#fff;text-decoration:none;font:800 17px/1.2 Manrope,sans-serif;letter-spacing:.06em;text-transform:uppercase;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.32),0 18px 36px -16px rgba(15,27,61,.6);transition:transform .15s,filter .15s}
 .btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
-.btn.wide{display:flex;width:100%;min-height:76px;font-size:18px}
+.btn.wide{display:flex;width:100%;min-height:92px;font-size:18px}
 .card.dark .btn{background:linear-gradient(135deg,#f3c862 0%,#e2ad3d 55%,#cf9628 100%);color:var(--navy);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55),0 18px 36px -18px rgba(0,0,0,.5);align-self:flex-start}
-@media(max-width:520px){.btn{display:flex;width:100%;padding:18px 20px}}
+@media(max-width:520px){.btn{display:flex;width:100%;padding:24px 20px;min-height:80px}}
 </style>
 </head>
 <body>
