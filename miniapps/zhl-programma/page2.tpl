@@ -48,7 +48,7 @@ h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.035em;text-wrap:balance}
 .dark .ph{background:rgba(231,181,74,.14);color:var(--gold2);border-color:var(--gold2)}
 /* первый экран */
 .hero{padding:16px 0 40px}
-.hero-box{border-radius:36px;background:radial-gradient(800px 500px at 50% 30%,#fff,transparent 70%),linear-gradient(180deg,#eef0f4,#e6e9ef);padding:26px 16px 30px;overflow:hidden}
+.hero-box{border-radius:36px;background:#e9ecf1;padding:26px 16px 30px;overflow:hidden}
 @media(min-width:760px){.hero-box{border-radius:44px;padding:36px 34px 44px}}
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:2px;position:relative;width:100%;max-width:440px;margin:0 auto 26px}
 .fact{background:#fff;padding:18px 10px;text-align:center;font-size:16px;line-height:1.35;color:var(--ink2);min-height:84px;display:flex;flex-direction:column;justify-content:center;box-shadow:var(--sh)}
@@ -155,6 +155,28 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 .q[open] .qn{background:#fff;color:var(--navy)}
 .q[open] p{color:rgba(255,255,255,.8)}
 .q[open] summary::after{background:var(--gold2);color:var(--navy)}
+
+/* место под вырезанное фото, без рамки */
+.cut{position:relative;min-height:440px;display:flex;align-items:flex-end;justify-content:center;border-radius:28px;border:1.5px dashed #c3c9d4;text-align:center;padding:24px;color:var(--mute);font-size:14px;line-height:1.5}
+.cut span{margin-bottom:40%}
+.cut img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:100%;width:auto;max-width:none;object-fit:contain;object-position:bottom}
+.cut.has{border:0;padding:0}
+.hg .cut{margin-bottom:-30px}
+.prog{display:flex;flex-direction:column;gap:20px}
+.pbig{font-size:clamp(34px,3.6vw,48px);line-height:1;font-weight:700;letter-spacing:-.04em;color:#fff}
+.pbig span{color:var(--gold2)}
+.plist{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:p}
+.plist li{counter-increment:p;display:flex;gap:12px;font-size:16px;line-height:1.35;color:rgba(255,255,255,.88);padding-top:10px;border-top:1px solid rgba(255,255,255,.1)}
+.plist li:first-child{border-top:0;padding-top:0}
+.plist li::before{content:"0" counter(p);flex:none;width:26px;font-weight:700;color:var(--gold2);font-size:14px;padding-top:1px}
+.prog .btn{margin-top:auto;background:#fff;color:var(--navy);box-shadow:none;align-self:stretch}
+@media(min-width:960px){.hg .cut{min-height:600px;height:calc(100% + 30px)}}
+@media(max-width:959px){.hg .cut{order:-1;margin-bottom:0}}
+.ring .cut{min-height:520px}
+@media(min-width:1000px){.ring .cut{height:100%;min-height:620px}}
+@media(max-width:999px){.ring .cut{order:-1}}
+.m-cta{display:none;margin-top:22px}
+@media(max-width:959px){.m-cta{display:block}}
 </style>
 </head>
 <body>
@@ -164,16 +186,17 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
   <div class="facts"><div class="fact">Старт:<b>17 января</b></div><i class="dot"></i><div class="fact">Длительность:<b>3 месяца</b></div></div>
   <h1>Женщина-<span class="ac">лидер</span></h1>
   <p class="sub">Поставьте себя на первое место в своей жизни и оставайтесь при этом женщиной</p>
+  <div class="m-cta">__CTA__</div>
   <div class="hg">
     <div class="hcards">
       <div class="card hcard">__I_rings__<p><b>Перестать</b> сражаться, прятаться и бояться и просто стать собой</p></div>
       <div class="card hcard">__I_shield__<p><b>Выстроить</b> внутренние опоры</p></div>
       <div class="card hcard">__I_spark__<p><b>Вернуть</b> источник энергии, который у женщины свой, а не заёмный мужской</p></div>
     </div>
-    <div class="foto" id="foto-hero" role="img" aria-label="Место под фото Виолы Маро"><b>Фото Виолы</b><span>место под фото</span></div>
-    <div class="card dark stat">
-      <div class="num">Виола<br><span>Маро</span></div>
-      <p>Дипломированный психолог (СПбГУ), <b>25 лет</b> профессиональной практики. Автор концепции практической эмпатии.</p>
+    <div class="cut" id="foto-hero" role="img" aria-label="Место под фото Виолы Маро"><span>место под фото Виолы<br>без рамки, вырезанная фигура по пояс<br>фон #E9ECF1 или прозрачный</span></div>
+    <div class="card dark prog">
+      <div class="pbig">5 блоков <span>программы</span></div>
+      <ol class="plist">__PLIST__</ol>
       __CTA__
     </div>
   </div>
@@ -189,7 +212,7 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
   <div class="head"><span class="lbl">( результат )</span><h2>Что изменится <span class="ac">за три месяца?</span></h2></div>
   <div class="ring">
     <div class="side">__CH_L__</div>
-    <div class="foto" id="foto-rezultat" role="img" aria-label="Место под фото Виолы Маро"><b>Фото Виолы</b><span>место под фото</span></div>
+    <div class="cut" id="foto-rezultat" role="img" aria-label="Место под фото Виолы Маро"><span>место под фото Виолы<br>без рамки</span></div>
     <div class="side">__CH_R__</div>
   </div>
   <div class="card dark itog"><div class="big">Итог: женщина, которая <span>ведёт свою жизнь сама</span></div><p>Опирается на себя и остаётся женщиной в работе, в семье и в отношениях.</p>__CTA__</div>
