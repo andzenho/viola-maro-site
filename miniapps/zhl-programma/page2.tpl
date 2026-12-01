@@ -4,210 +4,247 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0b1533">
+<meta name="theme-color" content="#f3f4f7">
 <title>Женщина-лидер. Программа Виолы Маро</title>
 <meta name="description" content="Программа Виолы Маро. Поставьте себя на первое место в своей жизни и оставайтесь при этом женщиной.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#0b1533;--navy2:#14234f;--ink:#111827;--ink2:#3f4555;--mute:#6b7180;--line:#e4e6eb;--grey:#f2f3f5;--gold:#f2b632;--gold-d:#c98c00;--white:#fff}
+:root{--bg:#f3f4f7;--card:#fff;--navy:#0f1b3d;--navy2:#1d2c5a;--ink:#15192a;--ink2:#4b5163;--mute:#8b90a0;--gold:#c8942a;--gold2:#e7b54a;--line:#eceef2;
+--sh:0 30px 60px -30px rgba(15,27,61,.18),0 6px 16px -10px rgba(15,27,61,.08)}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--white);color:var(--ink);font:400 18px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
-b{font-weight:700;color:var(--ink)}
-.in{max-width:1160px;margin:0 auto;padding:0 16px}.narrow{max-width:900px}
-.sec{padding:64px 0}.sec.g{background:var(--grey)}
-@media(min-width:760px){.sec{padding:100px 0}}
-h1,h2,h3{font-weight:800;letter-spacing:-.02em;margin:0;text-wrap:balance}
-h2{font-size:clamp(32px,5.2vw,52px);line-height:1.08;margin-bottom:32px}
-.mk{position:relative;display:inline-block;color:var(--navy);padding:0 .14em;z-index:0}
-.mk::before{content:"";position:absolute;z-index:-1;left:0;right:0;top:.1em;bottom:.02em;background:var(--gold);transform:skew(-4deg) rotate(-1deg);border-radius:4px}
-.lead{font-size:clamp(18px,2vw,21px);color:var(--ink2);margin:-14px 0 34px;max-width:40em}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:16px 34px;font:800 15px/1.2 Manrope,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--navy);background:var(--gold);border:1.5px solid var(--navy);border-radius:10px;transition:background .15s,transform .15s}
-.btn:hover{background:#ffc94d;transform:translateY(-1px)}.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.dk .btn{border-color:var(--gold)}
-@media(max-width:520px){.btn{width:100%}}
-.ph{background:#fff3cf;border:1px dashed var(--gold-d);color:#7a5200;border-radius:6px;padding:0 6px;font-weight:600}
-.eyebrow{display:block;font:800 13px/1 Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-d);margin-bottom:16px}
-.dk .eyebrow{color:var(--gold)}
-/* тёмные секции */
-.dk{background:var(--navy);color:#fff}
-.dk b{color:#fff}
-.dk h2{color:#fff}
-/* hero */
-.hero{padding:40px 0 64px}
-.hero-g{display:grid;gap:36px;align-items:center}
-.foto{position:relative;width:100%;aspect-ratio:4/5;max-width:480px;margin:0 auto;border-radius:20px;background:#16224a;border:1.5px dashed rgba(242,182,50,.6);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;overflow:hidden}
-.foto b{font-size:20px;text-transform:uppercase;letter-spacing:.08em;color:var(--gold)}
-.foto span{font-size:14px;color:rgba(255,255,255,.6)}
-.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.foto.lt{background:var(--grey);border-color:#c8ccd4}.foto.lt b{color:var(--navy)}.foto.lt span{color:var(--mute)}
-.facts{display:grid;grid-template-columns:1fr 1fr;gap:2px;position:relative;width:100%;max-width:440px;margin:0 auto 34px}
-.fact{background:rgba(255,255,255,.08);padding:20px 10px;text-align:center;font-size:17px;line-height:1.35;color:rgba(255,255,255,.85);min-height:88px;display:flex;flex-direction:column;justify-content:center}
-.fact b{display:block;font-size:19px;font-weight:800}
-.fact:first-child{border-radius:20px 8px 8px 20px}.fact:last-child{border-radius:8px 20px 20px 8px}
-.dot{position:absolute;left:50%;top:50%;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;background:var(--gold);box-shadow:0 0 16px rgba(242,182,50,.9)}
-h1{font-size:clamp(46px,8.6vw,88px);line-height:1.02;color:#fff}
-.sub{margin:24px 0 0;font-size:clamp(20px,2.4vw,24px);line-height:1.35;font-weight:700;color:#fff}
-.t{margin:14px 0 32px;color:rgba(255,255,255,.78);font-size:18px;max-width:34em}
-@media(min-width:900px){.hero{padding:72px 0 100px}.hero-g{grid-template-columns:5fr 6fr;gap:64px}.hero-g .foto{order:-1}}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.55 Manrope,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+.in{max-width:1200px;margin:0 auto;padding:0 16px}
+.sec{padding:56px 0}@media(min-width:760px){.sec{padding:90px 0}}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.035em;text-wrap:balance}
+.ac{color:var(--gold)}
+/* шапка раздела: подпись слева, заголовок справа */
+.head{display:grid;gap:14px;margin-bottom:34px}
+.lbl{font-size:14px;font-style:italic;color:var(--mute);font-weight:500}
+.head h2{font-size:clamp(34px,5.4vw,64px);line-height:1.02}
+.head p{margin:8px 0 0;color:var(--ink2);font-size:clamp(17px,1.8vw,20px);max-width:40em}
+.head p b{color:var(--gold);font-weight:700}
+@media(min-width:900px){.head{grid-template-columns:3fr 9fr;gap:40px;align-items:start}.lbl{padding-top:14px}}
 /* карточки */
-.grid2{display:grid;gap:14px}
-@media(min-width:760px){.grid2{grid-template-columns:1fr 1fr;gap:18px}}
-.card{background:var(--grey);border-radius:16px;padding:26px 26px}
-.g .card{background:#fff}
-.card p{margin:0;font-size:18px;line-height:1.55;color:var(--ink2)}
-.note{margin-top:22px;padding:26px;border-radius:16px;background:var(--navy);color:#fff;font-size:19px;line-height:1.55}
-.note b{color:var(--gold)}
-.grid4{display:grid;gap:14px}
-@media(min-width:640px){.grid4{grid-template-columns:1fr 1fr}}
-@media(min-width:1000px){.grid4{grid-template-columns:repeat(4,1fr);gap:18px}}
-.ic{display:flex;flex-direction:column;gap:22px}
-.ic p{font-size:17px}
-.ico{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--gold)}
-.ico svg{width:24px;height:24px;fill:none;stroke:var(--navy);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.itog{margin-top:22px;padding:32px 28px;border-radius:16px;background:var(--navy);color:#fff;display:grid;gap:24px;align-items:center}
-.itog p{margin:0;font-size:clamp(21px,2.6vw,28px);line-height:1.35;font-weight:600}
-.itog b{color:var(--gold)}
-@media(min-width:900px){.itog{grid-template-columns:1fr auto;gap:40px;padding:40px 44px}}
-/* программа: блоки во всю ширину */
+.card{position:relative;background:var(--card);border-radius:28px;box-shadow:var(--sh);padding:28px 26px}
+@media(min-width:760px){.card{border-radius:34px;padding:34px 34px}}
+.card p{margin:0;font-size:18px;line-height:1.45;color:var(--ink)}
+.card b{color:var(--gold);font-weight:700}
+.dark{background:linear-gradient(160deg,var(--navy2),var(--navy));color:#fff}
+.dark p{color:rgba(255,255,255,.82)}.dark b{color:var(--gold2)}
+.tile{display:grid;place-items:center;width:56px;height:56px;border-radius:16px;background:#fff;box-shadow:0 10px 24px -12px rgba(15,27,61,.25),0 0 0 1px var(--line)}
+.tile svg{width:24px;height:24px;fill:none;stroke:var(--navy);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.card .tile{position:absolute;right:24px;top:24px}
+.dark .tile{background:rgba(255,255,255,.08);box-shadow:none}.dark .tile svg{stroke:var(--gold2)}
+/* кнопка: тёмная капсула со стрелкой */
+.btn{display:inline-flex;align-items:center;justify-content:space-between;gap:22px;min-height:68px;padding:8px 8px 8px 34px;border-radius:999px;background:linear-gradient(180deg,var(--navy2),var(--navy));color:#fff;text-decoration:none;font-weight:700;font-size:17px;box-shadow:0 20px 40px -18px rgba(15,27,61,.7);transition:transform .15s,filter .15s}
+.btn i{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--gold2);color:var(--navy);font-style:normal;font-size:22px;font-weight:700}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.1)}.btn:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+.btn.wide{display:flex;width:100%;justify-content:center;position:relative;min-height:84px;font-size:19px}
+.btn.wide i{position:absolute;right:14px;top:50%;transform:translateY(-50%)}
+@media(max-width:520px){.btn{display:flex;width:100%}}
+.ph{background:#fff4d6;border:1px dashed var(--gold);color:#7a5510;border-radius:6px;padding:0 6px;font-weight:600}
+.dark .ph{background:rgba(231,181,74,.14);color:var(--gold2);border-color:var(--gold2)}
+/* первый экран */
+.hero{padding:16px 0 40px}
+.hero-box{border-radius:36px;background:radial-gradient(800px 500px at 50% 30%,#fff,transparent 70%),linear-gradient(180deg,#eef0f4,#e6e9ef);padding:26px 16px 30px;overflow:hidden}
+@media(min-width:760px){.hero-box{border-radius:44px;padding:36px 34px 44px}}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:2px;position:relative;width:100%;max-width:440px;margin:0 auto 26px}
+.fact{background:#fff;padding:18px 10px;text-align:center;font-size:16px;line-height:1.35;color:var(--ink2);min-height:84px;display:flex;flex-direction:column;justify-content:center;box-shadow:var(--sh)}
+.fact b{display:block;font-size:19px;color:var(--ink);font-weight:800}
+.fact:first-child{border-radius:22px 8px 8px 22px}.fact:last-child{border-radius:8px 22px 22px 8px}
+.dot{position:absolute;left:50%;top:50%;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;background:var(--gold2);box-shadow:0 0 16px rgba(231,181,74,.9);z-index:1}
+.hero h1{text-align:center;font-size:clamp(52px,11vw,150px);line-height:.92;letter-spacing:-.05em;margin:6px 0 0}
+.hero .sub{text-align:center;margin:18px auto 0;max-width:24em;font-size:clamp(19px,2.2vw,24px);line-height:1.35;font-weight:600}
+.hg{display:grid;gap:16px;margin-top:30px}
+.hcards{display:grid;gap:14px}
+.hcard{min-height:150px;display:flex;align-items:flex-end;padding-right:96px}
+.foto{position:relative;width:100%;aspect-ratio:4/5;border-radius:32px;background:linear-gradient(180deg,#dfe3ea,#cfd5df);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;overflow:hidden;color:var(--navy)}
+.foto b{font-size:18px;text-transform:uppercase;letter-spacing:.1em}
+.foto span{font-size:14px;color:var(--mute)}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stat{display:flex;flex-direction:column;justify-content:flex-end;gap:16px}
+.stat .num{font-size:clamp(46px,5vw,64px);line-height:.95;font-weight:700;letter-spacing:-.04em;color:#fff}
+.stat .num span{color:var(--gold2)}
+.stat p{font-size:17px}
+.stat .btn{margin-top:10px;background:#fff;color:var(--navy);box-shadow:none}
+@media(min-width:960px){.hg{grid-template-columns:4fr 5fr 4fr;align-items:stretch}.foto{aspect-ratio:auto;min-height:560px;height:100%}.hcard{min-height:0;flex:1}.hcards{grid-template-rows:repeat(3,1fr)}}
+@media(max-width:959px){.hg .foto{order:-1}}
+/* сетки */
+.g2{display:grid;gap:16px}@media(min-width:760px){.g2{grid-template-columns:1fr 1fr;gap:20px}}
+.pain{min-height:170px;display:flex;align-items:flex-end;padding-right:96px}
+.wide-note{margin-top:20px}
+.wide-note p{font-size:clamp(19px,2vw,22px)}
+/* бенто «что изменится» */
+.bento{display:grid;gap:16px}
+@media(min-width:700px){.bento{grid-template-columns:1fr 1fr}}
+@media(min-width:1050px){.bento{grid-template-columns:repeat(4,1fr);gap:20px}.bento .itog{grid-column:span 2;grid-row:span 2}}
+.ch{min-height:210px;display:flex;align-items:flex-end}
+.ch p{font-size:17px}
+.itog{display:flex;flex-direction:column;justify-content:space-between;gap:30px;min-height:280px}
+.itog .big{font-size:clamp(28px,3.2vw,42px);line-height:1.08;font-weight:700;letter-spacing:-.03em;color:#fff}
+.itog .big span{color:var(--gold2)}
+.itog .btn{align-self:flex-start;background:#fff;color:var(--navy);box-shadow:none}
+/* программа */
 .blks{display:grid;gap:16px}
-.blk{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px 24px;display:grid;gap:18px}
-.chip{display:inline-block;background:var(--navy);color:var(--gold);font:800 13px/1 Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:9px 14px;border-radius:999px;margin-bottom:16px}
-.blk h3{font-size:clamp(24px,2.6vw,30px);line-height:1.15}
-.qq{margin:10px 0 0;font-size:18px;color:var(--mute);font-weight:600}
+.blk{display:grid;gap:22px}
+.bn{display:inline-block;font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.blk h3{font-size:clamp(26px,2.8vw,34px);line-height:1.08}
+.qq{margin:12px 0 0!important;color:var(--mute)!important;font-size:17px!important}
 .chev{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.chev li{position:relative;padding-left:32px;font-size:17px;line-height:1.5;color:var(--ink2)}
-.chev li::before{content:"";position:absolute;left:0;top:4px;width:18px;height:18px;border-radius:50%;background:var(--gold)}
-.chev li::after{content:"";position:absolute;left:5px;top:10px;width:5px;height:5px;border-right:2px solid var(--navy);border-top:2px solid var(--navy);transform:rotate(45deg)}
-@media(min-width:900px){.blk{grid-template-columns:4fr 7fr;gap:48px;padding:40px 44px}.chev{grid-template-columns:1fr 1fr;gap:14px 32px;align-content:start}}
-/* как проходит */
-.nums{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.nums li{display:flex;gap:18px;align-items:center;background:rgba(255,255,255,.06);border-radius:14px;padding:18px 20px}
-.nums span{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--gold);color:var(--navy);font-weight:800;font-size:18px}
-.nums p{margin:0;font-size:18px;color:rgba(255,255,255,.88)}
-.dk .ph{background:rgba(242,182,50,.15);color:var(--gold);border-color:var(--gold)}
-/* для кого */
-.yes{background:var(--navy);color:#fff}.yes p{color:rgba(255,255,255,.88)}.yes b{color:var(--gold)}
-/* о ведущей */
-.about{display:grid;gap:34px;align-items:center}
-.about p{margin:0 0 16px;font-size:18px;color:var(--ink2)}
-.about .name{font-size:24px;font-weight:800;color:var(--ink);margin:-14px 0 18px}
-@media(min-width:900px){.about{grid-template-columns:5fr 6fr;gap:64px}}
-.slot{display:grid;place-items:center;min-height:180px;border:1.5px dashed #c8ccd4;border-radius:16px;padding:24px;text-align:center;background:#fff}
+.chev li{position:relative;padding-left:30px;font-size:16.5px;line-height:1.5;color:var(--ink2)}
+.chev li b{color:var(--ink)}
+.chev li::before{content:"";position:absolute;left:0;top:4px;width:18px;height:18px;border-radius:50%;border:1.5px solid #cfd3dc}
+.chev li::after{content:"";position:absolute;left:5px;top:10px;width:5px;height:5px;border-right:1.5px solid var(--gold);border-top:1.5px solid var(--gold);transform:rotate(45deg)}
+@media(min-width:960px){.blk{grid-template-columns:4fr 8fr;gap:50px}.chev{grid-template-columns:1fr 1fr;gap:14px 34px;align-content:start}}
+/* строки «как проходит» */
+.rows{display:grid;gap:12px}
+.row{display:flex;align-items:center;gap:26px;background:#fff;border-radius:26px;box-shadow:var(--sh);padding:22px 28px;min-height:86px}
+.rn{flex:none;width:44px;font-size:15px;font-weight:700;color:var(--mute)}
+.row p{margin:0;font-size:clamp(17px,1.8vw,20px);font-weight:600;color:var(--ink)}
+.row p b{color:var(--ink)}
+.rows-cta{margin-top:16px}
+/* о ведущей: бенто */
+.about{display:grid;gap:16px}
+.about .foto{aspect-ratio:4/5}
+.about .card p{font-size:18px}
+.a-name{font-size:clamp(30px,3.4vw,44px);line-height:1.02;font-weight:700;letter-spacing:-.04em;margin:0 0 14px}
+.a-num{font-size:clamp(50px,5.4vw,72px);line-height:.95;font-weight:700;letter-spacing:-.04em;color:#fff;margin-bottom:12px}
+.a-num span{color:var(--gold2)}
+@media(min-width:960px){.about{grid-template-columns:5fr 4fr 4fr;grid-template-rows:auto auto}.about .foto{grid-row:span 2;aspect-ratio:auto;min-height:100%}.about .a-wide{grid-column:span 2}}
+.slot{display:grid;place-items:center;min-height:200px;border:1.5px dashed #cfd3dc;border-radius:30px;padding:24px;text-align:center;background:#fff}
 /* FAQ */
-.faq{border-top:1px solid var(--line)}
-.q{border-bottom:1px solid var(--line);padding:22px 0}
-.q summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;font-weight:700;font-size:19px;line-height:1.4}
+.faq{display:grid;gap:12px}
+.q{background:#fff;border-radius:26px;box-shadow:var(--sh);padding:24px 28px}
+.q summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;font-weight:700;font-size:18px;line-height:1.4}
 .q summary::-webkit-details-marker{display:none}
-.q summary::after{content:"+";flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--navy);font:700 22px/1 Manrope,sans-serif}
-.q[open] summary::after{content:"−"}
-.q summary:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:6px}
-.q p{margin:12px 0 0;padding-right:44px;color:var(--ink2);font-size:17px}
-.final{text-align:center}.final h2{margin-bottom:16px}
-.final .when{font-size:clamp(19px,2.2vw,23px);color:rgba(255,255,255,.85);margin:0 0 30px}
-footer{background:var(--navy);border-top:1px solid rgba(255,255,255,.08);padding:22px 0 36px;color:rgba(255,255,255,.5);font-size:14px;text-align:center}
+.q summary::after{content:"+";flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--bg);color:var(--navy);font:600 22px/1 Manrope,sans-serif}
+.q[open] summary::after{content:"−";background:var(--gold2)}
+.q summary:focus-visible{outline:3px solid var(--gold2);outline-offset:4px;border-radius:8px}
+.q p{margin:12px 0 0;padding-right:50px;color:var(--ink2);font-size:17px}
+.fin-box{text-align:center}
+.fin-box .head{grid-template-columns:1fr;text-align:center;justify-items:center}
+.fin-box .lbl{padding-top:0}
+footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 
-/* карточки поинтереснее */
-.pain{position:relative;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:24px 24px 24px 84px;min-height:110px;display:flex;align-items:center;transition:border-color .2s,transform .2s,box-shadow .2s}
-.pain::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:4px;border-radius:0 4px 4px 0;background:var(--gold)}
-.pn{position:absolute;left:24px;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--navy);color:var(--gold);font-weight:800;font-size:15px;letter-spacing:.02em}
-.pain:hover{border-color:var(--navy);transform:translateY(-2px);box-shadow:0 18px 36px -22px rgba(11,21,51,.45)}
-.pain p{color:var(--ink2)}
-.ic{position:relative;overflow:hidden;background:#fff;border:1.5px solid transparent;min-height:230px;transition:background .25s,transform .2s,box-shadow .2s}
-.ic .big{position:absolute;right:14px;top:4px;font-weight:800;font-size:76px;line-height:1;letter-spacing:-.04em;color:var(--grey);transition:color .25s}
-.ic .ico,.ic p{position:relative}
-.ic p{margin-top:auto}
-.ic:hover{background:var(--navy);transform:translateY(-3px);box-shadow:0 24px 44px -24px rgba(11,21,51,.6)}
-.ic:hover p{color:rgba(255,255,255,.86)}.ic:hover b{color:var(--gold)}.ic:hover .big{color:rgba(255,255,255,.07)}
-.blk{position:relative;overflow:hidden;transition:border-color .2s,box-shadow .2s}
-.blk:hover{border-color:var(--navy);box-shadow:0 24px 48px -30px rgba(11,21,51,.45)}
-.blk-h{position:relative}
-.bn{display:block;font-weight:800;font-size:clamp(64px,8vw,96px);line-height:.85;letter-spacing:-.05em;color:var(--navy);margin-bottom:14px}
-.bn::after{content:"";display:inline-block;width:.16em;height:.16em;margin-left:.06em;border-radius:50%;background:var(--gold)}
-.blk .chip{position:absolute;right:0;top:4px;margin:0}
-@media(min-width:900px){.blk .chip{position:static;margin:0 0 14px}.blk-h{border-right:1px solid var(--line);padding-right:32px}}
-.yes,.no{position:relative;padding-top:74px}
-.yes::before,.no::before{position:absolute;left:26px;top:24px;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;font-weight:800;font-size:18px}
-.yes::before{content:"✓";background:var(--gold);color:var(--navy)}
-.no::before{content:"✕";background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.btn span{white-space:nowrap}
+.stat .btn{align-self:stretch}
+/* фото в центре, карточки по бокам */
+.ring{display:grid;gap:16px}
+.side{display:grid;gap:14px}
+.ch{min-height:150px;padding-right:90px}
+.ring .foto{aspect-ratio:4/5}
+@media(min-width:1000px){.ring{grid-template-columns:1fr 1.05fr 1fr;gap:20px;align-items:stretch}.ring .foto{aspect-ratio:auto;height:100%;min-height:620px}.side{grid-template-rows:repeat(4,1fr)}.ch{min-height:0}}
+@media(max-width:999px){.ring .foto{order:-1}}
+.itog{margin-top:20px;min-height:0;display:grid;gap:22px}
+.itog .big{font-size:clamp(26px,3vw,40px)}
+@media(min-width:900px){.itog{grid-template-columns:1.3fr 1fr auto;align-items:center;gap:36px}}
+/* вопросы */
+.faqg{display:grid;gap:16px}
+@media(min-width:960px){.faqg{grid-template-columns:4fr 8fr;gap:20px;align-items:start}.ask{position:sticky;top:20px;min-height:460px}}
+.ask{display:flex;flex-direction:column;justify-content:space-between;gap:30px}
+.big2{font-size:clamp(28px,3vw,38px);line-height:1.05;font-weight:700;letter-spacing:-.03em;color:#fff}
+.big2 span{color:var(--gold2)}
+.ask .btn{background:#fff;color:var(--navy);box-shadow:none;align-self:flex-start}
+.q summary{display:grid;grid-template-columns:1fr auto;grid-template-areas:"n p" "t p";gap:12px 16px;align-items:start}
+.q summary::after{grid-area:p}
+.qn{grid-area:n;justify-self:start;background:var(--navy);color:#fff;font-size:14px;font-weight:600;padding:6px 14px;border-radius:999px}
+.qt{grid-area:t}
+.q[open]{background:linear-gradient(160deg,var(--navy2),var(--navy));color:#fff}
+.q[open] .qn{background:#fff;color:var(--navy)}
+.q[open] p{color:rgba(255,255,255,.8)}
+.q[open] summary::after{background:var(--gold2);color:var(--navy)}
 </style>
 </head>
 <body>
 <main>
 
-<section class="dk hero"><div class="in hero-g">
-  <div>
-    <div class="facts"><div class="fact">Старт:<b>17 января</b></div><i class="dot"></i><div class="fact">Длительность:<b>3 месяца</b></div></div>
-    <h1>Женщина-<span class="mk">лидер</span></h1>
-    <p class="sub">Поставьте себя на первое место в своей жизни и оставайтесь при этом женщиной</p>
-    <p class="t">Вы можете перестать сражаться, прятаться и бояться и просто стать собой. Выстроить внутренние опоры и вернуть источник энергии, который у женщины свой, а не заёмный мужской.</p>
-    __CTA__
+<section class="hero"><div class="in"><div class="hero-box">
+  <div class="facts"><div class="fact">Старт:<b>17 января</b></div><i class="dot"></i><div class="fact">Длительность:<b>3 месяца</b></div></div>
+  <h1>Женщина-<span class="ac">лидер</span></h1>
+  <p class="sub">Поставьте себя на первое место в своей жизни и оставайтесь при этом женщиной</p>
+  <div class="hg">
+    <div class="hcards">
+      <div class="card hcard">__I_rings__<p><b>Перестать</b> сражаться, прятаться и бояться и просто стать собой</p></div>
+      <div class="card hcard">__I_shield__<p><b>Выстроить</b> внутренние опоры</p></div>
+      <div class="card hcard">__I_spark__<p><b>Вернуть</b> источник энергии, который у женщины свой, а не заёмный мужской</p></div>
+    </div>
+    <div class="foto" id="foto-hero" role="img" aria-label="Место под фото Виолы Маро"><b>Фото Виолы</b><span>место под фото</span></div>
+    <div class="card dark stat">
+      <div class="num">Виола<br><span>Маро</span></div>
+      <p>Дипломированный психолог (СПбГУ), <b>25 лет</b> профессиональной практики. Автор концепции практической эмпатии.</p>
+      __CTA__
+    </div>
   </div>
-  <div class="foto" id="foto-hero" role="img" aria-label="Место под фото Виолы Маро"><b>Фото Виолы</b><span>место под фото (формат 4:5)</span></div>
+</div></div></section>
+
+<section class="sec" id="uznaete"><div class="in">
+  <div class="head"><span class="lbl">( узнаёте себя? )</span><h2>Узнаёте <span class="ac">себя?</span></h2></div>
+  <div class="g2">__RECOG__</div>
+  <div class="card dark wide-note"><p><b>Всё это решается</b>, потому что за каждым пунктом стоит конкретный механизм психики, и его можно разобрать.</p></div>
 </div></section>
 
-<section class="sec" id="uznaete"><div class="in narrow">
-  <h2>Узнаёте <span class="mk">себя?</span></h2>
-  <div class="grid2">__RECOG__</div>
-  <div class="note"><b>Всё это решается</b>, потому что за каждым пунктом стоит конкретный механизм психики, и его можно разобрать.</div>
-</div></section>
-
-<section class="sec g" id="izmenitsya"><div class="in">
-  <h2>Что изменится за <span class="mk">три месяца?</span></h2>
-  <div class="grid4">__CHANGE__</div>
-  <div class="itog"><p><b>Итог:</b> женщина, которая ведёт свою жизнь сама, опирается на себя и остаётся женщиной в работе, в семье и в отношениях.</p>__CTA__</div>
+<section class="sec" id="izmenitsya"><div class="in">
+  <div class="head"><span class="lbl">( результат )</span><h2>Что изменится <span class="ac">за три месяца?</span></h2></div>
+  <div class="ring">
+    <div class="side">__CH_L__</div>
+    <div class="foto" id="foto-rezultat" role="img" aria-label="Место под фото Виолы Маро"><b>Фото Виолы</b><span>место под фото</span></div>
+    <div class="side">__CH_R__</div>
+  </div>
+  <div class="card dark itog"><div class="big">Итог: женщина, которая <span>ведёт свою жизнь сама</span></div><p>Опирается на себя и остаётся женщиной в работе, в семье и в отношениях.</p>__CTA__</div>
 </div></section>
 
 <section class="sec" id="programma"><div class="in">
-  <h2><span class="mk">Программа</span></h2>
-  <p class="lead"><b>Пять блоков.</b> Виола ведёт вас от причин к опоре, а от опоры к состоянию, в котором силы не заканчиваются.</p>
+  <div class="head"><span class="lbl">( программа )</span><div><h2>Пять блоков, <span class="ac">от причин к опоре</span></h2><p>Виола ведёт вас от причин к опоре, а от опоры к состоянию, <b>в котором силы не заканчиваются</b>.</p></div></div>
   <div class="blks">__BLOCKS__</div>
 </div></section>
 
-<section class="sec dk" id="kak"><div class="in narrow">
-  <h2>Как проходит <span class="mk">программа?</span></h2>
+<section class="sec" id="kak"><div class="in">
+  <div class="head"><span class="lbl">( формат )</span><h2>Как проходит <span class="ac">программа?</span></h2></div>
   __HOW__
+  <div class="rows-cta">__CTA_WIDE__</div>
 </div></section>
 
-<section class="sec" id="dlya-kogo"><div class="in narrow">
-  <h2>Для кого эта <span class="mk">программа?</span></h2>
-  <div class="grid2">
-    <div class="card yes"><span class="eyebrow">Подойдёт</span><p>Программа для вас, если вы давно заботитесь о других и хотите наконец <b>заняться собой</b>, если вам <b>тесно в привычных ролях</b> или если вы уже справляетесь и <b>хотите расти</b>.</p></div>
-    <div class="card no"><span class="eyebrow">Не подойдёт</span><p>Если вы ищете <b>быстрый способ заработать</b> или <b>переделать другого человека</b>, программа вам не подойдёт, здесь работа идёт с вами.</p></div>
+<section class="sec" id="dlya-kogo"><div class="in">
+  <div class="head"><span class="lbl">( для кого )</span><h2>Для кого <span class="ac">эта программа?</span></h2></div>
+  <div class="g2">
+    <div class="card dark pain">__I_heart__<p><b>Для вас</b>, если вы давно заботитесь о других и хотите наконец заняться собой, если вам тесно в привычных ролях или если вы уже справляетесь и хотите расти.</p></div>
+    <div class="card pain">__I_scales__<p><b>Не подойдёт</b>, если вы ищете быстрый способ заработать или переделать другого человека: здесь работа идёт с вами.</p></div>
   </div>
 </div></section>
 
-<section class="sec g" id="vedet"><div class="in about">
-  <div class="foto lt" id="foto-viola" role="img" aria-label="Место под фото Виолы Маро"><b>Фото Виолы</b><span>место под фото</span></div>
-  <div>
-    <h2>Кто <span class="mk">ведёт?</span></h2>
-    <p class="name">Виола Маро</p>
-    <p><b>Дипломированный психолог (СПбГУ)</b>, психотерапевт по образованию и по призванию. <b>25 лет</b> профессиональной практики. Живёт в Италии.</p>
-    <p>Идеолог и популяризатор <b>концепции практической эмпатии</b>, на которой построена вся её авторская линейка образовательных продуктов. Автор обучающих программ по психологии отношений и самореализации.</p>
-    <p>Виола совмещает <b>глубокую эмпатию</b> с <b>чёткой системной методологией</b>, то есть остаётся гуманистом и при этом «технарём» в психологии.</p>
+<section class="sec" id="vedet"><div class="in">
+  <div class="head"><span class="lbl">( ведущая )</span><h2>Кто <span class="ac">ведёт?</span></h2></div>
+  <div class="about">
+    <div class="foto" id="foto-viola" role="img" aria-label="Место под фото Виолы Маро"><b>Фото Виолы</b><span>место под фото</span></div>
+    <div class="card"><div class="a-name">Виола <span class="ac">Маро</span></div><p><b>Дипломированный психолог</b> (СПбГУ), психотерапевт по образованию и по призванию. Живёт в Италии.</p></div>
+    <div class="card dark"><div class="a-num">25 <span>лет</span></div><p>профессиональной практики</p></div>
+    <div class="card a-wide"><p><b>Идеолог и популяризатор</b> концепции практической эмпатии, на которой построена вся её авторская линейка образовательных продуктов. Автор обучающих программ по психологии отношений и самореализации.</p><p style="margin-top:14px">Виола совмещает <b>глубокую эмпатию</b> с чёткой системной методологией, то есть остаётся гуманистом и при этом «технарём» в психологии.</p></div>
   </div>
 </div></section>
 
 <section class="sec" id="otzyvy"><div class="in">
-  <h2>Что говорят <span class="mk">участницы</span></h2>
+  <div class="head"><span class="lbl">( отзывы )</span><h2>Что говорят <span class="ac">участницы</span></h2></div>
   <div class="slot"><span class="ph">[МЕСТО ПОД ОТЗЫВЫ, ВСТАВИМ СКРИНЫ]</span></div>
 </div></section>
 
-<section class="sec g" id="tarify"><div class="in narrow">
-  <h2>Стоимость <span class="mk">и оплата</span></h2>
+<section class="sec" id="tarify"><div class="in">
+  <div class="head"><span class="lbl">( стоимость )</span><h2>Стоимость <span class="ac">и оплата</span></h2></div>
   <div class="slot"><span class="ph">[БЛОК ТАРИФОВ, ЗАПОЛНИМ ПОСЛЕ РАЗГОВОРА С ВИОЛОЙ]</span></div>
 </div></section>
 
-<section class="sec" id="voprosy"><div class="in narrow">
-  <h2>Вопросы <span class="mk">и ответы</span></h2>
-  <div class="faq">__FAQ__</div>
+<section class="sec" id="voprosy"><div class="in">
+  <div class="head"><span class="lbl">( вопросы )</span><h2>Вопросы <span class="ac">и ответы</span></h2></div>
+  <div class="faqg">
+    <div class="card dark ask"><div><div class="big2">Не нашли ответ <span>на свой вопрос?</span></div><p style="margin-top:12px">Задайте его <span class="ph">[КОМУ И ГДЕ: ИМЯ, ТЕЛЕГРАМ ИЛИ ВОТСАП]</span></p></div><a class="btn" href="#"><span>Задать вопрос</span><i aria-hidden="true">↗</i></a></div>
+    <div class="faq">__FAQ__</div>
+  </div>
 </div></section>
 
-<section class="sec dk final" id="zapis"><div class="in narrow">
-  <h2>Как попасть <span class="mk">в программу?</span></h2>
-  <p class="when">Старт <b>17 января</b>, мест __SEATS__.</p>
-  __CTA__
+<section class="sec" id="zapis"><div class="in fin-box">
+  <div class="head"><span class="lbl">( запись )</span><div><h2>Как попасть <span class="ac">в программу?</span></h2><p style="margin:14px auto 0">Старт <b>17 января</b>, мест __SEATS__.</p></div></div>
+  __CTA_WIDE__
 </div></section>
 
 </main>

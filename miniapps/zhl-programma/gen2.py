@@ -2,7 +2,7 @@
 # Вариант 2 страницы «Женщина-лидер»: светлый, сине-стальной (референс с Behance). Собирает v2/index.html.
 import html
 PH = lambda s: '<span class="ph">%s</span>' % html.escape(s)
-CTA = '<a class="btn" href="../../zhl/">Хочу в программу</a>'
+CTA = '<a class="btn" href="../../zhl/"><span>Хочу в программу</span><i aria-hidden="true">↗</i></a>'
 
 recog = ["Вы справляетесь <b>со всем на свете</b>, а <b>себя в списке дел</b> так и не нашли.",
 "В работе и в «мужском мире» приходится выбирать, <b>быть жёсткой или удобной</b>, и женщина внутри от этого устала.",
@@ -19,8 +19,14 @@ I = {
 'leaf':'<path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19l7-7"/>',
 'shield':'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>',
 'heart':'<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/>',
+'list':'<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/>',
+'scales':'<path d="M12 3v18M5 7h14"/><path d="M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/>',
+'repeat':'<path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/>',
+'bolt':'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
+'battery':'<rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 11v2"/><path d="M6 11v2"/>',
+'clock':'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
 'chart':'<path d="M4 20h16"/><path d="M7 16l4-4 3 3 5-6"/><path d="M15 9h4v4"/>'}
-def icon(k): return '<span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">%s</svg></span>' % I[k]
+def icon(k): return '<span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true">%s</svg></span>' % I[k]
 
 change = [('spark',"<b>Решения</b> принимаются из внутренней силы, и страх больше ими не руководит."),
 ('eye',"<b>Интуиция</b> отделяется от тревоги, и на неё можно опираться."),
@@ -79,15 +85,20 @@ faq = [("Нужно ли быть на встречах в определённ�
 ("Как оплатить, если я не плачу картой онлайн?", PH('[ОТВЕТ ПО ОПЛАТЕ]'))]
 
 
-recog_h = ''.join('<div class="card pain"><span class="pn">%02d</span><p>%s</p></div>' % (n,t) for n,t in enumerate(recog,1))
-change_h = ''.join('<div class="card ic"><span class="big">%02d</span>%s<p>%s</p></div>' % (n, icon(k), t) for n,(k,t) in enumerate(change,1))
-blocks_h = ''.join('<article class="blk"><div class="blk-h"><span class="bn">0%d</span><span class="chip">Блок</span><h3>%s</h3><p class="qq">%s</p></div><ul class="chev">%s</ul></article>'
+RI=['list','scales','repeat','bolt','battery','clock']
+recog_h = ''.join('<div class="card pain">%s<p>%s</p></div>' % (icon(RI[n]), t) for n,t in enumerate(recog))
+ch = ['<div class="card ch">%s<p>%s</p></div>' % (icon(k), t) for k,t in change]
+ch_l, ch_r = ''.join(ch[:4]), ''.join(ch[4:])
+change_h = ''
+blocks_h = ''.join('<article class="card blk"><div class="blk-h"><span class="bn">Блок %d</span><h3>%s</h3><p class="qq">%s</p></div><ul class="chev">%s</ul></article>'
    % (n,t,q,''.join('<li>%s</li>' % i for i in it)) for n,(t,q,it) in enumerate(blocks,1))
-how_h = '<ol class="nums">' + ''.join('<li><span>%d</span><p>%s</p></li>' % (n,t) for n,t in enumerate(how_items,1)) + '</ol>'
-faq_h = ''.join('<details class="q"><summary>%s</summary><p>%s</p></details>' % f for f in faq)
-
+how_h = '<div class="rows">' + ''.join('<div class="row"><span class="rn">%02d</span><p>%s</p></div>' % (n,t) for n,t in enumerate(how_items,1)) + '</div>'
+faq_h = ''.join('<details class="q"%s><summary><span class="qn">Вопрос %d</span><span class="qt">%s</span></summary><p>%s</p></details>' % (' open' if n==3 else '', n, a, b) for n,(a,b) in enumerate(faq,1))
 PAGE = open('page2.tpl',encoding='utf-8').read()
-out = (PAGE.replace('__CTA__',CTA).replace('__SEATS__',PH('[ЧИСЛО]')).replace('__RECOG__',recog_h)
- .replace('__CHANGE__',change_h).replace('__BLOCKS__',blocks_h).replace('__HOW__',how_h).replace('__FAQ__',faq_h))
+import re
+PAGE = re.sub(r'__I_(\w+)__', lambda m: icon(m.group(1)), PAGE)
+CTA_WIDE = CTA.replace('class="btn"','class="btn wide"')
+out = (PAGE.replace('__CTA_WIDE__',CTA_WIDE).replace('__CTA__',CTA).replace('__SEATS__',PH('[ЧИСЛО]')).replace('__RECOG__',recog_h)
+ .replace('__CH_L__',ch_l).replace('__CH_R__',ch_r).replace('__BLOCKS__',blocks_h).replace('__HOW__',how_h).replace('__FAQ__',faq_h))
 open('v2/index.html','w',encoding='utf-8').write(out)
 print(len(out))
