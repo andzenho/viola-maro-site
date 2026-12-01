@@ -237,6 +237,28 @@ footer a{color:var(--ink2)}
 .dp{font-size:17px!important;line-height:1.6}
 .day h3{font-size:30px}
 .mini li{font-size:15px!important}
+
+/* ===== карточки дней: «три монеты» ===== */
+.mcs3{max-width:1180px;margin:0 auto;display:grid;gap:22px}
+@media(min-width:960px){.mcs3{grid-template-columns:repeat(3,1fr)}}
+.mc{--c:#6b7686;--c3:#eef1f5;background:#fff;border-radius:28px;padding:30px 26px;box-shadow:0 20px 50px -30px rgba(90,50,10,.45);border-top:6px solid var(--c)}
+.mc.fire{--c:#c4142c;--c3:#fff0e6}.mc.gold{--c:#a8700c;--c3:#fff6df}
+.coin{position:relative;width:150px;height:150px;border-radius:50%;margin:0 0 20px}
+.coin img{position:absolute;inset:-12%;width:124%;height:124%;object-fit:contain}
+.lead .coin{background:radial-gradient(circle at 35% 30%,#e9edf2,#8a94a3 60%,#4b5563)}
+.fire .coin{background:radial-gradient(circle at 35% 30%,#ffd27a,#ff6a2a 50%,#b3122a);box-shadow:0 0 40px rgba(255,106,42,.6)}
+.gold .coin{background:radial-gradient(circle at 35% 30%,#fff6cf,#f2c75a 50%,#a8700c);box-shadow:0 0 50px rgba(242,199,90,.8)}
+.coin.has{background:none!important;box-shadow:none!important}
+.mcd{margin:0;font:800 18px/1.2 Manrope,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--c)}
+.mcn{margin:4px 0 0;font-family:Oranienbaum,serif;font-weight:400;font-size:48px;line-height:1;color:var(--c)}
+.mcs{margin:8px 0 12px;font-size:21px;font-weight:800;line-height:1.3;color:#2a1a12}
+.mcl{margin:0 0 12px;font-weight:700;font-size:17px;color:#2a1a12}
+.mcli{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.mcli li{position:relative;padding-left:26px;font-size:17px;line-height:1.45;color:#3a2a20}
+.mcli li::before{content:"";position:absolute;left:2px;top:.5em;width:10px;height:10px;border-radius:50%;background:var(--c)}
+.mc .mini{border-top:0;margin-top:18px;padding-top:0;gap:8px}
+.mc .mini li{padding:6px 12px;border-radius:999px;background:var(--c3);color:var(--c)!important;font-size:14px}
+.mc .mini .ic{display:none}
 </style>
 </head>
 <body>
@@ -266,7 +288,7 @@ __WAVE__
 
 <section class="sec" id="tri-dnya"><div class="in">
   <h2>Три дня, три шага</h2>
-  <div class="days">__DAYS__</div>
+  <div class="mcs3">__DAYS__</div>
   <div class="center"><a class="btn" href="__PAY__">Хочу эти три дня</a></div>
 </div></section>
 
