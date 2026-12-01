@@ -213,6 +213,17 @@ footer a{color:var(--ink2)}
 /* карточки дней: ровно, лента огня не вылезает */
 .day{overflow:hidden}
 .d1.reveal.on{transform:none}
+
+/* все три карточки одной структуры: картинка сверху, текст снизу */
+.d2{padding-top:0!important;background:linear-gradient(180deg,#e8642a 0%,#c4142c 45%,#7a0614 100%)!important}
+.d2 .dimg{position:relative!important;inset:auto!important;height:auto!important;aspect-ratio:16/10!important;padding-top:0!important;align-items:center!important}
+.d2::before,.d2::after{display:none!important}
+.d2 .dtxt{position:relative;margin-top:0;background:linear-gradient(180deg,rgba(122,6,20,0) 0%,rgba(122,6,20,.55) 18%,#6a0512 100%)}
+/* золото: градиент под текстом для читаемости */
+.d3 .dtxt{background:linear-gradient(180deg,rgba(90,52,4,0) 0%,rgba(90,52,4,.55) 16%,rgba(58,32,2,.92) 100%)}
+.d3 h3{color:#fff3cf!important}
+.d3 .dp{color:rgba(255,244,214,.92)!important}
+.d3 .mini{border-color:rgba(255,228,154,.3)!important}.d3 .mini li{color:#ffe49a!important}
 </style>
 </head>
 <body>
