@@ -219,6 +219,9 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 .itog-t p{margin-top:12px;font-size:18px}
 @media(min-width:900px){.itog{grid-template-columns:1fr auto!important;align-items:center!important;gap:48px!important}}
 .card.dark.itog .btn{align-self:center}
+.ph2{background:#eef0f4;border-radius:32px;overflow:hidden;min-height:520px;box-shadow:var(--sh)}
+.ph2 img{position:absolute;inset:0;left:0;transform:none;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 12%}
+@media(max-width:999px){.ph2{aspect-ratio:941/1300;min-height:0}}
 /* ===== обычная кнопка ===== */
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:86px;padding:26px 56px;border-radius:24px;background:linear-gradient(135deg,#2e4a92 0%,#1a2b5e 55%,#14234f 100%);color:#fff;text-decoration:none;font:800 17px/1.2 Manrope,sans-serif;letter-spacing:.06em;text-transform:uppercase;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.32),0 18px 36px -16px rgba(15,27,61,.6);transition:transform .15s,filter .15s}
 .btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
@@ -256,7 +259,7 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
   <div class="head"><h2>Что изменится <span class="ac">за три месяца?</span></h2></div>
   <div class="ring">
     <div class="side">__CH_L__</div>
-    <div class="cut" id="foto-rezultat" role="img" aria-label="Место под фото Виолы Маро"><span>место под фото Виолы<br>без рамки</span></div>
+    <div class="cut has ph2" id="foto-rezultat"><img src="img/viola-ruki.webp" alt="Виола Маро" width="941" height="1672" loading="lazy"></div>
     <div class="side">__CH_R__</div>
   </div>
   <div class="card dark itog"><div class="itog-t"><div class="big">Итог: женщина, которая <span>ведёт свою жизнь сама</span></div><p>Опирается на себя и остаётся женщиной в работе, в семье и в отношениях.</p></div>__CTA__</div>
