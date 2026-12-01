@@ -55,7 +55,7 @@ PRICE = ['Три праздничных дня','Аудио Виолы Маро'
 price_h = ''.join('<li>%s<span>%s</span></li>' % (svg(I['check'],'ck'),t) for t in PRICE)
 
 WAVE = '<div class="wave" aria-hidden="true"><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path d="M0 20 C 100 2, 200 38, 300 20 S 500 2, 600 20 S 800 38, 900 20 S 1100 2, 1200 20" /></svg></div>'
-GARLAND = '<div class="garland" aria-hidden="true"><div class="gph"><span>место под гирлянду: еловые ветки со снегом сверху, тёплые огоньки, шары на нитях снизу. Широкая бесшовная PNG-картинка на прозрачном фоне.</span></div></div>'
+GARLAND = '<div class="garland" aria-hidden="true"><img src="img/garland.webp" alt="" loading="lazy"></div>'
 
 FEAT = [('spark','Авторские практики','Виолы Маро'),('msg','Закрытый канал','в Telegram и Max'),('coin','Всего 990 ₽','12 $ · 11 €')]
 feat_h = ''.join('<div class="feat">%s<div><b>%s</b><span>%s</span></div></div>' % (svg(I[i],'fi'),a,b) for i,a,b in FEAT)
