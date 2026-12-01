@@ -101,5 +101,20 @@ CTA_WIDE = CTA.replace('class="btn"','class="btn wide"')
 PLIST = ''.join('<li><span class="pn">%02d</span><b>%s</b><em>%s</em></li>' % (n,t,q) for n,(t,q,it) in enumerate(blocks,1))
 out = (PAGE.replace('__PLIST__',PLIST).replace('__CTA_WIDE__',CTA_WIDE).replace('__CTA__',CTA).replace('__SEATS__',PH('[ЧИСЛО]')).replace('__RECOG__',recog_h)
  .replace('__CH_L__',ch_l).replace('__CH_R__',ch_r).replace('__BLOCKS__',blocks_h).replace('__HOW__',how_h).replace('__FAQ__',faq_h))
+
+# Без висячих предлогов, союзов и частиц: неразрывный пробел после коротких слов и перед «же/ли/бы» и тире
+SHORT = 'в|во|и|а|но|да|с|со|к|ко|у|о|об|обо|от|ото|до|на|за|по|из|изо|не|ни|для|при|без|над|под|про|что|как|или|то|их|её|ее|ее|вы|я|мы|ты|он|она|мне|вам|нам|это|так|уже|ещё|если|чем|чтобы|где|когда|раз|вас|все|всё|ваш|ваши|свой|своё|свою|свои'
+_rx_after = re.compile(r'(?<![\w\-])(' + SHORT + r')\s+(?=[\w«(\[<])', re.I)
+_rx_before = re.compile(r'\s+(же|ли|бы|ль|ж)(?![\w\-])', re.I)
+def nbsp_text(txt):
+    for _ in range(2):
+        txt = _rx_after.sub(lambda m: m.group(1) + '\u00a0', txt)
+    txt = _rx_before.sub(lambda m: '\u00a0' + m.group(1), txt)
+    txt = re.sub(r'\s+—', '\u00a0—', txt)
+    return txt
+def typograf(html_):
+    parts = re.split(r'(<style.*?</style>|<script.*?</script>|<[^>]+>)', html_, flags=re.S)
+    return ''.join(p if p.startswith('<') else nbsp_text(p) for p in parts)
+out = typograf(out)
 open('v2/index.html','w',encoding='utf-8').write(out)
 print(len(out))
