@@ -213,6 +213,9 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 .hz .sub b{font-weight:700;color:var(--ink)}
 .row p{font-weight:500;color:var(--ink2)}
 .row p b{font-weight:700;color:var(--ink)}
+@media(min-width:900px){.head{grid-template-columns:1fr}}
+.chev li::before{content:"";position:absolute;left:0;top:2px;width:20px;height:20px;border:0;border-radius:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='9' fill='none' stroke='%23cfd3dc' stroke-width='1.5'/%3E%3Cpath d='M8.5 6.5L12 10l-3.5 3.5' fill='none' stroke='%23c8942a' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px 20px no-repeat}
+.chev li::after{content:none}
 /* ===== обычная кнопка ===== */
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:86px;padding:26px 56px;border-radius:24px;background:linear-gradient(135deg,#2e4a92 0%,#1a2b5e 55%,#14234f 100%);color:#fff;text-decoration:none;font:800 17px/1.2 Manrope,sans-serif;letter-spacing:.06em;text-transform:uppercase;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.32),0 18px 36px -16px rgba(15,27,61,.6);transition:transform .15s,filter .15s}
 .btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
@@ -241,13 +244,13 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 </div></div></section>
 
 <section class="sec" id="uznaete"><div class="in">
-  <div class="head"><span class="lbl">( узнаёте себя? )</span><h2>Узнаёте <span class="ac">себя?</span></h2></div>
+  <div class="head"><h2>Узнаёте <span class="ac">себя?</span></h2></div>
   <div class="g2">__RECOG__</div>
   <div class="card dark wide-note"><p><b>Всё это решается</b>, потому что за каждым пунктом стоит конкретный механизм психики, и его можно разобрать.</p></div>
 </div></section>
 
 <section class="sec" id="izmenitsya"><div class="in">
-  <div class="head"><span class="lbl">( результат )</span><h2>Что изменится <span class="ac">за три месяца?</span></h2></div>
+  <div class="head"><h2>Что изменится <span class="ac">за три месяца?</span></h2></div>
   <div class="ring">
     <div class="side">__CH_L__</div>
     <div class="cut" id="foto-rezultat" role="img" aria-label="Место под фото Виолы Маро"><span>место под фото Виолы<br>без рамки</span></div>
@@ -257,18 +260,18 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 </div></section>
 
 <section class="sec" id="programma"><div class="in">
-  <div class="head"><span class="lbl">( программа )</span><div><h2>Пять блоков, <span class="ac">от причин к опоре</span></h2><p>Виола ведёт вас от причин к опоре, а от опоры к состоянию, <b>в котором силы не заканчиваются</b>.</p></div></div>
+  <div class="head"><div><h2>Пять блоков, <span class="ac">от причин к опоре</span></h2><p>Виола ведёт вас от причин к опоре, а от опоры к состоянию, <b>в котором силы не заканчиваются</b>.</p></div></div>
   <div class="blks">__BLOCKS__</div>
 </div></section>
 
 <section class="sec" id="kak"><div class="in">
-  <div class="head"><span class="lbl">( формат )</span><h2>Как проходит <span class="ac">программа?</span></h2></div>
+  <div class="head"><h2>Как проходит <span class="ac">программа?</span></h2></div>
   __HOW__
   <div class="rows-cta">__CTA_WIDE__</div>
 </div></section>
 
 <section class="sec" id="dlya-kogo"><div class="in">
-  <div class="head"><span class="lbl">( для кого )</span><h2>Для кого <span class="ac">эта программа?</span></h2></div>
+  <div class="head"><h2>Для кого <span class="ac">эта программа?</span></h2></div>
   <div class="g2">
     <div class="card dark pain">__I_heart__<p><b>Для вас</b>, если вы давно заботитесь о других и хотите наконец заняться собой, если вам тесно в привычных ролях или если вы уже справляетесь и хотите расти.</p></div>
     <div class="card pain">__I_scales__<p><b>Не подойдёт</b>, если вы ищете быстрый способ заработать или переделать другого человека: здесь работа идёт с вами.</p></div>
@@ -276,7 +279,7 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 </div></section>
 
 <section class="sec" id="vedet"><div class="in">
-  <div class="head"><span class="lbl">( ведущая )</span><h2>Кто <span class="ac">ведёт?</span></h2></div>
+  <div class="head"><h2>Кто <span class="ac">ведёт?</span></h2></div>
   <div class="about">
     <div class="foto" id="foto-viola" role="img" aria-label="Место под фото Виолы Маро"><b>Фото Виолы</b><span>место под фото</span></div>
     <div class="card"><div class="a-name">Виола <span class="ac">Маро</span></div><p><b>Дипломированный психолог</b> (СПбГУ), психотерапевт по образованию и по призванию. Живёт в Италии.</p></div>
@@ -286,17 +289,17 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 </div></section>
 
 <section class="sec" id="otzyvy"><div class="in">
-  <div class="head"><span class="lbl">( отзывы )</span><h2>Что говорят <span class="ac">участницы</span></h2></div>
+  <div class="head"><h2>Что говорят <span class="ac">участницы</span></h2></div>
   <div class="slot"><span class="ph">[МЕСТО ПОД ОТЗЫВЫ, ВСТАВИМ СКРИНЫ]</span></div>
 </div></section>
 
 <section class="sec" id="tarify"><div class="in">
-  <div class="head"><span class="lbl">( стоимость )</span><h2>Стоимость <span class="ac">и оплата</span></h2></div>
+  <div class="head"><h2>Стоимость <span class="ac">и оплата</span></h2></div>
   <div class="slot"><span class="ph">[БЛОК ТАРИФОВ, ЗАПОЛНИМ ПОСЛЕ РАЗГОВОРА С ВИОЛОЙ]</span></div>
 </div></section>
 
 <section class="sec" id="voprosy"><div class="in">
-  <div class="head"><span class="lbl">( вопросы )</span><h2>Вопросы <span class="ac">и ответы</span></h2></div>
+  <div class="head"><h2>Вопросы <span class="ac">и ответы</span></h2></div>
   <div class="faqg">
     <div class="card dark ask"><div><div class="big2">Не нашли ответ <span>на свой вопрос?</span></div><p style="margin-top:12px">Задайте его <span class="ph">[КОМУ И ГДЕ: ИМЯ, ТЕЛЕГРАМ ИЛИ ВОТСАП]</span></p></div><a class="btn" href="#">Задать вопрос</a></div>
     <div class="faq">__FAQ__</div>
@@ -304,7 +307,7 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 </div></section>
 
 <section class="sec" id="zapis"><div class="in fin-box">
-  <div class="head"><span class="lbl">( запись )</span><div><h2>Как попасть <span class="ac">в программу?</span></h2><p style="margin:14px auto 0">Старт <b>17 января</b>, мест __SEATS__.</p></div></div>
+  <div class="head"><div><h2>Как попасть <span class="ac">в программу?</span></h2><p style="margin:14px auto 0">Старт <b>17 января</b>, мест __SEATS__.</p></div></div>
   __CTA_WIDE__
 </div></section>
 
