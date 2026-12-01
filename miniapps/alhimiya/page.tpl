@@ -26,10 +26,10 @@ h2{font-size:clamp(42px,7vw,76px);line-height:1;text-align:center;margin-bottom:
 .ph{display:flex;align-items:center;justify-content:center;text-align:center;font-size:13.5px;line-height:1.4;padding:14px}
 
 /* ===== Блок 1 ===== */
-.hero{position:relative;overflow:hidden;color:#fff;padding:30px 0 56px;background:radial-gradient(800px 520px at 82% 30%,rgba(255,120,80,.25),transparent 65%),linear-gradient(170deg,var(--red3) 0%,var(--red) 40%,var(--red2) 100%)}
-@media(min-width:960px){.hero{padding:56px 0 130px;background-image:url("img/hero-pc.webp");background-size:cover;background-position:center right}}
-.hero-mphoto{display:block;width:100%;height:auto;border-radius:28px;margin:22px 0 0;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
-@media(min-width:960px){.hero-mphoto{display:none}}
+.hero{position:relative;overflow:hidden;color:#fff;padding:30px 0 56px;background-image:url("img/hero-m.webp");background-size:cover;background-position:top center}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(60,4,10,0) 0%,rgba(60,4,10,.12) 18%,rgba(55,4,9,.58) 32%,rgba(50,3,8,.72) 100%)}
+@media(min-width:960px){.hero{padding:56px 0 130px;background-image:url("img/hero-pc.webp");background-position:center right}
+ .hero::before{background:linear-gradient(90deg,rgba(60,4,10,.8) 0%,rgba(60,4,10,.55) 38%,rgba(60,4,10,0) 62%)}}
 .hg{position:relative;z-index:2;display:grid;gap:0}
 .kick2{margin:0 0 14px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7);text-align:center}
 .datebadge{display:inline-flex;align-items:center;gap:10px;margin:0 0 22px;padding:12px 24px;border-radius:999px;background:linear-gradient(180deg,#ffe49a,#f5c04e 55%,#dc9d24);box-shadow:0 14px 30px -12px rgba(0,0,0,.5),inset 0 0 0 1.5px rgba(255,255,255,.6)}
@@ -277,7 +277,6 @@ footer a{color:var(--ink2)}
       <p>Расчистить место, зажечь свои желания и взять с собой всё лучшее с трансформацией качества жизни и внутреннего состояния.</p>
     </div>
     <p class="hook">Такое бывает один раз в году</p>
-    <img class="hero-mphoto" src="img/hero-m.webp" alt="Виола Маро на фоне новогодней ёлки">
     <div class="feats">__FEAT__</div>
     <a class="btn" href="__PAY__">Принять участие</a>
     <p class="capline">Виола Маро, психолог и психотерапевт. Ведёт программу сама</p>
