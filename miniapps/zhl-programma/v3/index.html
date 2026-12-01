@@ -387,6 +387,15 @@ main>section:not(.hero) .card:not(.dark) .ac{color:#b5790a}
 .head h2,.fin-box h2{font-family:Oranienbaum,"Times New Roman",serif!important;font-weight:400!important;letter-spacing:0!important}
 .head h2{font-size:clamp(44px,6.4vw,84px);line-height:1}
 @media(max-width:999px){.st-ring{display:none}}
+
+/* «Что изменится»: Виола на тёмном фоне без арки */
+@media(min-width:1000px){
+ .ring.va .rphoto{border-radius:0!important;background:none!important;box-shadow:none!important;overflow:visible!important;margin-top:0!important}
+ .ring.va .rphoto img{left:50%!important;bottom:0!important;transform:translateX(-50%)!important;height:100%!important;width:auto!important;
+  -webkit-mask-image:linear-gradient(to bottom,#000 75%,transparent 100%),linear-gradient(to right,transparent 0,#000 14%,#000 86%,transparent 100%);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to bottom,#000 75%,transparent 100%),linear-gradient(to right,transparent 0,#000 14%,#000 86%,transparent 100%);mask-composite:intersect}
+ .ring.va .side{z-index:2}
+}
 </style>
 </head>
 <body>
@@ -418,7 +427,7 @@ main>section:not(.hero) .card:not(.dark) .ac{color:#b5790a}
   <div class="head"><h2>Что изменится <span class="ac">за три месяца?</span></h2></div>
   <div class="ring va"><div class="stars st-ring" aria-hidden="true"><i class="st st1"></i><i class="st st2"></i><i class="st st3"></i><i class="st st4"></i><i class="st st5"></i><i class="st st6"></i><i class="st st7"></i></div>
     <div class="side"><div class="card ch"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg></span><p><b>Решения</b> принимаются из внутренней силы, и страх больше ими не руководит.</p></div><div class="card ch"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><p><b>Интуиция</b> отделяется от тревоги, и на неё можно опираться.</p></div><div class="card ch"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.6-1.7"/></svg></span><p><b>Роль жертвы или спасательницы</b> остаётся в прошлом, чужие сценарии больше не отыгрываются.</p></div><div class="card ch"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="12" r="5"/><circle cx="15" cy="12" r="5"/></svg></span><p><b>В паре</b> получается оставаться собой и говорить без взаимных обвинений.</p></div></div>
-    <div class="rphoto" id="foto-rezultat" aria-hidden="true"><img src="../v2/img/viola-ruki.webp" alt="" width="941" height="1672" loading="lazy"></div>
+    <div class="rphoto" id="foto-rezultat" aria-hidden="true"><img src="../v2/img/viola-ruki-dark.webp" alt="" width="941" height="1672" loading="lazy"></div>
     <div class="side"><div class="card ch"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19l7-7"/></svg></span><p><b>Удовольствие, расслабление и свобода</b> в теле возвращаются без чувства вины.</p></div><div class="card ch"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><p><b>Личные границы</b> выстроены, критика и давление переживаются спокойно.</p></div><div class="card ch"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></span><p><b>С другими женщинами</b> складывается поддержка вместо конкуренции.</p></div><div class="card ch"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M7 16l4-4 3 3 5-6"/><path d="M15 9h4v4"/></svg></span><p>Появляется <b>свой план</b>, как вести жизнь и распоряжаться ресурсами.</p></div></div>
   </div>
   <div class="card dark itog"><div class="itog-t"><div class="big">Итог: женщина, которая <span>ведёт свою жизнь сама</span></div><p>Опирается на себя и остаётся женщиной в работе, в семье и в отношениях.</p></div><a class="btn" href="../../zhl/">Принять участие</a></div>

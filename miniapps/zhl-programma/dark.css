@@ -106,3 +106,12 @@ main>section:not(.hero) .card:not(.dark) .ac{color:#b5790a}
 .head h2,.fin-box h2{font-family:Oranienbaum,"Times New Roman",serif!important;font-weight:400!important;letter-spacing:0!important}
 .head h2{font-size:clamp(44px,6.4vw,84px);line-height:1}
 @media(max-width:999px){.st-ring{display:none}}
+
+/* «Что изменится»: Виола на тёмном фоне без арки */
+@media(min-width:1000px){
+ .ring.va .rphoto{border-radius:0!important;background:none!important;box-shadow:none!important;overflow:visible!important;margin-top:0!important}
+ .ring.va .rphoto img{left:50%!important;bottom:0!important;transform:translateX(-50%)!important;height:100%!important;width:auto!important;
+  -webkit-mask-image:linear-gradient(to bottom,#000 75%,transparent 100%),linear-gradient(to right,transparent 0,#000 14%,#000 86%,transparent 100%);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to bottom,#000 75%,transparent 100%),linear-gradient(to right,transparent 0,#000 14%,#000 86%,transparent 100%);mask-composite:intersect}
+ .ring.va .side{z-index:2}
+}
