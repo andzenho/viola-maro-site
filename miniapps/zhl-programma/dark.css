@@ -34,3 +34,9 @@ footer{color:var(--mute)}
 @media(max-width:959px){.hz-ph{padding:0 20px}.hz-ph img{width:100%;max-width:420px;margin:0 auto;box-shadow:0 0 0 3px rgba(255,194,61,.8)}}
 .ring.va{background:transparent!important;padding:0!important}
 .ring.va .rphoto{border-radius:999px 999px 0 0;background:#eceff3;overflow:hidden;margin-top:20px;box-shadow:0 0 0 3px rgba(255,194,61,.8),0 0 80px rgba(43,71,176,.6)}
+
+/* название: Oranienbaum */
+.hz h1.ttl{font-family:Oranienbaum,"Times New Roman",serif;font-weight:400;letter-spacing:.005em;line-height:.88;font-size:clamp(84px,9.6vw,140px)}
+.ttl .t1{color:#fff}
+.ttl .t2{font-size:1.32em;line-height:.86;background:linear-gradient(180deg,#fbe7b0 0%,#ffcf63 45%,#d99a1e 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 0 30px rgba(255,194,61,.3))}
+@media(max-width:959px){.hz h1.ttl{font-size:min(calc((100vw - 80px) / 4.75),140px)}}
