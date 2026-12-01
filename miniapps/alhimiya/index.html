@@ -36,8 +36,8 @@ h2{font-size:clamp(42px,7vw,76px);line-height:1;text-align:center;margin-bottom:
 }
 .hg{position:relative;z-index:2;display:grid;gap:0}
 .kick2{margin:0 0 14px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7);text-align:center}
-.datebadge{display:inline-flex;align-items:center;gap:10px;margin:0 0 22px;padding:12px 24px;border-radius:999px;background:linear-gradient(180deg,#ffe49a,#f5c04e 55%,#dc9d24);box-shadow:0 14px 30px -12px rgba(0,0,0,.5),inset 0 0 0 1.5px rgba(255,255,255,.6)}
-.datebadge span{font:800 20px/1 Manrope,sans-serif;letter-spacing:.04em;color:#5a0612}
+.datebadge{display:inline-flex;justify-self:center;justify-content:center;align-items:center;gap:10px;margin:0 0 22px;padding:12px 26px;border-radius:999px;background:linear-gradient(180deg,#ffe49a,#f5c04e 55%,#dc9d24);box-shadow:0 14px 30px -12px rgba(0,0,0,.5),inset 0 0 0 1.5px rgba(255,255,255,.6)}
+.datebadge span{font:800 20px/1 Manrope,sans-serif;letter-spacing:.04em;color:#5a0612;padding-top:1px}
 .db-ic{color:#5a0612;font-size:16px}
 @media(min-width:960px){.kick2,.datebadge{justify-content:flex-start}.datebadge{justify-self:start}}
 .hero h1{font-size:clamp(76px,22vw,190px);line-height:.9;text-align:center;margin:12px 0 6px;text-shadow:0 6px 40px rgba(255,200,90,.25)}
