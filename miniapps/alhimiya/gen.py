@@ -40,12 +40,12 @@ DAYS = [
 days_h = ''
 for cls,n,title,sub,text,ph in DAYS:
     d,name=title.split(' · ')
-    days_h += ('<div class="dw w%s"><div class="dhead"><span class="dd">%s</span><span class="dn">%s</span></div>'
-      '<article class="day %s reveal"><div class="dclip">'
+    days_h += ('<div class="dw w%s">'
+      '<article class="day %s reveal"><div class="dclip"><div class="dhead"><span class="dd">%s</span><span class="dn">%s</span></div>'
       '<div class="dimg" id="img-%s"><span>%s</span></div>'
       '<div class="dtxt"><h3>%s</h3><p class="dp">%s</p>%s</div>'
       '</div></article></div>'
-      % (cls[1], d, name.capitalize(), cls, cls, ph, sub, text, chips()))
+      % (cls[1], cls, d, name.capitalize(), cls, ph, sub, text, chips()))
 
 HOW = [
  ('cal','Даты','25, 26 и 27 декабря: три дня подряд, прямо перед Новым годом.',''),

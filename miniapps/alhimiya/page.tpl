@@ -224,6 +224,19 @@ footer a{color:var(--ink2)}
 .d3 h3{color:#fff3cf!important}
 .d3 .dp{color:rgba(255,244,214,.92)!important}
 .d3 .mini{border-color:rgba(255,228,154,.3)!important}.d3 .mini li{color:#ffe49a!important}
+
+/* дата и название внутри карточки, крупно */
+.dhead{margin:0!important;padding:24px 24px 14px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.dd{font:800 18px/1.1 Manrope,sans-serif!important;letter-spacing:.06em!important;text-transform:uppercase}
+.dn{font-family:Oranienbaum,serif;font-size:48px!important;line-height:1}
+.d1 .dhead{background:#e6ebf1}.d1 .dd{color:#4f5b6b}.d1 .dn{color:#1f2937}
+.d2 .dhead{background:#e8642a}.d2 .dd{color:#fff3d6}.d2 .dn{color:#fff!important}
+.d3 .dhead{background:transparent}.d3 .dd{color:#5a3a06}.d3 .dn{color:#3a2504!important;background:none!important;-webkit-text-fill-color:#3a2504}
+.d2{background:linear-gradient(180deg,#e8642a 0%,#c4142c 50%,#7a0614 100%)!important}
+/* крупнее текст в карточках */
+.dp{font-size:17px!important;line-height:1.6}
+.day h3{font-size:30px}
+.mini li{font-size:15px!important}
 </style>
 </head>
 <body>
