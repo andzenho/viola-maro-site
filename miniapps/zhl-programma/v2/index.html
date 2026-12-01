@@ -191,7 +191,6 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 .hz-txt{padding:26px 20px 30px;position:relative;z-index:1}
 .hz .facts{margin:0 0 26px;max-width:400px}
 .kick{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
-.kick::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold2)}
 .hz h1{font-size:clamp(52px,7.4vw,104px);line-height:.92;letter-spacing:-.05em;margin:14px 0 0;color:var(--ink)}
 .hz .sub{margin:22px 0 0;font-size:clamp(19px,2vw,24px);line-height:1.3;font-weight:700;color:var(--ink);max-width:24em}
 .hz .t{margin:14px 0 30px;font-size:17.5px;line-height:1.55;color:var(--ink2);max-width:33em}
