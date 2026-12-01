@@ -117,6 +117,12 @@ jobs:
           mkdir -p site/zhl
           cp miniapps/zhl/index.html site/zhl/index.html
 
+      # Страница программы «Женщина-лидер» (/zhl-programma/): кнопки ведут на /zhl/.
+      - name: Добавить страницу программы «Женщина-лидер»
+        run: |
+          mkdir -p site/zhl-programma
+          cp miniapps/zhl-programma/index.html site/zhl-programma/index.html
+
       # Чёрная пятница (/bf/): прайс тарифов с таймером, ссылки на оплату в PAY.
       - name: Добавить чёрную пятницу
         run: |
