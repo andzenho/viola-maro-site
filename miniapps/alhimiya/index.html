@@ -9,6 +9,7 @@
 <meta name="description" content="Три праздничных дня с Виолой Маро, чтобы превратить свинец уходящего года в золото нового. 25–27 декабря, 990 ₽.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif&text=%E2%82%BD&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Oranienbaum&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--red:#c4142c;--red2:#8f0a1d;--red3:#e2283f;--gold:#e8b84a;--gold2:#ffd97a;--goldd:#b07a12;--cream:#fbf4e7;--champ:#f4e6cc;--ink:#2a1a12;--ink2:#5c4a3e;--mute:#8d7b6e;--line:#ead9bb}
@@ -174,7 +175,7 @@ footer a{color:var(--ink2)}
 .tag{position:absolute;z-index:3;left:50%;top:-30px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:2px;padding:14px 26px 12px;border-radius:18px;background:#fff;box-shadow:0 14px 30px -12px rgba(0,0,0,.4);white-space:nowrap}
 .tag .td{font:800 14px/1 Manrope,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8d7b6e}
 .tag .tn{font-family:Oranienbaum,serif;font-size:26px;line-height:1.1;color:#2a1a12}
-.day{margin-top:26px}
+
 .d2 .tag .tn{color:#b3122a}
 .d3 .tag{background:#2a1a06}.d3 .tag .td{color:#e8b84a}.d3 .tag .tn{color:#ffe49a}
 /* огонь чуть спокойнее */
@@ -194,6 +195,24 @@ footer a{color:var(--ink2)}
 .deco{position:absolute;left:50%;top:-54px;transform:translateX(-50%);width:160px;height:84px;border:1.5px dashed rgba(255,217,122,.6);border-radius:16px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:11.5px;line-height:1.3;color:rgba(255,255,255,.6);padding:6px;background:rgba(0,0,0,.15)}
 .deco img{width:100%;height:100%;object-fit:contain}
 #deco-bow{z-index:2}
+
+/* заголовки дней над карточками, без плашек */
+.tag{display:none}
+.dw{display:flex;flex-direction:column}
+.dw .day{flex:1}
+.dhead{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin:0 0 16px 6px}
+.dd{font:800 13px/1 Manrope,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--goldd)}
+.dn{font-family:Oranienbaum,serif;font-size:44px;line-height:1;color:var(--ink)}
+.w2 .dn{color:#c4142c}
+.w3 .dn{background:linear-gradient(180deg,#e9b43c,#a8700c);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+.rub{font-family:"PT Serif",Oranienbaum,serif;font-style:normal;font-size:.82em}
+.alt{margin:-8px 0 26px;text-align:center;font-family:Oranienbaum,serif;font-size:clamp(30px,5vw,40px);line-height:1;color:#fff}
+.alt span{font-family:Manrope,sans-serif;font-size:15px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);margin-right:8px;vertical-align:middle}
+.alt em{font-style:normal;color:var(--gold2);margin:0 6px}
+/* карточки дней: ровно, лента огня не вылезает */
+.day{overflow:hidden}
+.d1.reveal.on{transform:none}
 </style>
 </head>
 <body>
@@ -223,7 +242,7 @@ footer a{color:var(--ink2)}
 
 <section class="sec" id="tri-dnya"><div class="in">
   <h2>Три дня, три шага</h2>
-  <div class="days"><article class="day d1 reveal"><span class="tag"><i class="td">25 декабря</i><i class="tn">СВИНЕЦ</i></span><div class="dclip"><div class="dimg" id="img-d1"><span>место под изображение: свинец тает и поднимается облаком</span></div><div class="dtxt"><p class="dt">СВИНЕЦ</p><h3>Освобождаем место</h3><p class="dp">Новый год любит свободное место. Поэтому мы начинаем с большой весёлой расчистки: оставляем в уходящем году всё, что тянуло вниз. Лишние вещи, забитый телефон, мысли, которые ходят по кругу, старые «надо». Виола настроит тебя утренним аудио, а дальше тебя ждут авторские практики дня: простые, быстрые и приятные, их можно делать где угодно и когда удобно. Вечером в общем чате делимся, как прошла расчистка, и выдыхаем вместе.</p><ul class="mini"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><span>Аудио Виолы</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg><span>Практики дня</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Общий чат</span></li></ul></div></div></article><article class="day d2 reveal"><span class="tag"><i class="td">26 декабря</i><i class="tn">ОГОНЬ</i></span><div class="dclip"><div class="dimg" id="img-d2"><span>место под изображение: пламя, искры, расплавленный металл</span></div><div class="dtxt"><p class="dt">ОГОНЬ</p><h3>Зажигаем желания</h3><p class="dp">Свинец остался позади, самое время зажечь огонь. Сегодня ты выбираешь, чего хочешь на самом деле: записываешь свои желания, и большие, и маленькие, и самые смелые тоже. Выбираешь главные, видишь свой новый год ярким и составляешь план, как к нему идти. Огонь переплавляет «хочу» в понятные шаги. Виола проведёт тебя через этот день аудио и практиками, а вечером в чате мы показываем друг другу свои огоньки.</p><ul class="mini"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><span>Аудио Виолы</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg><span>Практики дня</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Общий чат</span></li></ul></div></div></article><article class="day d3 reveal"><span class="tag"><i class="td">27 декабря</i><i class="tn">ЗОЛОТО</i></span><div class="dclip"><div class="dimg" id="img-d3"><span>место под изображение: жидкое золото, искры, бокалы</span></div><div class="dtxt"><p class="dt">ЗОЛОТО</p><h3>Берём лучшее и поднимаем тост</h3><p class="dp">Финал и праздник. Ты находишь золото своего года: победы, радости, силы, тёплые моменты. Выбираешь, что берёшь с собой в новый год, собираешь свою страницу года с желаниями и первыми шагами. А заканчиваем так, как положено заканчивать праздник: общим тостом за уходящий год и за новый. Виола скажет тёплые слова на прощание.</p><ul class="mini"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><span>Аудио Виолы</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg><span>Практики дня</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Общий чат</span></li></ul></div></div></article></div>
+  <div class="days"><div class="dw w1"><div class="dhead"><span class="dd">25 декабря</span><span class="dn">Свинец</span></div><article class="day d1 reveal"><div class="dclip"><div class="dimg" id="img-d1"><span>место под изображение: свинец тает и поднимается облаком</span></div><div class="dtxt"><h3>Освобождаем место</h3><p class="dp">Новый год любит свободное место. Поэтому мы начинаем с большой весёлой расчистки: оставляем в уходящем году всё, что тянуло вниз. Лишние вещи, забитый телефон, мысли, которые ходят по кругу, старые «надо». Виола настроит тебя утренним аудио, а дальше тебя ждут авторские практики дня: простые, быстрые и приятные, их можно делать где угодно и когда удобно. Вечером в общем чате делимся, как прошла расчистка, и выдыхаем вместе.</p><ul class="mini"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><span>Аудио Виолы</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg><span>Практики дня</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Общий чат</span></li></ul></div></div></article></div><div class="dw w2"><div class="dhead"><span class="dd">26 декабря</span><span class="dn">Огонь</span></div><article class="day d2 reveal"><div class="dclip"><div class="dimg" id="img-d2"><span>место под изображение: пламя, искры, расплавленный металл</span></div><div class="dtxt"><h3>Зажигаем желания</h3><p class="dp">Свинец остался позади, самое время зажечь огонь. Сегодня ты выбираешь, чего хочешь на самом деле: записываешь свои желания, и большие, и маленькие, и самые смелые тоже. Выбираешь главные, видишь свой новый год ярким и составляешь план, как к нему идти. Огонь переплавляет «хочу» в понятные шаги. Виола проведёт тебя через этот день аудио и практиками, а вечером в чате мы показываем друг другу свои огоньки.</p><ul class="mini"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><span>Аудио Виолы</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg><span>Практики дня</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Общий чат</span></li></ul></div></div></article></div><div class="dw w3"><div class="dhead"><span class="dd">27 декабря</span><span class="dn">Золото</span></div><article class="day d3 reveal"><div class="dclip"><div class="dimg" id="img-d3"><span>место под изображение: жидкое золото, искры, бокалы</span></div><div class="dtxt"><h3>Берём лучшее и поднимаем тост</h3><p class="dp">Финал и праздник. Ты находишь золото своего года: победы, радости, силы, тёплые моменты. Выбираешь, что берёшь с собой в новый год, собираешь свою страницу года с желаниями и первыми шагами. А заканчиваем так, как положено заканчивать праздник: общим тостом за уходящий год и за новый. Виола скажет тёплые слова на прощание.</p><ul class="mini"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><span>Аудио Виолы</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg><span>Практики дня</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Общий чат</span></li></ul></div></div></article></div></div>
   <div class="center"><a class="btn" href="#oplata">Хочу эти три дня</a></div>
 </div></section>
 
@@ -236,12 +255,8 @@ footer a{color:var(--ink2)}
 
 <section class="price" id="cena"><div class="in">
   <div class="gift reveal"><div class="deco" id="deco-bow"><span>место под декор: золотой бант/лента, зелёный фон для вырезания</span></div>
-    <h2>Всего</h2>
-    <div class="prices">
-      <div class="pr main"><b>990</b><i>₽</i></div>
-      <div class="pr"><b>12</b><i>$</i></div>
-      <div class="pr"><b>11</b><i>€</i></div>
-    </div>
+    <h2>Всего <span>990&nbsp;<i class="rub">₽</i></span></h2>
+    <p class="alt"><span>или</span> 12&nbsp;$ <em>·</em> 11&nbsp;€</p>
     <ul class="plist"><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Три праздничных дня</span></li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Аудио Виолы Маро</span></li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Авторские практики на каждый день</span></li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Закрытый канал и общий чат</span></li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Старт 25 декабря</span></li></ul>
     <div class="band">
       <a class="btn" href="#oplata">Участвовать за 990 ₽</a>

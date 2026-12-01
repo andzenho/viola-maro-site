@@ -9,6 +9,7 @@
 <meta name="description" content="Три праздничных дня с Виолой Маро, чтобы превратить свинец уходящего года в золото нового. 25–27 декабря, 990 ₽.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif&text=%E2%82%BD&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Oranienbaum&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--red:#c4142c;--red2:#8f0a1d;--red3:#e2283f;--gold:#e8b84a;--gold2:#ffd97a;--goldd:#b07a12;--cream:#fbf4e7;--champ:#f4e6cc;--ink:#2a1a12;--ink2:#5c4a3e;--mute:#8d7b6e;--line:#ead9bb}
@@ -174,7 +175,7 @@ footer a{color:var(--ink2)}
 .tag{position:absolute;z-index:3;left:50%;top:-30px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:2px;padding:14px 26px 12px;border-radius:18px;background:#fff;box-shadow:0 14px 30px -12px rgba(0,0,0,.4);white-space:nowrap}
 .tag .td{font:800 14px/1 Manrope,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8d7b6e}
 .tag .tn{font-family:Oranienbaum,serif;font-size:26px;line-height:1.1;color:#2a1a12}
-.day{margin-top:26px}
+
 .d2 .tag .tn{color:#b3122a}
 .d3 .tag{background:#2a1a06}.d3 .tag .td{color:#e8b84a}.d3 .tag .tn{color:#ffe49a}
 /* огонь чуть спокойнее */
@@ -194,6 +195,24 @@ footer a{color:var(--ink2)}
 .deco{position:absolute;left:50%;top:-54px;transform:translateX(-50%);width:160px;height:84px;border:1.5px dashed rgba(255,217,122,.6);border-radius:16px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:11.5px;line-height:1.3;color:rgba(255,255,255,.6);padding:6px;background:rgba(0,0,0,.15)}
 .deco img{width:100%;height:100%;object-fit:contain}
 #deco-bow{z-index:2}
+
+/* заголовки дней над карточками, без плашек */
+.tag{display:none}
+.dw{display:flex;flex-direction:column}
+.dw .day{flex:1}
+.dhead{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin:0 0 16px 6px}
+.dd{font:800 13px/1 Manrope,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--goldd)}
+.dn{font-family:Oranienbaum,serif;font-size:44px;line-height:1;color:var(--ink)}
+.w2 .dn{color:#c4142c}
+.w3 .dn{background:linear-gradient(180deg,#e9b43c,#a8700c);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+.rub{font-family:"PT Serif",Oranienbaum,serif;font-style:normal;font-size:.82em}
+.alt{margin:-8px 0 26px;text-align:center;font-family:Oranienbaum,serif;font-size:clamp(30px,5vw,40px);line-height:1;color:#fff}
+.alt span{font-family:Manrope,sans-serif;font-size:15px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);margin-right:8px;vertical-align:middle}
+.alt em{font-style:normal;color:var(--gold2);margin:0 6px}
+/* карточки дней: ровно, лента огня не вылезает */
+.day{overflow:hidden}
+.d1.reveal.on{transform:none}
 </style>
 </head>
 <body>
@@ -236,12 +255,8 @@ __WAVE__
 
 <section class="price" id="cena"><div class="in">
   <div class="gift reveal"><div class="deco" id="deco-bow"><span>место под декор: золотой бант/лента, зелёный фон для вырезания</span></div>
-    <h2>Всего</h2>
-    <div class="prices">
-      <div class="pr main"><b>990</b><i>₽</i></div>
-      <div class="pr"><b>12</b><i>$</i></div>
-      <div class="pr"><b>11</b><i>€</i></div>
-    </div>
+    <h2>Всего <span>990&nbsp;<i class="rub">₽</i></span></h2>
+    <p class="alt"><span>или</span> 12&nbsp;$ <em>·</em> 11&nbsp;€</p>
     <ul class="plist">__PRICE__</ul>
     <div class="band">
       <a class="btn" href="__PAY__">Участвовать за 990 ₽</a>
