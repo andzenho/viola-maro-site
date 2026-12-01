@@ -162,7 +162,13 @@ footer a{color:var(--ink2)}
 .feat:last-child{background:linear-gradient(180deg,rgba(255,228,154,.25),rgba(232,184,74,.18))}
 .feat:last-child b{font-size:20px}
 @media(min-width:960px){.feats{grid-template-columns:repeat(3,1fr);max-width:640px}.feat{flex-direction:column;align-items:flex-start;gap:10px}}
-.alt{margin:-12px 0 22px;font-size:20px;font-weight:700;color:var(--gold2);text-align:center}
+.prices{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:0 0 26px}
+.pr{display:flex;align-items:baseline;gap:4px;padding:12px 18px;border-radius:16px;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,217,122,.35);font-family:Manrope,sans-serif}
+.pr b{font-size:26px;font-weight:800;color:#fff}
+.pr i{font-style:normal;font-size:18px;font-weight:700;color:var(--gold2)}
+.pr.main{background:linear-gradient(180deg,rgba(255,228,154,.22),rgba(232,184,74,.14));box-shadow:inset 0 0 0 1.5px rgba(255,217,122,.6)}
+.pr.main b{font-size:34px}
+.pr.main i{font-size:22px}
 /* дата-ярлык вместо номеров */
 .bow{display:none}
 .tag{position:absolute;z-index:3;left:50%;top:-30px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:2px;padding:14px 26px 12px;border-radius:18px;background:#fff;box-shadow:0 14px 30px -12px rgba(0,0,0,.4);white-space:nowrap}
@@ -208,7 +214,7 @@ footer a{color:var(--ink2)}
       <div class="pframe" id="foto-viola"><span class="ph">место под фото Виолы на фоне новогодней ёлки</span></div>
       <figcaption>Виола Маро, психолог и психотерапевт. Ведёт программу сама</figcaption>
     </figure>
-    <a class="btn" href="#oplata">Хочу в «Алхимию»</a>
+    <a class="btn" href="#oplata">Принять участие</a>
   </div>
   <div class="tape" aria-hidden="true"><span>25–27 декабря ✦ 25–27 декабря ✦ 25–27 декабря ✦ 25–27 декабря ✦ 25–27 декабря ✦ 25–27 декабря ✦ 25–27 декабря ✦ 25–27 декабря ✦ 25–27 декабря ✦ 25–27 декабря ✦ 25–27 декабря ✦ 25–27 декабря ✦ </span></div>
 </section>
@@ -230,7 +236,12 @@ footer a{color:var(--ink2)}
 
 <section class="price" id="cena"><div class="in">
   <div class="gift reveal"><div class="deco" id="deco-bow"><span>место под декор: золотой бант/лента, зелёный фон для вырезания</span></div>
-    <h2>Всего <span>990 ₽</span></h2><p class="alt">12 $ · 11 €</p>
+    <h2>Всего</h2>
+    <div class="prices">
+      <div class="pr main"><b>990</b><i>₽</i></div>
+      <div class="pr"><b>12</b><i>$</i></div>
+      <div class="pr"><b>11</b><i>€</i></div>
+    </div>
     <ul class="plist"><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Три праздничных дня</span></li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Аудио Виолы Маро</span></li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Авторские практики на каждый день</span></li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Закрытый канал и общий чат</span></li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Старт 25 декабря</span></li></ul>
     <div class="band">
       <a class="btn" href="#oplata">Участвовать за 990 ₽</a>
