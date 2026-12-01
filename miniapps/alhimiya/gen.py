@@ -36,10 +36,10 @@ DAYS = [
 ]
 days_h = ''
 for k,d,n,sub,lead,items in DAYS:
-    days_h += ('<article class="mc %s reveal"><div class="coin" id="coin-%s"></div>'
+    days_h += ('<article class="mc %s reveal">'
       '<p class="mcd">%s</p><h3 class="mcn">%s</h3><h4 class="mcs">%s</h4><p class="mcl">%s</p>'
       '<ul class="mcli">%s</ul>%s</article>'
-      % (k, k, d, n, sub, lead, ''.join('<li>%s</li>' % i for i in items), chips()))
+      % (k, d, n, sub, lead, ''.join('<li>%s</li>' % i for i in items), chips()))
 
 HOW = [
  ('cal','Даты','25, 26 и 27 декабря: три дня подряд, прямо перед Новым годом.',''),

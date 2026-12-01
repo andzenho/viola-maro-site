@@ -28,7 +28,11 @@ h2{font-size:clamp(42px,7vw,76px);line-height:1;text-align:center;margin-bottom:
 /* ===== Блок 1 ===== */
 .hero{position:relative;overflow:hidden;color:#fff;padding:30px 0 96px;background:radial-gradient(800px 520px at 82% 30%,rgba(255,120,80,.35),transparent 65%),radial-gradient(700px 500px at 0% 100%,rgba(60,0,10,.45),transparent 60%),linear-gradient(170deg,var(--red3) 0%,var(--red) 40%,var(--red2) 100%)}
 .hg{position:relative;z-index:2;display:grid;gap:0}
-.kick{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);text-align:center}
+.kick2{margin:0 0 14px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7);text-align:center}
+.datebadge{display:inline-flex;align-items:center;gap:10px;margin:0 0 22px;padding:12px 24px;border-radius:999px;background:linear-gradient(180deg,#ffe49a,#f5c04e 55%,#dc9d24);box-shadow:0 14px 30px -12px rgba(0,0,0,.5),inset 0 0 0 1.5px rgba(255,255,255,.6)}
+.datebadge span{font:800 20px/1 Manrope,sans-serif;letter-spacing:.04em;color:#5a0612}
+.db-ic{color:#5a0612;font-size:16px}
+@media(min-width:960px){.kick2,.datebadge{justify-content:flex-start}.datebadge{justify-self:start}}
 .hero h1{font-size:clamp(76px,22vw,190px);line-height:.9;text-align:center;margin:12px 0 6px;text-shadow:0 6px 40px rgba(255,200,90,.25)}
 .idea p{margin:0 0 14px;font-size:clamp(19px,2.2vw,24px);line-height:1.4;font-weight:600;text-align:center}
 .idea p+p{font-weight:500;color:rgba(255,255,255,.88);font-size:clamp(17px,1.8vw,20px)}
@@ -48,7 +52,7 @@ h2{font-size:clamp(42px,7vw,76px);line-height:1;text-align:center;margin-bottom:
  .photo{grid-column:2;grid-row:1/span 7;margin:0;align-self:stretch;display:flex;flex-direction:column}
  .pframe{flex:1;aspect-ratio:auto;min-height:560px}
  .hg{grid-template-columns:1.15fr .85fr}
- .kick,.hero h1,.idea p,.hook{text-align:left}
+ .kick2,.hero h1,.idea p,.hook{text-align:left}
  .chip,.hook{justify-self:start;margin-left:0}
  .hero .btn{margin:30px 0 0;justify-self:start}
 }
@@ -243,12 +247,7 @@ footer a{color:var(--ink2)}
 @media(min-width:960px){.mcs3{grid-template-columns:repeat(3,1fr)}}
 .mc{--c:#6b7686;--c3:#eef1f5;background:#fff;border-radius:28px;padding:30px 26px;box-shadow:0 20px 50px -30px rgba(90,50,10,.45);border-top:6px solid var(--c)}
 .mc.fire{--c:#c4142c;--c3:#fff0e6}.mc.gold{--c:#a8700c;--c3:#fff6df}
-.coin{position:relative;width:150px;height:150px;border-radius:50%;margin:0 0 20px}
-.coin img{position:absolute;inset:-12%;width:124%;height:124%;object-fit:contain}
-.lead .coin{background:radial-gradient(circle at 35% 30%,#e9edf2,#8a94a3 60%,#4b5563)}
-.fire .coin{background:radial-gradient(circle at 35% 30%,#ffd27a,#ff6a2a 50%,#b3122a);box-shadow:0 0 40px rgba(255,106,42,.6)}
-.gold .coin{background:radial-gradient(circle at 35% 30%,#fff6cf,#f2c75a 50%,#a8700c);box-shadow:0 0 50px rgba(242,199,90,.8)}
-.coin.has{background:none!important;box-shadow:none!important}
+
 .mcd{display:inline-block;margin:0 0 2px;padding:8px 16px;border-radius:999px;background:var(--c3);font:800 14px/1.2 Manrope,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
 .mcn{margin:4px 0 0;font-family:Oranienbaum,serif;font-weight:400;font-size:48px;line-height:1;color:var(--c)}
 .mcs{margin:8px 0 12px;font-size:21px;font-weight:800;line-height:1.3;color:#2a1a12}
@@ -267,7 +266,8 @@ footer a{color:var(--ink2)}
 <section class="hero">
   <i class="sp" style="left:8%;top:14%"></i><i class="sp" style="left:46%;top:8%;animation-delay:1s"></i><i class="sp" style="right:6%;top:30%;animation-delay:2s"></i><i class="sp" style="left:30%;top:55%;animation-delay:.6s"></i><i class="sp" style="right:30%;top:70%;animation-delay:1.6s"></i>
   <div class="in hg">
-    <p class="kick">Новогодняя программа Виолы Маро&nbsp;· 25–27&nbsp;декабря</p>
+    <p class="kick2">Новогодняя программа Виолы Маро</p>
+    <div class="datebadge"><i class="db-ic">★</i><span>25–27&nbsp;декабря</span></div>
     <h1><span class="gold">АЛХИМИЯ</span></h1>
     <div class="idea">
       <p>Три праздничных дня с Виолой Маро, чтобы превратить свинец уходящего года в золото нового.</p>
