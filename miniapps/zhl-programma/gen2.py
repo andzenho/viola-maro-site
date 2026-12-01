@@ -98,7 +98,7 @@ PAGE = open('page2.tpl',encoding='utf-8').read()
 import re
 PAGE = re.sub(r'__I_(\w+)__', lambda m: icon(m.group(1)), PAGE)
 CTA_WIDE = CTA.replace('class="btn"','class="btn wide"')
-PLIST = ''.join('<li>%s</li>' % t for t,q,it in blocks)
+PLIST = ''.join('<li><span class="pn">%02d</span><b>%s</b><em>%s</em></li>' % (n,t,q) for n,(t,q,it) in enumerate(blocks,1))
 out = (PAGE.replace('__PLIST__',PLIST).replace('__CTA_WIDE__',CTA_WIDE).replace('__CTA__',CTA).replace('__SEATS__',PH('[ЧИСЛО]')).replace('__RECOG__',recog_h)
  .replace('__CH_L__',ch_l).replace('__CH_R__',ch_r).replace('__BLOCKS__',blocks_h).replace('__HOW__',how_h).replace('__FAQ__',faq_h))
 open('v2/index.html','w',encoding='utf-8').write(out)

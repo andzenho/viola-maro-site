@@ -165,10 +165,11 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 .prog{display:flex;flex-direction:column;gap:20px}
 .pbig{font-size:clamp(34px,3.6vw,48px);line-height:1;font-weight:700;letter-spacing:-.04em;color:#fff}
 .pbig span{color:var(--gold2)}
-.plist{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:p}
-.plist li{counter-increment:p;display:flex;gap:12px;font-size:16px;line-height:1.35;color:rgba(255,255,255,.88);padding-top:10px;border-top:1px solid rgba(255,255,255,.1)}
-.plist li:first-child{border-top:0;padding-top:0}
-.plist li::before{content:"0" counter(p);flex:none;width:26px;font-weight:700;color:var(--gold2);font-size:14px;padding-top:1px}
+.plist{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.plist li{display:grid;gap:3px}
+.plist .pn{font-size:13px;font-weight:600;color:rgba(255,255,255,.45);letter-spacing:.02em}
+.plist b{font-size:16.5px;line-height:1.3;font-weight:700;color:#fff}
+.plist em{font-style:normal;font-size:14.5px;line-height:1.4;color:rgba(255,255,255,.55)}
 .prog .btn{margin-top:auto;background:#fff;color:var(--navy);box-shadow:none;align-self:stretch}
 @media(min-width:960px){.hg .cut{min-height:600px;height:calc(100% + 30px)}}
 @media(max-width:959px){.hg .cut{order:-1;margin-bottom:0}}
