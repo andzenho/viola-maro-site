@@ -258,6 +258,12 @@ footer a{color:var(--ink2)}
 .mc .mini{border-top:0;margin-top:18px;padding-top:0;gap:8px}
 .mc .mini li{padding:6px 12px;border-radius:999px;background:var(--c3);color:var(--c)!important;font-size:14px}
 .mc .mini .ic{display:none}
+
+/* гирлянда между первым и вторым экраном */
+.garland{position:relative;z-index:5;height:110px;margin:-78px 0 -32px;pointer-events:none}
+.garland .gph{position:absolute;inset:0 16px;border:1.5px dashed rgba(255,217,122,.65);border-radius:16px;background:rgba(122,6,20,.45);display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;font-size:12.5px;line-height:1.4;color:rgba(255,255,255,.75)}
+.garland img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
+@media(min-width:760px){.garland{height:140px;margin:-96px 0 -44px}}
 </style>
 </head>
 <body>
@@ -284,7 +290,7 @@ footer a{color:var(--ink2)}
   <div class="tape" aria-hidden="true"><span>25–27 декабря ✦ 25–27 декабря ✦ 25–27 декабря ✦ 25–27 декабря ✦ 25–27 декабря ✦ 25–27 декабря ✦ 25–27 декабря ✦ 25–27 декабря ✦ 25–27 декабря ✦ 25–27 декабря ✦ 25–27 декабря ✦ 25–27 декабря ✦ </span></div>
 </section>
 
-__WAVE__
+__GARLAND__
 
 <section class="sec" id="tri-dnya"><div class="in">
   <h2>Три дня, три шага</h2>

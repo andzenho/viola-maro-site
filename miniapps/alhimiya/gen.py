@@ -55,12 +55,13 @@ PRICE = ['Три праздничных дня','Аудио Виолы Маро'
 price_h = ''.join('<li>%s<span>%s</span></li>' % (svg(I['check'],'ck'),t) for t in PRICE)
 
 WAVE = '<div class="wave" aria-hidden="true"><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path d="M0 20 C 100 2, 200 38, 300 20 S 500 2, 600 20 S 800 38, 900 20 S 1100 2, 1200 20" /></svg></div>'
+GARLAND = '<div class="garland" aria-hidden="true"><div class="gph"><span>место под гирлянду: еловые ветки со снегом сверху, тёплые огоньки, шары на нитях снизу. Широкая бесшовная PNG-картинка на прозрачном фоне.</span></div></div>'
 
 FEAT = [('spark','Авторские практики','Виолы Маро'),('msg','Закрытый канал','в Telegram и Max'),('coin','Всего 990 ₽','12 $ · 11 €')]
 feat_h = ''.join('<div class="feat">%s<div><b>%s</b><span>%s</span></div></div>' % (svg(I[i],'fi'),a,b) for i,a,b in FEAT)
 PAGE = open('page.tpl', encoding='utf-8').read()
 out = (PAGE.replace('__FEAT__', feat_h).replace('__DAYS__', days_h).replace('__HOW__', how_h).replace('__PRICE__', price_h)
-       .replace('__WAVE__', WAVE).replace('__PAY__', PAY).replace('__OFFER__', OFFER).replace('__PRIVACY__', PRIVACY))
+       .replace('__GARLAND__', GARLAND).replace('__WAVE__', WAVE).replace('__PAY__', PAY).replace('__OFFER__', OFFER).replace('__PRIVACY__', PRIVACY))
 
 # Без висячих предлогов, союзов и частиц
 SHORT = 'в|во|и|а|но|да|с|со|к|ко|у|о|об|от|до|на|за|по|из|не|ни|для|при|без|над|под|про|что|как|или|то|их|её|вы|я|мы|ты|он|она|это|так|уже|если|чем|чтобы|где|когда|все|всё|свой|свои|тебя|тебе'
