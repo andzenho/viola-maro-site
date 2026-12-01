@@ -58,7 +58,7 @@ for n,(t,q,items) in enumerate(blocks,1):
     bl += '<article class="card theme"><span class="tn">Блок %d</span><h3>%s</h3><p class="qq">%s</p>%s</article>' % (n,t,q,ul(items))
 
 how = [PH("Длительность три месяца, старт [ДАТА]") ]
-how_items = ['Длительность три месяца, старт %s.' % PH('[ДАТА]'),
+how_items = ['Длительность три месяца, старт 17 января.',
  '%s встреч с Виолой, каждая %s.' % (PH('[ЧИСЛО]'), PH('[ДЛИТЕЛЬНОСТЬ]')),
  PH('[ПРАКТИКИ И ЗАДАНИЯ, ЧИСЛО И ФОРМАТ]')+'.',
  PH('[ЧАТ УЧАСТНИЦ, ЕСЛИ ЕСТЬ]')+'.',
@@ -106,7 +106,13 @@ h2 em,h1 em{font-style:italic;font-weight:500;color:var(--gold2)}
 /* hero */
 .hero{position:relative;overflow:hidden;padding:44px 0 64px;background:radial-gradient(900px 600px at 85% -10%,rgba(64,96,200,.38),transparent 60%),radial-gradient(700px 520px at -10% 105%,rgba(34,58,140,.45),transparent 62%),linear-gradient(180deg,var(--night),var(--deep))}
 .hero-g{display:grid;gap:34px;align-items:center}
-h1{font-size:clamp(58px,15vw,118px);line-height:.92;letter-spacing:-.015em;margin:24px 0 0}
+.facts{display:inline-flex;align-items:center;gap:0;max-width:100%}
+.fact{background:rgba(16,29,66,.85);border:1px solid var(--line);padding:18px 22px;text-align:center;font-size:17px;line-height:1.35;color:var(--text)}
+.fact b{display:block;font-weight:700;font-size:19px}
+.fact:first-child{border-radius:20px 6px 6px 20px}.fact:last-child{border-radius:6px 20px 20px 6px}
+.dot{flex:none;width:14px;height:14px;margin:0 -7px;z-index:1;border-radius:50%;background:var(--gold2);box-shadow:0 0 14px rgba(236,208,154,.7)}
+@media(max-width:420px){.fact{padding:14px 14px;font-size:15px}.fact b{font-size:17px}}
+h1{font-size:clamp(58px,15vw,118px);line-height:.92;letter-spacing:-.015em;margin:26px 0 0}
 .sub{margin:24px 0 0;font:500 clamp(24px,4.4vw,34px)/1.2 "Cormorant Garamond",Georgia,serif;font-style:italic;color:var(--text);max-width:22em}
 .hero p.t{margin:20px 0 0;color:var(--muted);font-size:19px;max-width:30em}
 .foto{position:relative;width:100%;aspect-ratio:4/5;max-width:460px;border-radius:24px;border:1px dashed var(--gold);background:linear-gradient(160deg,rgba(64,96,200,.22),rgba(16,29,66,.7));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--gold2);text-align:center;padding:20px;overflow:hidden}
@@ -169,7 +175,7 @@ footer a{color:inherit}
 
 <section class="hero" id="top"><div class="in hero-g">
   <div>
-    <span class="eyebrow">Трёхмесячная программа Виолы Маро · старт __DATE__</span>
+    <div class="facts"><div class="fact">Старт:<b>17 января</b></div><i class="dot"></i><div class="fact">Длительность:<b>3 месяца</b></div></div>
     <h1>Женщина<br><em>лидер</em></h1>
     <p class="sub">Поставьте себя на первое место в своей жизни и оставайтесь при этом женщиной</p>
     <p class="t">Вы можете перестать сражаться, прятаться и бояться и просто стать собой. Выстроить внутренние опоры и вернуть источник энергии, который у женщины свой, а не заёмный мужской.</p>
@@ -247,7 +253,7 @@ footer a{color:inherit}
 
 recog_h = ''.join('<div class="card"><p>%s</p></div>' % t for t in recog)
 change_h = ''.join('<div class="card"><span class="num">%d</span><p>%s</p></div>' % (i,t) for i,t in enumerate(change,1))
-out = (PAGE.replace('__CTA__',CTA).replace('__DATE__',PH('[ДАТА]')).replace('__SEATS__',PH('[ЧИСЛО]'))
+out = (PAGE.replace('__CTA__',CTA).replace('__DATE__','17 января').replace('__SEATS__',PH('[ЧИСЛО]'))
  .replace('__RECOG__',recog_h).replace('__CHANGE__',change_h).replace('__BLOCKS__',bl)
  .replace('__HOW__',how_html).replace('__FAQ__',faq_html))
 open('index.html','w',encoding='utf-8').write(out)

@@ -32,7 +32,13 @@ h2 em,h1 em{font-style:italic;font-weight:500;color:var(--gold2)}
 /* hero */
 .hero{position:relative;overflow:hidden;padding:44px 0 64px;background:radial-gradient(900px 600px at 85% -10%,rgba(64,96,200,.38),transparent 60%),radial-gradient(700px 520px at -10% 105%,rgba(34,58,140,.45),transparent 62%),linear-gradient(180deg,var(--night),var(--deep))}
 .hero-g{display:grid;gap:34px;align-items:center}
-h1{font-size:clamp(58px,15vw,118px);line-height:.92;letter-spacing:-.015em;margin:24px 0 0}
+.facts{display:inline-flex;align-items:center;gap:0;max-width:100%}
+.fact{background:rgba(16,29,66,.85);border:1px solid var(--line);padding:18px 22px;text-align:center;font-size:17px;line-height:1.35;color:var(--text)}
+.fact b{display:block;font-weight:700;font-size:19px}
+.fact:first-child{border-radius:20px 6px 6px 20px}.fact:last-child{border-radius:6px 20px 20px 6px}
+.dot{flex:none;width:14px;height:14px;margin:0 -7px;z-index:1;border-radius:50%;background:var(--gold2);box-shadow:0 0 14px rgba(236,208,154,.7)}
+@media(max-width:420px){.fact{padding:14px 14px;font-size:15px}.fact b{font-size:17px}}
+h1{font-size:clamp(58px,15vw,118px);line-height:.92;letter-spacing:-.015em;margin:26px 0 0}
 .sub{margin:24px 0 0;font:500 clamp(24px,4.4vw,34px)/1.2 "Cormorant Garamond",Georgia,serif;font-style:italic;color:var(--text);max-width:22em}
 .hero p.t{margin:20px 0 0;color:var(--muted);font-size:19px;max-width:30em}
 .foto{position:relative;width:100%;aspect-ratio:4/5;max-width:460px;border-radius:24px;border:1px dashed var(--gold);background:linear-gradient(160deg,rgba(64,96,200,.22),rgba(16,29,66,.7));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--gold2);text-align:center;padding:20px;overflow:hidden}
@@ -95,7 +101,7 @@ footer a{color:inherit}
 
 <section class="hero" id="top"><div class="in hero-g">
   <div>
-    <span class="eyebrow">Трёхмесячная программа Виолы Маро · старт <span class="ph">[ДАТА]</span></span>
+    <div class="facts"><div class="fact">Старт:<b>17 января</b></div><i class="dot"></i><div class="fact">Длительность:<b>3 месяца</b></div></div>
     <h1>Женщина<br><em>лидер</em></h1>
     <p class="sub">Поставьте себя на первое место в своей жизни и оставайтесь при этом женщиной</p>
     <p class="t">Вы можете перестать сражаться, прятаться и бояться и просто стать собой. Выстроить внутренние опоры и вернуть источник энергии, который у женщины свой, а не заёмный мужской.</p>
@@ -125,7 +131,7 @@ footer a{color:inherit}
 
 <section class="sec s-night" id="kak"><div class="in narrow">
   <h2>Как проходит <em>программа?</em></h2>
-  <ol class="nlist"><li><span class="n">1</span><p>Длительность три месяца, старт <span class="ph">[ДАТА]</span>.</p></li><li><span class="n">2</span><p><span class="ph">[ЧИСЛО]</span> встреч с Виолой, каждая <span class="ph">[ДЛИТЕЛЬНОСТЬ]</span>.</p></li><li><span class="n">3</span><p><span class="ph">[ПРАКТИКИ И ЗАДАНИЯ, ЧИСЛО И ФОРМАТ]</span>.</p></li><li><span class="n">4</span><p><span class="ph">[ЧАТ УЧАСТНИЦ, ЕСЛИ ЕСТЬ]</span>.</p></li><li><span class="n">5</span><p><span class="ph">[ЗАПИСИ И СРОК ДОСТУПА]</span>.</p></li><li><span class="n">6</span><p><span class="ph">[КАК ЗАДАЮТСЯ ВОПРОСЫ ВИОЛЕ]</span>.</p></li></ol>
+  <ol class="nlist"><li><span class="n">1</span><p>Длительность три месяца, старт 17 января.</p></li><li><span class="n">2</span><p><span class="ph">[ЧИСЛО]</span> встреч с Виолой, каждая <span class="ph">[ДЛИТЕЛЬНОСТЬ]</span>.</p></li><li><span class="n">3</span><p><span class="ph">[ПРАКТИКИ И ЗАДАНИЯ, ЧИСЛО И ФОРМАТ]</span>.</p></li><li><span class="n">4</span><p><span class="ph">[ЧАТ УЧАСТНИЦ, ЕСЛИ ЕСТЬ]</span>.</p></li><li><span class="n">5</span><p><span class="ph">[ЗАПИСИ И СРОК ДОСТУПА]</span>.</p></li><li><span class="n">6</span><p><span class="ph">[КАК ЗАДАЮТСЯ ВОПРОСЫ ВИОЛЕ]</span>.</p></li></ol>
 </div></section>
 
 <section class="sec s-light" id="dlya-kogo"><div class="in narrow">
@@ -162,7 +168,7 @@ footer a{color:inherit}
 
 <section class="sec s-deep final" id="zapis"><div class="in narrow">
   <h2>Как попасть <em>в программу?</em></h2>
-  <p class="when">Старт <span class="ph">[ДАТА]</span>, мест <span class="ph">[ЧИСЛО]</span>.</p>
+  <p class="when">Старт 17 января, мест <span class="ph">[ЧИСЛО]</span>.</p>
   <a class="btn" href="../zhl/">Хочу в программу</a>
 </div></section>
 
