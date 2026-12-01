@@ -76,6 +76,7 @@ h2{font-size:clamp(42px,7vw,76px);line-height:1;text-align:center;margin-bottom:
 .bow::after{right:10px;transform:rotate(-18deg);clip-path:polygon(0 0,100% 0,100% 100%,50% 80%,0 100%)}
 .dimg{position:relative;aspect-ratio:16/10;display:flex;align-items:center;justify-content:center}
 .dimg span{max-width:80%;text-align:center;font-size:13px;line-height:1.4}
+.dimg img{width:100%;height:100%;object-fit:contain;object-position:center}
 .dtxt{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
 .dt{margin:0;font-size:13.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
 .day h3{margin:0;font-family:Oranienbaum,serif;font-weight:400;font-size:32px;line-height:1.05}
@@ -185,6 +186,7 @@ footer a{color:var(--ink2)}
 @media(prefers-reduced-motion:reduce){.d3::before{animation:none}}
 
 .deco{position:absolute;left:50%;top:-54px;transform:translateX(-50%);width:160px;height:84px;border:1.5px dashed rgba(255,217,122,.6);border-radius:16px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:11.5px;line-height:1.3;color:rgba(255,255,255,.6);padding:6px;background:rgba(0,0,0,.15)}
+.deco img{width:100%;height:100%;object-fit:contain}
 #deco-bow{z-index:2}
 </style>
 </head>
