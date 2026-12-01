@@ -224,7 +224,7 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 @media(min-width:1000px){
  .ring.va{position:relative;background:#eef0f4;border-radius:44px;padding:30px;overflow:hidden;grid-template-columns:1fr 1fr 1fr}
  .ring.va .rphoto{position:relative;z-index:0}
- .ring.va .rphoto img{position:absolute;left:50%;bottom:-30px;transform:translateX(-50%);height:calc(100% + 120px);width:auto;max-width:none}
+ .ring.va .rphoto img{position:absolute;left:50%;bottom:-150px;transform:translateX(-50%);height:calc(100% + 200px);width:auto;max-width:none}
  .ring.va .side{position:relative;z-index:1}
  .ring.va .ch{box-shadow:0 18px 40px -26px rgba(15,27,61,.35)}
  .ring.vc{grid-template-columns:1fr 1.25fr;gap:20px}
