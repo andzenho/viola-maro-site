@@ -185,66 +185,43 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 @media(min-width:960px){.hg .cut.has{aspect-ratio:auto;height:calc(100% + 44px);overflow:visible}.hg .cut.has img{left:50%;right:auto;transform:translateX(-50%);width:auto;height:100%;max-height:none;max-width:none}}
 .m-cta{margin-top:26px}
 
-/* ===== первый экран как у Lika Levitan ===== */
-.hero{padding:16px 0 40px}
-.hx{position:relative;overflow:hidden;border-radius:36px;padding:22px 16px 18px;
- background:radial-gradient(520px 420px at 58% 28%,rgba(255,255,255,.9),transparent 70%),radial-gradient(600px 400px at 100% 100%,rgba(200,148,42,.10),transparent 70%),radial-gradient(500px 420px at 0% 0%,rgba(29,44,90,.08),transparent 70%),linear-gradient(170deg,#eef0f4,#e4e8ee)}
-.hx-photo{position:relative;height:460px;margin:8px -16px 0;pointer-events:none}
-.hx-photo img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:100%;width:auto;max-width:none;
- -webkit-mask-image:linear-gradient(to right,transparent 0,#000 18%,#000 82%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 8%,#000 46%,rgba(0,0,0,.25) 70%,transparent 86%);
- -webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 18%,#000 82%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 8%,#000 46%,rgba(0,0,0,.25) 70%,transparent 86%);mask-composite:intersect}
-.hx .facts{max-width:none;margin:0 0 12px}
-.fact{background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 10px 30px -18px rgba(15,27,61,.25);min-height:72px;padding:14px 10px;font-size:14px;color:var(--mute)}
-.fact b{font-size:17px}
-.fact:first-child{border-radius:20px 8px 8px 20px}.fact:last-child{border-radius:8px 20px 20px 8px}
-.dot{width:14px;height:14px;margin:-7px 0 0 -7px}
-.hx-left{display:grid;gap:10px;position:relative;z-index:2;order:3}
-.gcard{position:relative;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-radius:22px;box-shadow:0 14px 34px -22px rgba(15,27,61,.3);padding:18px 64px 18px 20px}
-.gcard p{margin:0;font-size:15.5px;line-height:1.4;color:var(--ink)}
-.gcard b{color:var(--gold);font-weight:700}
-.gcard .tile{position:absolute;right:14px;top:14px;width:38px;height:38px;border-radius:12px}
-.gcard .tile svg{width:18px;height:18px}
-.hx-main{position:relative;z-index:2;display:flex;flex-direction:column}
-.hx h1{order:-1;font-size:clamp(54px,14vw,128px);line-height:.88;letter-spacing:-.055em;color:var(--ink);margin:-120px 0 18px;text-align:left}
-.hx-main{display:flex;flex-direction:column}
-.vcard{order:2;margin-top:12px;border-radius:24px;padding:22px 22px;background:rgba(15,27,61,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:#fff}
-.vnum{font-size:44px;line-height:.95;font-weight:700;letter-spacing:-.04em}
-.vnum span{color:var(--gold2)}
-.vcard p{margin:10px 0 0;font-size:15px;line-height:1.45;color:rgba(255,255,255,.78)}
-.vcard b{color:#fff}
-.btn.light{background:#fff;color:var(--navy);box-shadow:0 20px 40px -20px rgba(15,27,61,.35);min-height:76px;font-size:18px}
-.hx .btn.wide{order:1}
-.hx{display:flex;flex-direction:column}
-.hx-photo{order:1}.hx-main{order:2}
-@media(min-width:960px){
- .hx{display:grid;grid-template-columns:330px 1fr;gap:24px;min-height:760px;padding:30px;border-radius:44px}
- .hx-photo{position:absolute;inset:0 0 0 0;height:auto;margin:0;order:0}
- .hx-photo img{left:52%;height:100%}
- .hx-left{order:0;align-content:start}
- .hx-main{order:0;display:grid;grid-template-columns:1fr 300px;grid-template-rows:auto 1fr auto;column-gap:24px}
- .vcard{grid-column:2;grid-row:1;order:0;margin:0}
- .hx h1{grid-column:1/3;grid-row:2;align-self:end;margin:0 0 22px;font-size:clamp(90px,10vw,140px)}
- .hx .btn.wide{grid-column:1/3;grid-row:3}
- .gcard{padding:20px 64px 20px 22px;min-height:118px;display:flex;align-items:flex-end}
-}
+
+/* ===== первый экран: оффер слева, Виола справа ===== */
+.hz{position:relative;overflow:hidden;border-radius:36px;background:#e6e9ef;display:grid}
+.hz-txt{padding:26px 20px 30px;position:relative;z-index:1}
+.hz .facts{margin:0 0 26px;max-width:400px}
+.kick{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
+.kick::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold2)}
+.hz h1{font-size:clamp(52px,7.4vw,104px);line-height:.92;letter-spacing:-.05em;margin:14px 0 0;color:var(--ink)}
+.hz .sub{margin:22px 0 0;font-size:clamp(19px,2vw,24px);line-height:1.3;font-weight:700;color:var(--ink);max-width:24em}
+.hz .t{margin:14px 0 30px;font-size:17.5px;line-height:1.55;color:var(--ink2);max-width:33em}
+.hz-ph{display:flex;align-items:flex-end;justify-content:center}
+.hz-ph img{display:block;width:100%;max-width:520px;height:auto}
+@media(min-width:960px){.hz{grid-template-columns:1.1fr .9fr;min-height:720px;border-radius:44px}.hz-txt{padding:56px 0 56px 60px;align-self:center}.hz-ph{align-self:end}.hz-ph img{max-width:none;width:auto;height:680px}}
+.hz h1,.hz .sub{text-align:left;margin-left:0;margin-right:0}
+@media(max-width:959px){.hz-txt{text-align:center}.hz h1,.hz .sub,.hz .t{text-align:center;margin-left:auto;margin-right:auto}.hz .facts{margin-left:auto;margin-right:auto}.kick{justify-content:center}}
+@media(min-width:960px){.hz-ph img{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 14%,#000 92%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 10%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 14%,#000 92%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 10%);mask-composite:intersect}}
+/* ===== обычная кнопка ===== */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:68px;padding:18px 46px;border-radius:22px;background:linear-gradient(135deg,#2e4a92 0%,#1a2b5e 55%,#14234f 100%);color:#fff;text-decoration:none;font:800 17px/1.2 Manrope,sans-serif;letter-spacing:.06em;text-transform:uppercase;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.32),0 18px 36px -16px rgba(15,27,61,.6);transition:transform .15s,filter .15s}
+.btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.btn.wide{display:flex;width:100%;min-height:76px;font-size:18px}
+.card.dark .btn{background:linear-gradient(135deg,#f3c862 0%,#e2ad3d 55%,#cf9628 100%);color:var(--navy);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55),0 18px 36px -18px rgba(0,0,0,.5);align-self:flex-start}
+@media(max-width:520px){.btn{display:flex;width:100%;padding:18px 20px}}
 </style>
 </head>
 <body>
 <main>
 
-<section class="hero"><div class="in"><div class="hx">
-  <div class="hx-photo" aria-hidden="true"><img src="img/viola-hero.webp" alt="" width="1122" height="1402" fetchpriority="high"></div>
-  <div class="hx-left">
-    <div class="facts"><div class="fact">Старт<b>17 января</b></div><i class="dot"></i><div class="fact">Длительность<b>3 месяца</b></div></div>
-    <div class="gcard">__I_rings__<p><b>Перестать</b> сражаться, прятаться и бояться и просто стать собой</p></div>
-    <div class="gcard">__I_shield__<p><b>Выстроить</b> внутренние опоры</p></div>
-    <div class="gcard">__I_spark__<p><b>Вернуть</b> источник энергии, который у женщины свой, а не заёмный мужской</p></div>
+<section class="hero"><div class="in"><div class="hz">
+  <div class="hz-txt">
+    <div class="facts"><div class="fact">Старт:<b>17 января</b></div><i class="dot"></i><div class="fact">Длительность:<b>3 месяца</b></div></div>
+    <span class="kick">Программа Виолы Маро</span>
+    <h1>Женщина-<span class="ac">лидер</span></h1>
+    <p class="sub">Поставьте себя на первое место в своей жизни и оставайтесь при этом женщиной</p>
+    <p class="t">Вы можете перестать сражаться, прятаться и бояться и просто стать собой. Выстроить внутренние опоры и вернуть источник энергии, который у женщины свой, а не заёмный мужской.</p>
+    __CTA__
   </div>
-  <div class="hx-main">
-    <div class="vcard"><div class="vnum">25 <span>лет</span></div><p>практики у <b>Виолы Маро</b>: психолог (СПбГУ), автор концепции практической эмпатии</p></div>
-    <h1>Женщина-<br><span class="ac">лидер</span></h1>
-    <a class="btn wide light" href="../../zhl/"><span>Хочу в программу</span><i aria-hidden="true">↗</i></a>
-  </div>
+  <div class="hz-ph"><img src="img/viola-hero.webp" alt="Виола Маро" width="1122" height="1402" fetchpriority="high"></div>
 </div></div></section>
 
 <section class="sec" id="uznaete"><div class="in">
@@ -305,7 +282,7 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 <section class="sec" id="voprosy"><div class="in">
   <div class="head"><span class="lbl">( вопросы )</span><h2>Вопросы <span class="ac">и ответы</span></h2></div>
   <div class="faqg">
-    <div class="card dark ask"><div><div class="big2">Не нашли ответ <span>на свой вопрос?</span></div><p style="margin-top:12px">Задайте его <span class="ph">[КОМУ И ГДЕ: ИМЯ, ТЕЛЕГРАМ ИЛИ ВОТСАП]</span></p></div><a class="btn" href="#"><span>Задать вопрос</span><i aria-hidden="true">↗</i></a></div>
+    <div class="card dark ask"><div><div class="big2">Не нашли ответ <span>на свой вопрос?</span></div><p style="margin-top:12px">Задайте его <span class="ph">[КОМУ И ГДЕ: ИМЯ, ТЕЛЕГРАМ ИЛИ ВОТСАП]</span></p></div><a class="btn" href="#">Задать вопрос</a></div>
     <div class="faq">__FAQ__</div>
   </div>
 </div></section>
