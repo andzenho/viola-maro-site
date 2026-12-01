@@ -12,7 +12,7 @@
 <link href="https://fonts.googleapis.com/css2?family=PT+Serif&text=%E2%82%BD&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Oranienbaum&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--red:#c4142c;--red2:#8f0a1d;--red3:#e2283f;--gold:#e8b84a;--gold2:#ffd97a;--goldd:#b07a12;--cream:#fbf4e7;--champ:#f4e6cc;--ink:#2a1a12;--ink2:#5c4a3e;--mute:#8d7b6e;--line:#ead9bb}
+:root{--red:#c4142c;--red2:#8f0a1d;--red3:#e2283f;--gold:#e8b84a;--gold2:#ffd97a;--goldd:#b07a12;--cream:#fbf4e7;--champ:#f4e6cc;--ink:#2a1a12;--ink2:#5c4a3e;--mute:#8d7b6e;--line:#ead9bb;--forest:#0f3324;--forest2:#0a2016;--forest3:#1c4a34}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
 body{margin:0;background:var(--cream);color:var(--ink);font:500 17px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 .in{max-width:1180px;margin:0 auto;padding:0 18px}
@@ -112,17 +112,20 @@ h2{font-size:clamp(42px,7vw,76px);line-height:1;text-align:center;margin-bottom:
 .sec .btn{color:#fff;background:linear-gradient(180deg,var(--red3),var(--red) 55%,var(--red2));box-shadow:inset 0 0 0 1.5px rgba(255,217,122,.7),0 16px 34px -14px rgba(143,10,29,.7)}
 
 /* ===== Блок 3 ===== */
-.how{background:var(--champ)}
-.rows{max-width:860px;margin:0 auto;display:grid;gap:12px}
-.row{display:flex;gap:18px;align-items:flex-start;background:#fffaf1;border-radius:24px;padding:22px 22px;box-shadow:0 18px 40px -30px rgba(120,80,20,.5)}
+.how{position:relative;overflow:hidden;background:radial-gradient(800px 500px at 85% 0%,rgba(255,217,122,.08),transparent 60%),linear-gradient(165deg,var(--forest3),var(--forest) 55%,var(--forest2));color:#fff}
+.how h2{color:#fff}
+.how .flourish{position:absolute;width:140px;height:140px;opacity:.5;pointer-events:none}
+.how .fl-tl{top:-10px;left:-10px}.how .fl-br{bottom:-10px;right:-10px;transform:rotate(180deg)}
+.rows{position:relative;max-width:860px;margin:0 auto;display:grid;gap:12px}
+.row{display:flex;gap:18px;align-items:flex-start;background:rgba(255,255,255,.06);border-radius:24px;padding:22px 22px;box-shadow:inset 0 0 0 1px rgba(255,217,122,.22)}
 .ri{flex:none;display:grid;place-items:center;width:50px;height:50px;border-radius:50%;background:linear-gradient(180deg,#ffe49a,#e8b84a);color:#6b0816}
 .ri .ic{width:22px;height:22px}
-.row h3{margin:2px 0 4px;font-size:19px;font-weight:800}
-.row p{margin:0;color:var(--ink2);font-size:16.5px}
+.row h3{margin:2px 0 4px;font-size:19px;font-weight:800;color:var(--gold2)}
+.row p{margin:0;color:rgba(255,255,255,.85);font-size:16.5px}
 .msg{display:flex;gap:14px;margin-top:14px;flex-wrap:wrap}
-.mi{display:flex;align-items:center;gap:10px;padding:10px 16px 10px 10px;border-radius:18px;background:#fff;box-shadow:inset 0 0 0 1px var(--line)}
-.mlogo{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;border:1.5px dashed #c9a96a;font-size:11px;font-weight:800;color:var(--mute)}
-.mi b{font-size:16px}
+.mi{display:flex;align-items:center;gap:10px;padding:10px 16px 10px 10px;border-radius:18px;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,217,122,.3)}
+.mlogo{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;border:1.5px dashed var(--gold2);font-size:11px;font-weight:800;color:var(--gold2)}
+.mi b{font-size:16px;color:#fff}
 
 /* ===== Блок 4 ===== */
 .price{position:relative;overflow:hidden;color:#fff;padding:80px 0 90px;background:radial-gradient(700px 500px at 50% 0%,rgba(255,140,90,.3),transparent 60%),linear-gradient(170deg,var(--red3),var(--red) 45%,var(--red2))}
@@ -293,14 +296,14 @@ footer a{color:var(--ink2)}
 __GARLAND__
 
 <section class="sec" id="tri-dnya"><div class="in">
-  <h2>Три дня, три шага</h2>
+  <h2>Как пройдут наши три дня?</h2>
   <div class="mcs3">__DAYS__</div>
   <div class="center"><a class="btn" href="__PAY__">Хочу эти три дня</a></div>
 </div></section>
 
 __WAVE__
 
-<section class="sec how" id="kak"><div class="in">
+<section class="sec how" id="kak"><svg viewBox="0 0 140 140" class="flourish fl-tl"><path d="M5 60 C 5 25, 35 5, 70 5 M70 5 C 55 5, 45 15, 45 28 C 45 40, 58 45, 68 38 M70 5 C 95 8, 110 25, 108 45 M5 60 C 5 90, 30 110, 55 112 M55 112 C 42 112, 32 104, 34 92 C 36 82, 50 80, 56 88" fill="none" stroke="#ffd97a" stroke-width="2" stroke-linecap="round"/><circle cx="70" cy="5" r="3" fill="#ffd97a"/></svg><svg viewBox="0 0 140 140" class="flourish fl-br"><path d="M5 60 C 5 25, 35 5, 70 5 M70 5 C 55 5, 45 15, 45 28 C 45 40, 58 45, 68 38 M70 5 C 95 8, 110 25, 108 45 M5 60 C 5 90, 30 110, 55 112 M55 112 C 42 112, 32 104, 34 92 C 36 82, 50 80, 56 88" fill="none" stroke="#ffd97a" stroke-width="2" stroke-linecap="round"/><circle cx="70" cy="5" r="3" fill="#ffd97a"/></svg><div class="in">
   <h2>Как это будет</h2>
   <div class="rows">__HOW__</div>
 </div></section>
