@@ -67,8 +67,9 @@ h2{font-size:clamp(42px,7vw,76px);line-height:1;text-align:center;margin-bottom:
 /* ===== Блок 2 ===== */
 .sec{padding:70px 0}
 .days{display:grid;gap:22px;align-items:stretch}
-@media(min-width:960px){.days{grid-template-columns:1fr 1fr 1.12fr;gap:22px;align-items:center}}
-.day{position:relative;border-radius:30px;overflow:hidden;display:flex;flex-direction:column}
+@media(min-width:960px){.days{grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}}
+.day{position:relative;border-radius:30px;display:flex;flex-direction:column}
+.dclip{border-radius:30px;overflow:hidden;display:flex;flex-direction:column;flex:1;background:inherit}
 .bow{position:absolute;z-index:3;top:16px;right:16px;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;font:800 20px/1 Manrope,sans-serif;color:#6b0816;background:radial-gradient(circle at 35% 30%,#fff3c8,#f3c050 55%,#c98d1e);box-shadow:0 6px 16px -6px rgba(0,0,0,.4)}
 .bow::before,.bow::after{content:"";position:absolute;top:36px;width:12px;height:22px;background:#d9a032;z-index:-1}
 .bow::before{left:10px;transform:rotate(18deg);clip-path:polygon(0 0,100% 0,100% 100%,50% 80%,0 100%)}
@@ -94,12 +95,12 @@ h2{font-size:clamp(42px,7vw,76px);line-height:1;text-align:center;margin-bottom:
 .d2 .dtxt{position:relative;z-index:2}
 .d2 .dt{color:var(--gold2)}.d2 .mini{border-color:rgba(255,255,255,.25)}
 /* золото: симметрично, крупнее, золотая рамка */
-.d3{text-align:center;background:linear-gradient(180deg,#fffaf0,#f7e7c4);color:var(--ink);box-shadow:inset 0 0 0 3px var(--gold),0 30px 60px -30px rgba(176,122,18,.6)}
-.d3 .dimg{background:radial-gradient(closest-side,#fff3cf,transparent),linear-gradient(180deg,#f3d98e,#e3b44a);color:#7a5510;margin:12px 12px 0;border-radius:22px}
-.d3 .dt{color:var(--goldd)}.d3 .mini{justify-content:center}.d3 .mini li{color:var(--goldd)}
-.d3 .bow{right:auto;left:50%;transform:translateX(-50%);top:-2px;width:52px;height:52px}
-.d3 h3{font-size:36px}
-@media(min-width:960px){.d3{transform:scale(1.03)}}
+.d3{background:linear-gradient(180deg,#fffaf0,#f7e7c4);color:var(--ink);box-shadow:inset 0 0 0 3px var(--gold),0 30px 60px -30px rgba(176,122,18,.6)}
+
+
+
+
+
 .center{text-align:center}
 .sec .btn{margin-top:36px;min-width:min(100%,380px)}
 .sec .btn{color:#fff;background:linear-gradient(180deg,var(--red3),var(--red) 55%,var(--red2));box-shadow:inset 0 0 0 1.5px rgba(255,217,122,.7),0 16px 34px -14px rgba(143,10,29,.7)}
@@ -121,10 +122,7 @@ h2{font-size:clamp(42px,7vw,76px);line-height:1;text-align:center;margin-bottom:
 .price{position:relative;overflow:hidden;color:#fff;padding:80px 0 90px;background:radial-gradient(700px 500px at 50% 0%,rgba(255,140,90,.3),transparent 60%),linear-gradient(170deg,var(--red3),var(--red) 45%,var(--red2))}
 .gift{position:relative;max-width:620px;margin:0 auto;border-radius:34px;padding:40px 26px 0;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1.5px rgba(255,217,122,.45)}
 .gift{margin-top:30px}
-.gbow{position:absolute!important;left:50%;top:-34px;transform:translateX(-50%);width:120px;height:60px}
-.gbow i{position:absolute;top:6px;width:54px;height:40px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:radial-gradient(circle at 50% 40%,#fff1c4,#e8b84a 60%,#b9801a);box-shadow:inset 0 -4px 8px rgba(120,70,0,.4)}
-.gbow i:first-child{left:4px;transform:rotate(-18deg)}.gbow i:nth-child(2){right:4px;transform:rotate(18deg)}
-.gbow b{position:absolute;left:50%;top:14px;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#fff3c8,#e8b84a 60%,#b07a12);box-shadow:0 4px 10px rgba(0,0,0,.3)}
+
 .gift>*{position:relative}
 .gift h2{margin:0 0 24px;color:#fff;font-size:clamp(56px,11vw,96px)}
 .gift h2 span{background:linear-gradient(180deg,#fff1c4,#ffd468 45%,#d99a1e);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -150,8 +148,8 @@ footer a{color:var(--ink2)}
 .d2.reveal{transform:scale(.94)}
 .d2.reveal.on{transform:none;animation:flare 1.2s ease-out}
 @keyframes flare{0%{filter:brightness(1.6) saturate(1.4)}100%{filter:none}}
-.d3.reveal{transform:translateY(24px) scale(.96)}
-@media(min-width:960px){.d3.reveal.on{transform:scale(1.03)}}
+.d3.reveal{transform:translateY(24px)}
+@media(min-width:960px){.d3.reveal.on{transform:none}}
 @media(prefers-reduced-motion:reduce){.reveal,.d1.reveal,.d2.reveal,.d3.reveal{opacity:1;transform:none;filter:none;transition:none;animation:none}.btn::after,.tape span,.sp{animation:none}}
 
 /* три карточки вместо строки-фишки */
@@ -166,9 +164,12 @@ footer a{color:var(--ink2)}
 .alt{margin:-12px 0 22px;font-size:20px;font-weight:700;color:var(--gold2);text-align:center}
 /* дата-ярлык вместо номеров */
 .bow{display:none}
-.tag{position:absolute;z-index:3;top:16px;left:16px;padding:7px 14px;border-radius:999px;font:800 12.5px/1 Manrope,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:rgba(255,255,255,.9);color:#4b5563;box-shadow:0 6px 16px -8px rgba(0,0,0,.4)}
-.d2 .tag{background:rgba(255,255,255,.92);color:#b3122a}
-.d3 .tag{left:50%;transform:translateX(-50%);background:#5a3a06;color:#ffe49a;top:26px}
+.tag{position:absolute;z-index:3;left:50%;top:-30px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:2px;padding:14px 26px 12px;border-radius:18px;background:#fff;box-shadow:0 14px 30px -12px rgba(0,0,0,.4);white-space:nowrap}
+.tag .td{font:800 14px/1 Manrope,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8d7b6e}
+.tag .tn{font-family:Oranienbaum,serif;font-size:26px;line-height:1.1;color:#2a1a12}
+.day{margin-top:26px}
+.d2 .tag .tn{color:#b3122a}
+.d3 .tag{background:#2a1a06}.d3 .tag .td{color:#e8b84a}.d3 .tag .tn{color:#ffe49a}
 /* огонь чуть спокойнее */
 .d2{background:linear-gradient(170deg,#e8642a 0%,#c4142c 55%,#7a0614 100%)!important}
 /* золото: настоящее золото */
@@ -182,6 +183,9 @@ footer a{color:var(--ink2)}
 .d3 .dp{color:#4a3005}
 .d3 .mini{border-color:rgba(90,58,6,.25)!important}.d3 .mini li{color:#5a3a06!important}
 @media(prefers-reduced-motion:reduce){.d3::before{animation:none}}
+
+.deco{position:absolute;left:50%;top:-54px;transform:translateX(-50%);width:160px;height:84px;border:1.5px dashed rgba(255,217,122,.6);border-radius:16px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:11.5px;line-height:1.3;color:rgba(255,255,255,.6);padding:6px;background:rgba(0,0,0,.15)}
+#deco-bow{z-index:2}
 </style>
 </head>
 <body>
@@ -223,7 +227,7 @@ __WAVE__
 </div></section>
 
 <section class="price" id="cena"><div class="in">
-  <div class="gift reveal"><div class="gbow" aria-hidden="true"><i></i><i></i><b></b></div>
+  <div class="gift reveal"><div class="deco" id="deco-bow"><span>место под декор: золотой бант/лента, зелёный фон для вырезания</span></div>
     <h2>Всего <span>990 ₽</span></h2><p class="alt">12 $ · 11 €</p>
     <ul class="plist">__PRICE__</ul>
     <div class="band">

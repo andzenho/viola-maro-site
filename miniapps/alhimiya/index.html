@@ -67,8 +67,9 @@ h2{font-size:clamp(42px,7vw,76px);line-height:1;text-align:center;margin-bottom:
 /* ===== Блок 2 ===== */
 .sec{padding:70px 0}
 .days{display:grid;gap:22px;align-items:stretch}
-@media(min-width:960px){.days{grid-template-columns:1fr 1fr 1.12fr;gap:22px;align-items:center}}
-.day{position:relative;border-radius:30px;overflow:hidden;display:flex;flex-direction:column}
+@media(min-width:960px){.days{grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}}
+.day{position:relative;border-radius:30px;display:flex;flex-direction:column}
+.dclip{border-radius:30px;overflow:hidden;display:flex;flex-direction:column;flex:1;background:inherit}
 .bow{position:absolute;z-index:3;top:16px;right:16px;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;font:800 20px/1 Manrope,sans-serif;color:#6b0816;background:radial-gradient(circle at 35% 30%,#fff3c8,#f3c050 55%,#c98d1e);box-shadow:0 6px 16px -6px rgba(0,0,0,.4)}
 .bow::before,.bow::after{content:"";position:absolute;top:36px;width:12px;height:22px;background:#d9a032;z-index:-1}
 .bow::before{left:10px;transform:rotate(18deg);clip-path:polygon(0 0,100% 0,100% 100%,50% 80%,0 100%)}
@@ -94,12 +95,12 @@ h2{font-size:clamp(42px,7vw,76px);line-height:1;text-align:center;margin-bottom:
 .d2 .dtxt{position:relative;z-index:2}
 .d2 .dt{color:var(--gold2)}.d2 .mini{border-color:rgba(255,255,255,.25)}
 /* золото: симметрично, крупнее, золотая рамка */
-.d3{text-align:center;background:linear-gradient(180deg,#fffaf0,#f7e7c4);color:var(--ink);box-shadow:inset 0 0 0 3px var(--gold),0 30px 60px -30px rgba(176,122,18,.6)}
-.d3 .dimg{background:radial-gradient(closest-side,#fff3cf,transparent),linear-gradient(180deg,#f3d98e,#e3b44a);color:#7a5510;margin:12px 12px 0;border-radius:22px}
-.d3 .dt{color:var(--goldd)}.d3 .mini{justify-content:center}.d3 .mini li{color:var(--goldd)}
-.d3 .bow{right:auto;left:50%;transform:translateX(-50%);top:-2px;width:52px;height:52px}
-.d3 h3{font-size:36px}
-@media(min-width:960px){.d3{transform:scale(1.03)}}
+.d3{background:linear-gradient(180deg,#fffaf0,#f7e7c4);color:var(--ink);box-shadow:inset 0 0 0 3px var(--gold),0 30px 60px -30px rgba(176,122,18,.6)}
+
+
+
+
+
 .center{text-align:center}
 .sec .btn{margin-top:36px;min-width:min(100%,380px)}
 .sec .btn{color:#fff;background:linear-gradient(180deg,var(--red3),var(--red) 55%,var(--red2));box-shadow:inset 0 0 0 1.5px rgba(255,217,122,.7),0 16px 34px -14px rgba(143,10,29,.7)}
@@ -121,10 +122,7 @@ h2{font-size:clamp(42px,7vw,76px);line-height:1;text-align:center;margin-bottom:
 .price{position:relative;overflow:hidden;color:#fff;padding:80px 0 90px;background:radial-gradient(700px 500px at 50% 0%,rgba(255,140,90,.3),transparent 60%),linear-gradient(170deg,var(--red3),var(--red) 45%,var(--red2))}
 .gift{position:relative;max-width:620px;margin:0 auto;border-radius:34px;padding:40px 26px 0;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1.5px rgba(255,217,122,.45)}
 .gift{margin-top:30px}
-.gbow{position:absolute!important;left:50%;top:-34px;transform:translateX(-50%);width:120px;height:60px}
-.gbow i{position:absolute;top:6px;width:54px;height:40px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:radial-gradient(circle at 50% 40%,#fff1c4,#e8b84a 60%,#b9801a);box-shadow:inset 0 -4px 8px rgba(120,70,0,.4)}
-.gbow i:first-child{left:4px;transform:rotate(-18deg)}.gbow i:nth-child(2){right:4px;transform:rotate(18deg)}
-.gbow b{position:absolute;left:50%;top:14px;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#fff3c8,#e8b84a 60%,#b07a12);box-shadow:0 4px 10px rgba(0,0,0,.3)}
+
 .gift>*{position:relative}
 .gift h2{margin:0 0 24px;color:#fff;font-size:clamp(56px,11vw,96px)}
 .gift h2 span{background:linear-gradient(180deg,#fff1c4,#ffd468 45%,#d99a1e);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -150,8 +148,8 @@ footer a{color:var(--ink2)}
 .d2.reveal{transform:scale(.94)}
 .d2.reveal.on{transform:none;animation:flare 1.2s ease-out}
 @keyframes flare{0%{filter:brightness(1.6) saturate(1.4)}100%{filter:none}}
-.d3.reveal{transform:translateY(24px) scale(.96)}
-@media(min-width:960px){.d3.reveal.on{transform:scale(1.03)}}
+.d3.reveal{transform:translateY(24px)}
+@media(min-width:960px){.d3.reveal.on{transform:none}}
 @media(prefers-reduced-motion:reduce){.reveal,.d1.reveal,.d2.reveal,.d3.reveal{opacity:1;transform:none;filter:none;transition:none;animation:none}.btn::after,.tape span,.sp{animation:none}}
 
 /* три карточки вместо строки-фишки */
@@ -166,9 +164,12 @@ footer a{color:var(--ink2)}
 .alt{margin:-12px 0 22px;font-size:20px;font-weight:700;color:var(--gold2);text-align:center}
 /* дата-ярлык вместо номеров */
 .bow{display:none}
-.tag{position:absolute;z-index:3;top:16px;left:16px;padding:7px 14px;border-radius:999px;font:800 12.5px/1 Manrope,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:rgba(255,255,255,.9);color:#4b5563;box-shadow:0 6px 16px -8px rgba(0,0,0,.4)}
-.d2 .tag{background:rgba(255,255,255,.92);color:#b3122a}
-.d3 .tag{left:50%;transform:translateX(-50%);background:#5a3a06;color:#ffe49a;top:26px}
+.tag{position:absolute;z-index:3;left:50%;top:-30px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:2px;padding:14px 26px 12px;border-radius:18px;background:#fff;box-shadow:0 14px 30px -12px rgba(0,0,0,.4);white-space:nowrap}
+.tag .td{font:800 14px/1 Manrope,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8d7b6e}
+.tag .tn{font-family:Oranienbaum,serif;font-size:26px;line-height:1.1;color:#2a1a12}
+.day{margin-top:26px}
+.d2 .tag .tn{color:#b3122a}
+.d3 .tag{background:#2a1a06}.d3 .tag .td{color:#e8b84a}.d3 .tag .tn{color:#ffe49a}
 /* огонь чуть спокойнее */
 .d2{background:linear-gradient(170deg,#e8642a 0%,#c4142c 55%,#7a0614 100%)!important}
 /* золото: настоящее золото */
@@ -182,6 +183,9 @@ footer a{color:var(--ink2)}
 .d3 .dp{color:#4a3005}
 .d3 .mini{border-color:rgba(90,58,6,.25)!important}.d3 .mini li{color:#5a3a06!important}
 @media(prefers-reduced-motion:reduce){.d3::before{animation:none}}
+
+.deco{position:absolute;left:50%;top:-54px;transform:translateX(-50%);width:160px;height:84px;border:1.5px dashed rgba(255,217,122,.6);border-radius:16px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:11.5px;line-height:1.3;color:rgba(255,255,255,.6);padding:6px;background:rgba(0,0,0,.15)}
+#deco-bow{z-index:2}
 </style>
 </head>
 <body>
@@ -211,7 +215,7 @@ footer a{color:var(--ink2)}
 
 <section class="sec" id="tri-dnya"><div class="in">
   <h2>Три дня, три шага</h2>
-  <div class="days"><article class="day d1 reveal"><span class="tag">25 декабря</span><div class="dimg" id="img-d1"><span>место под изображение: свинец тает и поднимается облаком</span></div><div class="dtxt"><p class="dt">СВИНЕЦ</p><h3>Освобождаем место</h3><p class="dp">Новый год любит свободное место. Поэтому мы начинаем с большой весёлой расчистки: оставляем в уходящем году всё, что тянуло вниз. Лишние вещи, забитый телефон, мысли, которые ходят по кругу, старые «надо». Виола настроит тебя утренним аудио, а дальше тебя ждут авторские практики дня: простые, быстрые и приятные, их можно делать где угодно и когда удобно. Вечером в общем чате делимся, как прошла расчистка, и выдыхаем вместе.</p><ul class="mini"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><span>Аудио Виолы</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg><span>Практики дня</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Общий чат</span></li></ul></div></article><article class="day d2 reveal"><span class="tag">26 декабря</span><div class="dimg" id="img-d2"><span>место под изображение: пламя, искры, расплавленный металл</span></div><div class="dtxt"><p class="dt">ОГОНЬ</p><h3>Зажигаем желания</h3><p class="dp">Свинец остался позади, самое время зажечь огонь. Сегодня ты выбираешь, чего хочешь на самом деле: записываешь свои желания, и большие, и маленькие, и самые смелые тоже. Выбираешь главные, видишь свой новый год ярким и составляешь план, как к нему идти. Огонь переплавляет «хочу» в понятные шаги. Виола проведёт тебя через этот день аудио и практиками, а вечером в чате мы показываем друг другу свои огоньки.</p><ul class="mini"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><span>Аудио Виолы</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg><span>Практики дня</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Общий чат</span></li></ul></div></article><article class="day d3 reveal"><span class="tag">27 декабря</span><div class="dimg" id="img-d3"><span>место под изображение: жидкое золото, искры, бокалы</span></div><div class="dtxt"><p class="dt">ЗОЛОТО</p><h3>Берём лучшее и поднимаем тост</h3><p class="dp">Финал и праздник. Ты находишь золото своего года: победы, радости, силы, тёплые моменты. Выбираешь, что берёшь с собой в новый год, собираешь свою страницу года с желаниями и первыми шагами. А заканчиваем так, как положено заканчивать праздник: общим тостом за уходящий год и за новый. Виола скажет тёплые слова на прощание.</p><ul class="mini"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><span>Аудио Виолы</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg><span>Практики дня</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Общий чат</span></li></ul></div></article></div>
+  <div class="days"><article class="day d1 reveal"><span class="tag"><i class="td">25 декабря</i><i class="tn">СВИНЕЦ</i></span><div class="dclip"><div class="dimg" id="img-d1"><span>место под изображение: свинец тает и поднимается облаком</span></div><div class="dtxt"><p class="dt">СВИНЕЦ</p><h3>Освобождаем место</h3><p class="dp">Новый год любит свободное место. Поэтому мы начинаем с большой весёлой расчистки: оставляем в уходящем году всё, что тянуло вниз. Лишние вещи, забитый телефон, мысли, которые ходят по кругу, старые «надо». Виола настроит тебя утренним аудио, а дальше тебя ждут авторские практики дня: простые, быстрые и приятные, их можно делать где угодно и когда удобно. Вечером в общем чате делимся, как прошла расчистка, и выдыхаем вместе.</p><ul class="mini"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><span>Аудио Виолы</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg><span>Практики дня</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Общий чат</span></li></ul></div></div></article><article class="day d2 reveal"><span class="tag"><i class="td">26 декабря</i><i class="tn">ОГОНЬ</i></span><div class="dclip"><div class="dimg" id="img-d2"><span>место под изображение: пламя, искры, расплавленный металл</span></div><div class="dtxt"><p class="dt">ОГОНЬ</p><h3>Зажигаем желания</h3><p class="dp">Свинец остался позади, самое время зажечь огонь. Сегодня ты выбираешь, чего хочешь на самом деле: записываешь свои желания, и большие, и маленькие, и самые смелые тоже. Выбираешь главные, видишь свой новый год ярким и составляешь план, как к нему идти. Огонь переплавляет «хочу» в понятные шаги. Виола проведёт тебя через этот день аудио и практиками, а вечером в чате мы показываем друг другу свои огоньки.</p><ul class="mini"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><span>Аудио Виолы</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg><span>Практики дня</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Общий чат</span></li></ul></div></div></article><article class="day d3 reveal"><span class="tag"><i class="td">27 декабря</i><i class="tn">ЗОЛОТО</i></span><div class="dclip"><div class="dimg" id="img-d3"><span>место под изображение: жидкое золото, искры, бокалы</span></div><div class="dtxt"><p class="dt">ЗОЛОТО</p><h3>Берём лучшее и поднимаем тост</h3><p class="dp">Финал и праздник. Ты находишь золото своего года: победы, радости, силы, тёплые моменты. Выбираешь, что берёшь с собой в новый год, собираешь свою страницу года с желаниями и первыми шагами. А заканчиваем так, как положено заканчивать праздник: общим тостом за уходящий год и за новый. Виола скажет тёплые слова на прощание.</p><ul class="mini"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg><span>Аудио Виолы</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg><span>Практики дня</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Общий чат</span></li></ul></div></div></article></div>
   <div class="center"><a class="btn" href="#oplata">Хочу эти три дня</a></div>
 </div></section>
 
@@ -223,7 +227,7 @@ footer a{color:var(--ink2)}
 </div></section>
 
 <section class="price" id="cena"><div class="in">
-  <div class="gift reveal"><div class="gbow" aria-hidden="true"><i></i><i></i><b></b></div>
+  <div class="gift reveal"><div class="deco" id="deco-bow"><span>место под декор: золотой бант/лента, зелёный фон для вырезания</span></div>
     <h2>Всего <span>990 ₽</span></h2><p class="alt">12 $ · 11 €</p>
     <ul class="plist"><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Три праздничных дня</span></li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Аудио Виолы Маро</span></li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Авторские практики на каждый день</span></li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Закрытый канал и общий чат</span></li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Старт 25 декабря</span></li></ul>
     <div class="band">
