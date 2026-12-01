@@ -26,10 +26,14 @@ h2{font-size:clamp(42px,7vw,76px);line-height:1;text-align:center;margin-bottom:
 .ph{display:flex;align-items:center;justify-content:center;text-align:center;font-size:13.5px;line-height:1.4;padding:14px}
 
 /* ===== Блок 1 ===== */
-.hero{position:relative;overflow:hidden;color:#fff;padding:30px 0 56px;background-image:url("img/hero-m.webp");background-size:cover;background-position:top center}
-.hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(60,4,10,0) 0%,rgba(60,4,10,.12) 18%,rgba(55,4,9,.58) 32%,rgba(50,3,8,.72) 100%)}
-@media(min-width:960px){.hero{padding:56px 0 130px;background-image:url("img/hero-pc.webp");background-position:center right}
- .hero::before{background:linear-gradient(90deg,rgba(60,4,10,.8) 0%,rgba(60,4,10,.55) 38%,rgba(60,4,10,0) 62%)}}
+.hero{position:relative;overflow:hidden;color:#fff;padding:30px 0 0;background:linear-gradient(180deg,#45000b 0%,#40000a 100%)}
+.vphoto{position:relative;z-index:1;margin:-26% 0 0;line-height:0}
+.vphoto img{display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14%);mask-image:linear-gradient(180deg,transparent 0,#000 22%)}
+@media(min-width:960px){
+ .hero{padding:64px 0 150px;min-height:780px;background:linear-gradient(180deg,#380007 0%,#440109 50%,#330006 100%)}
+ .vphoto{position:absolute;top:0;right:0;bottom:0;width:54%;margin:0}
+ .vphoto img{width:100%;height:100%;object-fit:cover;object-position:88% 20%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)}
+}
 .hg{position:relative;z-index:2;display:grid;gap:0}
 .kick2{margin:0 0 14px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7);text-align:center}
 .datebadge{display:inline-flex;align-items:center;gap:10px;margin:0 0 22px;padding:12px 24px;border-radius:999px;background:linear-gradient(180deg,#ffe49a,#f5c04e 55%,#dc9d24);box-shadow:0 14px 30px -12px rgba(0,0,0,.5),inset 0 0 0 1.5px rgba(255,255,255,.6)}
@@ -45,9 +49,9 @@ h2{font-size:clamp(42px,7vw,76px);line-height:1;text-align:center;margin-bottom:
 .capline{margin:14px 0 0;font-size:14px;color:rgba(255,255,255,.75);text-align:center}
 .hero .btn{margin:26px auto 0;width:100%;max-width:420px}
 @media(min-width:960px){
- .hg{grid-template-columns:1.1fr .9fr;column-gap:56px;align-items:start}
- .hg>*{grid-column:1}
- .hg{max-width:620px}
+ .hg{grid-template-columns:1fr;align-items:start}
+ .hg>*{max-width:min(560px,calc(46vw - 40px))}
+ .hero h1{font-size:clamp(72px,7.6vw,118px)}
  .kick2,.hero h1,.idea p,.hook,.capline{text-align:left}
  .chip,.hook{justify-self:start;margin-left:0}
  .hero .btn{margin:30px 0 0;justify-self:start}
@@ -165,7 +169,7 @@ footer a{color:var(--ink2)}
 .feat span{display:block;font-size:14px;color:var(--gold2)}
 .feat:last-child{background:linear-gradient(180deg,rgba(255,228,154,.25),rgba(232,184,74,.18))}
 .feat:last-child b{font-size:20px}
-@media(min-width:960px){.feats{grid-template-columns:repeat(3,1fr);max-width:640px}.feat{flex-direction:column;align-items:flex-start;gap:10px}}
+@media(min-width:960px){.feats{grid-template-columns:repeat(3,1fr)}.feat{flex-direction:column;align-items:flex-start;gap:10px}}
 .prices{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:0 0 26px}
 .pr{display:flex;align-items:baseline;gap:4px;padding:12px 18px;border-radius:16px;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,217,122,.35);font-family:Manrope,sans-serif}
 .pr b{font-size:26px;font-weight:800;color:#fff}
@@ -281,6 +285,7 @@ footer a{color:var(--ink2)}
     <a class="btn" href="__PAY__">Принять участие</a>
     <p class="capline">Виола Маро, психолог и психотерапевт. Ведёт программу сама</p>
   </div>
+  <div class="vphoto"><picture><source media="(min-width:960px)" srcset="img/hero-pc.webp"><img src="img/hero-m.webp" alt="Виола Маро" width="941" height="1672"></picture></div>
 </section>
 
 __GARLAND__
