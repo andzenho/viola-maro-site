@@ -264,12 +264,14 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 .fit-note{margin:18px 0 0;padding-top:18px;border-top:1px solid var(--line);font-size:17px;color:var(--ink2)}
 .fit-note b{color:var(--gold);font-weight:700}
 /* название */
+.hz-txt{position:relative;z-index:3}.hz-ph{z-index:0}
+@media(min-width:960px){.hz .sub{max-width:21em}}
 .hz>*{min-width:0}
 .hz h1.ttl{font-family:"Yanone Kaffeesatz","Arial Narrow",sans-serif;font-weight:700;letter-spacing:0;line-height:.86;margin:14px 0 0;font-size:clamp(96px,13vw,184px)}
 .hz h1.ttl+p.sub{margin-top:22px}
 .ttl span{display:block}
 .ttl .t1{color:var(--ink)}
-.ttl .t2{color:var(--gold)}
+.ttl .t2{color:var(--gold);font-size:1.4em;line-height:.84}
 @media(max-width:959px){.hz h1.ttl{font-size:min(calc((100vw - 80px) / 3.3),150px)}}
 /* ===== обычная кнопка ===== */
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:86px;padding:26px 56px;border-radius:24px;background:linear-gradient(135deg,#2e4a92 0%,#1a2b5e 55%,#14234f 100%);color:#fff;text-decoration:none;font:800 17px/1.2 Manrope,sans-serif;letter-spacing:.06em;text-transform:uppercase;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.32),0 18px 36px -16px rgba(15,27,61,.6);transition:transform .15s,filter .15s}
