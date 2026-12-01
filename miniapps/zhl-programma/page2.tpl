@@ -216,6 +216,9 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 @media(min-width:900px){.head{grid-template-columns:1fr}}
 .chev li::before{content:"";position:absolute;left:0;top:2px;width:20px;height:20px;border:0;border-radius:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='9' fill='none' stroke='%23cfd3dc' stroke-width='1.5'/%3E%3Cpath d='M8.5 6.5L12 10l-3.5 3.5' fill='none' stroke='%23c8942a' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px 20px no-repeat}
 .chev li::after{content:none}
+.itog-t p{margin-top:12px;font-size:18px}
+@media(min-width:900px){.itog{grid-template-columns:1fr auto!important;align-items:center!important;gap:48px!important}}
+.card.dark.itog .btn{align-self:center}
 /* ===== обычная кнопка ===== */
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:86px;padding:26px 56px;border-radius:24px;background:linear-gradient(135deg,#2e4a92 0%,#1a2b5e 55%,#14234f 100%);color:#fff;text-decoration:none;font:800 17px/1.2 Manrope,sans-serif;letter-spacing:.06em;text-transform:uppercase;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.32),0 18px 36px -16px rgba(15,27,61,.6);transition:transform .15s,filter .15s}
 .btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
@@ -256,7 +259,7 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
     <div class="cut" id="foto-rezultat" role="img" aria-label="Место под фото Виолы Маро"><span>место под фото Виолы<br>без рамки</span></div>
     <div class="side">__CH_R__</div>
   </div>
-  <div class="card dark itog"><div class="big">Итог: женщина, которая <span>ведёт свою жизнь сама</span></div><p>Опирается на себя и остаётся женщиной в работе, в семье и в отношениях.</p>__CTA__</div>
+  <div class="card dark itog"><div class="itog-t"><div class="big">Итог: женщина, которая <span>ведёт свою жизнь сама</span></div><p>Опирается на себя и остаётся женщиной в работе, в семье и в отношениях.</p></div>__CTA__</div>
 </div></section>
 
 <section class="sec" id="programma"><div class="in">
