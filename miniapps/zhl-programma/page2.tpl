@@ -209,6 +209,20 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 @media(min-width:960px){.hc3{grid-template-columns:repeat(3,1fr);max-width:640px}.hc{flex-direction:column;align-items:flex-start;gap:14px;padding:18px}}
 .g2>*,.grid4>*,.side>*,.hc3>*{min-width:0}
 @media(min-width:960px){.hz-ph{align-self:stretch;position:relative}.hz-ph img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:100%;width:auto}}
+/* мягкое размытие вокруг фото */
+.hz-ph{position:relative;z-index:0}
+.hz-txt{z-index:2}
+.hz::after{content:"";position:absolute;left:0;right:0;bottom:0;height:150px;z-index:1;pointer-events:none;
+ background:linear-gradient(to top,rgba(222,227,235,.55),rgba(230,233,239,0));
+ -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+ -webkit-mask-image:linear-gradient(to top,#000 0,rgba(0,0,0,.7) 35%,transparent 100%);mask-image:linear-gradient(to top,#000 0,rgba(0,0,0,.7) 35%,transparent 100%)}
+@media(min-width:960px){
+ .hz-ph::before{content:"";position:absolute;top:0;bottom:0;left:-70px;width:200px;z-index:1;pointer-events:none;
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 40%,transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 40%,transparent 100%)}
+ .hz-ph::after{content:"";position:absolute;top:0;left:-20%;right:-10%;height:120px;z-index:1;pointer-events:none;
+  background:linear-gradient(to bottom,#e6e9ef,rgba(230,233,239,0))}
+}
 /* ===== обычная кнопка ===== */
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:86px;padding:26px 56px;border-radius:24px;background:linear-gradient(135deg,#2e4a92 0%,#1a2b5e 55%,#14234f 100%);color:#fff;text-decoration:none;font:800 17px/1.2 Manrope,sans-serif;letter-spacing:.06em;text-transform:uppercase;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.32),0 18px 36px -16px rgba(15,27,61,.6);transition:transform .15s,filter .15s}
 .btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
