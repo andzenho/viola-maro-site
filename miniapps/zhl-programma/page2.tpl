@@ -107,6 +107,30 @@ h1{font-size:clamp(46px,8.6vw,88px);line-height:1.02;color:#fff}
 .final{text-align:center}.final h2{margin-bottom:16px}
 .final .when{font-size:clamp(19px,2.2vw,23px);color:rgba(255,255,255,.85);margin:0 0 30px}
 footer{background:var(--navy);border-top:1px solid rgba(255,255,255,.08);padding:22px 0 36px;color:rgba(255,255,255,.5);font-size:14px;text-align:center}
+
+/* карточки поинтереснее */
+.pain{position:relative;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:24px 24px 24px 84px;min-height:110px;display:flex;align-items:center;transition:border-color .2s,transform .2s,box-shadow .2s}
+.pain::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:4px;border-radius:0 4px 4px 0;background:var(--gold)}
+.pn{position:absolute;left:24px;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--navy);color:var(--gold);font-weight:800;font-size:15px;letter-spacing:.02em}
+.pain:hover{border-color:var(--navy);transform:translateY(-2px);box-shadow:0 18px 36px -22px rgba(11,21,51,.45)}
+.pain p{color:var(--ink2)}
+.ic{position:relative;overflow:hidden;background:#fff;border:1.5px solid transparent;min-height:230px;transition:background .25s,transform .2s,box-shadow .2s}
+.ic .big{position:absolute;right:14px;top:4px;font-weight:800;font-size:76px;line-height:1;letter-spacing:-.04em;color:var(--grey);transition:color .25s}
+.ic .ico,.ic p{position:relative}
+.ic p{margin-top:auto}
+.ic:hover{background:var(--navy);transform:translateY(-3px);box-shadow:0 24px 44px -24px rgba(11,21,51,.6)}
+.ic:hover p{color:rgba(255,255,255,.86)}.ic:hover b{color:var(--gold)}.ic:hover .big{color:rgba(255,255,255,.07)}
+.blk{position:relative;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.blk:hover{border-color:var(--navy);box-shadow:0 24px 48px -30px rgba(11,21,51,.45)}
+.blk-h{position:relative}
+.bn{display:block;font-weight:800;font-size:clamp(64px,8vw,96px);line-height:.85;letter-spacing:-.05em;color:var(--navy);margin-bottom:14px}
+.bn::after{content:"";display:inline-block;width:.16em;height:.16em;margin-left:.06em;border-radius:50%;background:var(--gold)}
+.blk .chip{position:absolute;right:0;top:4px;margin:0}
+@media(min-width:900px){.blk .chip{position:static;margin:0 0 14px}.blk-h{border-right:1px solid var(--line);padding-right:32px}}
+.yes,.no{position:relative;padding-top:74px}
+.yes::before,.no::before{position:absolute;left:26px;top:24px;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;font-weight:800;font-size:18px}
+.yes::before{content:"✓";background:var(--gold);color:var(--navy)}
+.no::before{content:"✕";background:#fff;color:var(--ink);border:1.5px solid var(--line)}
 </style>
 </head>
 <body>
@@ -150,7 +174,7 @@ footer{background:var(--navy);border-top:1px solid rgba(255,255,255,.08);padding
   <h2>Для кого эта <span class="mk">программа?</span></h2>
   <div class="grid2">
     <div class="card yes"><span class="eyebrow">Подойдёт</span><p>Программа для вас, если вы давно заботитесь о других и хотите наконец <b>заняться собой</b>, если вам <b>тесно в привычных ролях</b> или если вы уже справляетесь и <b>хотите расти</b>.</p></div>
-    <div class="card"><span class="eyebrow">Не подойдёт</span><p>Если вы ищете <b>быстрый способ заработать</b> или <b>переделать другого человека</b>, программа вам не подойдёт, здесь работа идёт с вами.</p></div>
+    <div class="card no"><span class="eyebrow">Не подойдёт</span><p>Если вы ищете <b>быстрый способ заработать</b> или <b>переделать другого человека</b>, программа вам не подойдёт, здесь работа идёт с вами.</p></div>
   </div>
 </div></section>
 

@@ -79,9 +79,9 @@ faq = [("Нужно ли быть на встречах в определённ�
 ("Как оплатить, если я не плачу картой онлайн?", PH('[ОТВЕТ ПО ОПЛАТЕ]'))]
 
 
-recog_h = ''.join('<div class="card"><p>%s</p></div>' % t for t in recog)
-change_h = ''.join('<div class="card ic">%s<p>%s</p></div>' % (icon(k), t) for k,t in change)
-blocks_h = ''.join('<article class="blk"><div class="blk-h"><span class="chip">Блок %d</span><h3>%s</h3><p class="qq">%s</p></div><ul class="chev">%s</ul></article>'
+recog_h = ''.join('<div class="card pain"><span class="pn">%02d</span><p>%s</p></div>' % (n,t) for n,t in enumerate(recog,1))
+change_h = ''.join('<div class="card ic"><span class="big">%02d</span>%s<p>%s</p></div>' % (n, icon(k), t) for n,(k,t) in enumerate(change,1))
+blocks_h = ''.join('<article class="blk"><div class="blk-h"><span class="bn">0%d</span><span class="chip">Блок</span><h3>%s</h3><p class="qq">%s</p></div><ul class="chev">%s</ul></article>'
    % (n,t,q,''.join('<li>%s</li>' % i for i in it)) for n,(t,q,it) in enumerate(blocks,1))
 how_h = '<ol class="nums">' + ''.join('<li><span>%d</span><p>%s</p></li>' % (n,t) for n,t in enumerate(how_items,1)) + '</ol>'
 faq_h = ''.join('<details class="q"><summary>%s</summary><p>%s</p></details>' % f for f in faq)
