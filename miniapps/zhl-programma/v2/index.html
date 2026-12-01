@@ -48,7 +48,7 @@ h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.035em;text-wrap:balance}
 .dark .ph{background:rgba(231,181,74,.14);color:var(--gold2);border-color:var(--gold2)}
 /* первый экран */
 .hero{padding:16px 0 40px}
-.hero-box{border-radius:36px;background:#e9ecf1;padding:26px 16px 30px;overflow:hidden}
+.hero-box{border-radius:36px;background:#e6e9ef;padding:26px 16px 30px;overflow:hidden}
 @media(min-width:760px){.hero-box{border-radius:44px;padding:36px 34px 44px}}
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:2px;position:relative;width:100%;max-width:440px;margin:0 auto 26px}
 .fact{background:#fff;padding:18px 10px;text-align:center;font-size:16px;line-height:1.35;color:var(--ink2);min-height:84px;display:flex;flex-direction:column;justify-content:center;box-shadow:var(--sh)}
@@ -178,6 +178,12 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 @media(max-width:999px){.ring .cut{order:-1}}
 .m-cta{display:none;margin-top:22px}
 @media(max-width:959px){.m-cta{display:block}}
+.cut.has img{left:0;right:0;transform:none;width:100%;height:auto;max-height:100%;object-fit:contain;object-position:center bottom}
+.hcards,.prog{position:relative;z-index:1}
+.hg .cut.has{margin-bottom:-30px;min-height:0;aspect-ratio:1122/1402}
+@media(min-width:760px){.hg .cut.has{margin-bottom:-44px}}
+@media(min-width:960px){.hg .cut.has{aspect-ratio:auto;height:calc(100% + 44px);overflow:visible}.hg .cut.has img{left:50%;right:auto;transform:translateX(-50%);width:auto;height:100%;max-height:none;max-width:none}}
+.m-cta{margin-top:26px}
 </style>
 </head>
 <body>
@@ -186,7 +192,6 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 <section class="hero"><div class="in"><div class="hero-box">
   <div class="facts"><div class="fact">Старт:<b>17 января</b></div><i class="dot"></i><div class="fact">Длительность:<b>3 месяца</b></div></div>
   <h1>Женщина-<span class="ac">лидер</span></h1>
-  <p class="sub">Поставьте себя на первое место в своей жизни и оставайтесь при этом женщиной</p>
   <div class="m-cta"><a class="btn" href="../../zhl/"><span>Хочу в программу</span><i aria-hidden="true">↗</i></a></div>
   <div class="hg">
     <div class="hcards">
@@ -194,7 +199,7 @@ footer{padding:10px 0 40px;color:var(--mute);font-size:14px;text-align:center}
       <div class="card hcard"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><p><b>Выстроить</b> внутренние опоры</p></div>
       <div class="card hcard"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg></span><p><b>Вернуть</b> источник энергии, который у женщины свой, а не заёмный мужской</p></div>
     </div>
-    <div class="cut" id="foto-hero" role="img" aria-label="Место под фото Виолы Маро"><span>место под фото Виолы<br>без рамки, вырезанная фигура по пояс<br>фон #E9ECF1 или прозрачный</span></div>
+    <div class="cut has" id="foto-hero"><img src="img/viola-hero.webp" alt="Виола Маро" width="1122" height="1402" fetchpriority="high"></div>
     <div class="card dark prog">
       <div class="pbig">5 блоков <span>программы</span></div>
       <ol class="plist"><li><span class="pn">01</span><b>Скрытые сценарии женской психики</b><em>Почему я делаю то, что сама же потом не одобряю?</em></li><li><span class="pn">02</span><b>Вы и мужчина рядом</b><em>Как остаться собой в паре и не раствориться?</em></li><li><span class="pn">03</span><b>Тело, близость и удовольствие</b><em>Почему я не могу расслабиться и позволить себе радость?</em></li><li><span class="pn">04</span><b>Опора, лидерство и личная власть</b><em>Как вести свою жизнь и не терять женственность?</em></li><li><span class="pn">05</span><b>Ресурс и состояние потока</b><em>Как жить из наполненности, а не из выживания?</em></li></ol>
