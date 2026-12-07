@@ -38,11 +38,11 @@ a{color:inherit}
 .ekran1>:not(img){position:absolute;margin:0}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;color:#000;background:#fff}
 /* пока картинка грузится, текст лежит на своей подложке и читается */
-.e-essence{left:3.5%;right:3.5%;top:66.3%;height:19.5%;display:flex;flex-direction:column;justify-content:center;
-  text-align:center;font-size:max(16px,4.1cqw);line-height:1.3}
+.e-essence{left:7%;right:7%;top:66.3%;height:19.5%;display:flex;flex-direction:column;justify-content:center;
+  text-align:center;font-size:min(3.75cqw,16px);line-height:1.28}
 .e-essence>*{display:block;text-wrap:balance}
 /* на узких телефонах строки идут подряд, иначе текст не помещается на бумажку */
-@container (max-width:380px){.e-essence>*{display:inline}.e-essence{left:2.5%;right:2.5%;display:block;padding-top:3px}.e-essence .lead{font-size:1.1em}.sub{font-size:15px}}
+@container (max-width:380px){.e-essence>*{display:inline}.e-essence{left:6%;right:6%;display:block;padding-top:3px}.e-essence .lead{font-size:1.1em}.sub{font-size:15px}}
 .e-essence .lead{font-size:1.2em;line-height:1;color:var(--wine)}
 .e-essence span b{color:var(--wine)}
 /* невидимая ссылка поверх нарисованной кнопки */
