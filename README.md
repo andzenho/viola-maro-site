@@ -1,3 +1,6 @@
+> **Главный репозиторий с 2026-12-07: [violamaro/viola-maro-site](https://github.com/violamaro/viola-maro-site)**, сайт https://violamaro.github.io/viola-maro-site/. Новые правки заливаются сюда.
+> Старая копия `andzenho/viola-maro-site` остаётся живой: в неё смотрят рамки Тильды violamaro.com/pe и violamaro.com/bf (`miniapps/pe/tilda/ramka-T123.html`, `miniapps/bf/tilda/ramka-T123.html`) и кнопка теста 3.0 (`miniapps/test3/index.html`). Пока их не переключили на violamaro.github.io, правки /pe/, /bf/ и /test3/ нужны в обоих репозиториях.
+
 # Прикладная эмпатия — сайт
 
 Семь статических страниц: лендинг и шесть правовых документов. Собираются
